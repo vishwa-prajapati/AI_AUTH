@@ -1,0 +1,12 @@
+[
+  {
+    "prompt": "Continue this passage: You've probably been there - staring at a stack of unpaid bills, feeling that familiar knot in your stomach, and wondering how you'll make ends meet.",
+    "chosen": "It's a feeling that's all too common, but one that's often shrouded in secrecy and stigma. You're not alone in this struggle. Millions of people, just like you, have felt the weight of financial stress bearing down on them.",
+    "rejected": "This is a common problem that many people face, but it's not something to be ashamed of. You can overcome financial difficulties with the right mindset and support."
+  },
+  {
+    "prompt": "Continue this passage: I recall when I first started my job after college. I was facing financial challenges despite having to make ends meet.",
+    "chosen": "Every time I saw my bank account balance, I felt a pang of anxiety. I was convinced that I was somehow not good enough, that I was failing in some way. This feeling is familiar to many of us - the feeling of being stuck, of being unable to climb out of the financial hole that seems to be digging itself deeper.",
+    "rejected": "I was struggling to make ends meet, but I knew I could handle it. I just needed to be more responsible with my finances and find a way to increase my income."
+  }
+]

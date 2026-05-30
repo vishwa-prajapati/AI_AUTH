@@ -1,0 +1,1964 @@
+[
+  {
+    "log_id": "26c629ef",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_01",
+    "value_summary": "5 chunks for query: impact of financial stress on mental health",
+    "timestamp": "2026-05-29T09:17:19.637193"
+  },
+  {
+    "log_id": "ed39d6e2",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_01 q=impact of financial stress on mental health \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:17:19.639186"
+  },
+  {
+    "log_id": "05624ee5",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=impact of financial stress on mental health | no hits",
+    "timestamp": "2026-05-29T09:17:19.757977"
+  },
+  {
+    "log_id": "360418ff",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=impact of financial stress on mental health | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:17:19.757977"
+  },
+  {
+    "log_id": "64a8d464",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_01",
+    "value_summary": "q=impact of financial stress on mental health | 175b59:1.00; 322b71:0.82; a308d6:0.80; f17c81:0.40",
+    "timestamp": "2026-05-29T09:17:19.763936"
+  },
+  {
+    "log_id": "99a8615d",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_01",
+    "value_summary": "query=impact of financial stress on mental health | top_k=4 | 175b59:1.00; 322b71:0.82; a308d6:0.80; f17c81:0.40",
+    "timestamp": "2026-05-29T09:17:19.763936"
+  },
+  {
+    "log_id": "555b9c11",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_01 q=impact of financial stress on mental health \u2192 4 chunks after rerank",
+    "timestamp": "2026-05-29T09:17:19.763936"
+  },
+  {
+    "log_id": "f90f7b3b",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_01",
+    "value_summary": "5 chunks for query: effective ways to build a financial support network",
+    "timestamp": "2026-05-29T09:17:22.630127"
+  },
+  {
+    "log_id": "71772983",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_01 q=effective ways to build a financial support network \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:17:22.631101"
+  },
+  {
+    "log_id": "7ec43db2",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=effective ways to build a financial support network | no hits",
+    "timestamp": "2026-05-29T09:17:22.631101"
+  },
+  {
+    "log_id": "730e2f4e",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=effective ways to build a financial support network | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:17:22.631101"
+  },
+  {
+    "log_id": "eeb902ca",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_01",
+    "value_summary": "q=effective ways to build a financial support network | 18fbd0:1.00; 701645:0.91; 699362:0.72; a308d6:0.60; 322b71:0.60",
+    "timestamp": "2026-05-29T09:17:22.636111"
+  },
+  {
+    "log_id": "75eecb9f",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_01",
+    "value_summary": "query=effective ways to build a financial support network | top_k=9 | 18fbd0:1.00; 701645:0.91; 699362:0.72; a308d6:0.60; 322b71:0.60",
+    "timestamp": "2026-05-29T09:17:22.636111"
+  },
+  {
+    "log_id": "75ba3b41",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_01 q=effective ways to build a financial support networ \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T09:17:22.638109"
+  },
+  {
+    "log_id": "158d566d",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_01",
+    "value_summary": "5 chunks for query: statistics on goal-setting and financial success",
+    "timestamp": "2026-05-29T09:17:25.860719"
+  },
+  {
+    "log_id": "e7c8be3f",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_01 q=statistics on goal-setting and financial success \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:17:25.861660"
+  },
+  {
+    "log_id": "9c3d9dd6",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=statistics on goal-setting and financial success | no hits",
+    "timestamp": "2026-05-29T09:17:25.861660"
+  },
+  {
+    "log_id": "e0ab714e",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=statistics on goal-setting and financial success | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:17:25.861660"
+  },
+  {
+    "log_id": "3bb025f5",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_01",
+    "value_summary": "q=statistics on goal-setting and financial success | a308d6:1.00; 175b59:0.93; 322b71:0.73; 553fb8:0.71; 055139:0.65",
+    "timestamp": "2026-05-29T09:17:25.868642"
+  },
+  {
+    "log_id": "61943980",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_01",
+    "value_summary": "query=statistics on goal-setting and financial success | top_k=12 | a308d6:1.00; 175b59:0.93; 322b71:0.73; 553fb8:0.71; 055139:0.65",
+    "timestamp": "2026-05-29T09:17:25.868642"
+  },
+  {
+    "log_id": "90580a1f",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_01 q=statistics on goal-setting and financial success \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T09:17:25.870636"
+  },
+  {
+    "log_id": "b4f95706",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_02",
+    "value_summary": "5 chunks for query: average debt levels among young adults",
+    "timestamp": "2026-05-29T09:17:39.121820"
+  },
+  {
+    "log_id": "a23494bb",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_02 q=average debt levels among young adults \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:17:39.122822"
+  },
+  {
+    "log_id": "7194c90a",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=average debt levels among young adults | no hits",
+    "timestamp": "2026-05-29T09:17:39.122822"
+  },
+  {
+    "log_id": "7454bb42",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=average debt levels among young adults | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:17:39.122822"
+  },
+  {
+    "log_id": "0675de98",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_02",
+    "value_summary": "q=average debt levels among young adults | 7dce18:1.00; 816ce4:0.86; 280253:0.78; f06618:0.76; 84513f:0.71",
+    "timestamp": "2026-05-29T09:17:39.126810"
+  },
+  {
+    "log_id": "add84463",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_02",
+    "value_summary": "query=average debt levels among young adults | top_k=5 | 7dce18:1.00; 816ce4:0.86; 280253:0.78; f06618:0.76; 84513f:0.71",
+    "timestamp": "2026-05-29T09:17:39.126810"
+  },
+  {
+    "log_id": "80bc813b",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_02 q=average debt levels among young adults \u2192 5 chunks after rerank",
+    "timestamp": "2026-05-29T09:17:39.126810"
+  },
+  {
+    "log_id": "78ce4e6b",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_02",
+    "value_summary": "5 chunks for query: effective expense tracking methods",
+    "timestamp": "2026-05-29T09:18:11.015809"
+  },
+  {
+    "log_id": "2d434039",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_02 q=effective expense tracking methods \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:18:11.017811"
+  },
+  {
+    "log_id": "441ef993",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=effective expense tracking methods | no hits",
+    "timestamp": "2026-05-29T09:18:11.017811"
+  },
+  {
+    "log_id": "da86891f",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=effective expense tracking methods | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:18:11.017811"
+  },
+  {
+    "log_id": "77b878c5",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_02",
+    "value_summary": "q=effective expense tracking methods | 89621c:1.00; ba5071:0.76; 889d7b:0.61; 10388a:0.38; 84513f:0.06",
+    "timestamp": "2026-05-29T09:18:11.022818"
+  },
+  {
+    "log_id": "660b89fd",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_02",
+    "value_summary": "query=effective expense tracking methods | top_k=5 | 89621c:1.00; ba5071:0.76; 889d7b:0.61; 10388a:0.38; 84513f:0.06",
+    "timestamp": "2026-05-29T09:18:11.022818"
+  },
+  {
+    "log_id": "f77ff728",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_02 q=effective expense tracking methods \u2192 5 chunks after rerank",
+    "timestamp": "2026-05-29T09:18:11.022818"
+  },
+  {
+    "log_id": "13725566",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_02",
+    "value_summary": "5 chunks for query: impact of high-interest debt on credit scores",
+    "timestamp": "2026-05-29T09:18:42.787986"
+  },
+  {
+    "log_id": "c2b035c7",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_02 q=impact of high-interest debt on credit scores \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:18:42.788983"
+  },
+  {
+    "log_id": "22dcf309",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=impact of high-interest debt on credit scores | no hits",
+    "timestamp": "2026-05-29T09:18:42.788983"
+  },
+  {
+    "log_id": "76ab4940",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=impact of high-interest debt on credit scores | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:18:42.789981"
+  },
+  {
+    "log_id": "1d3d59bb",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_02",
+    "value_summary": "q=impact of high-interest debt on credit scores | b79d66:1.00; 84513f:0.79; f86106:0.76; 102710:0.71; 280253:0.68",
+    "timestamp": "2026-05-29T09:18:42.795407"
+  },
+  {
+    "log_id": "1e612b99",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_02",
+    "value_summary": "query=impact of high-interest debt on credit scores | top_k=11 | b79d66:1.00; 84513f:0.79; f86106:0.76; 102710:0.71; 280253:0.68",
+    "timestamp": "2026-05-29T09:18:42.795407"
+  },
+  {
+    "log_id": "2105752c",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_02 q=impact of high-interest debt on credit scores \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T09:18:42.796404"
+  },
+  {
+    "log_id": "0bc4082d",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_03",
+    "value_summary": "5 chunks for query: effectiveness of the 50/30/20 rule",
+    "timestamp": "2026-05-29T09:19:04.757472"
+  },
+  {
+    "log_id": "cccd5777",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_03 q=effectiveness of the 50/30/20 rule \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:19:04.757472"
+  },
+  {
+    "log_id": "70919db6",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=effectiveness of the 50/30/20 rule | no hits",
+    "timestamp": "2026-05-29T09:19:04.757472"
+  },
+  {
+    "log_id": "f9b4f5d6",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=effectiveness of the 50/30/20 rule | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:19:04.757472"
+  },
+  {
+    "log_id": "4b01a5a3",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_03",
+    "value_summary": "q=effectiveness of the 50/30/20 rule | 23f83b:1.00; 051699:0.74; 818308:0.73; 551831:0.66; 4808b3:0.64",
+    "timestamp": "2026-05-29T09:19:04.762457"
+  },
+  {
+    "log_id": "faf3e318",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_03",
+    "value_summary": "query=effectiveness of the 50/30/20 rule | top_k=5 | 23f83b:1.00; 051699:0.74; 818308:0.73; 551831:0.66; 4808b3:0.64",
+    "timestamp": "2026-05-29T09:19:04.762457"
+  },
+  {
+    "log_id": "d76d865c",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_03 q=effectiveness of the 50/30/20 rule \u2192 5 chunks after rerank",
+    "timestamp": "2026-05-29T09:19:04.762457"
+  },
+  {
+    "log_id": "ab8b3ac8",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_03",
+    "value_summary": "5 chunks for query: comparison of budgeting apps for young adults",
+    "timestamp": "2026-05-29T09:19:19.905308"
+  },
+  {
+    "log_id": "6af090b5",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_03 q=comparison of budgeting apps for young adults \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:19:19.906305"
+  },
+  {
+    "log_id": "29e38f21",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=comparison of budgeting apps for young adults | no hits",
+    "timestamp": "2026-05-29T09:19:19.906305"
+  },
+  {
+    "log_id": "5e9bba65",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=comparison of budgeting apps for young adults | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:19:19.906305"
+  },
+  {
+    "log_id": "649b137a",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_03",
+    "value_summary": "q=comparison of budgeting apps for young adults | 6f110a:1.00; 11822e:0.77; 051699:0.67; 23f83b:0.56; 4808b3:0.48",
+    "timestamp": "2026-05-29T09:19:19.912290"
+  },
+  {
+    "log_id": "8b3f9893",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_03",
+    "value_summary": "query=comparison of budgeting apps for young adults | top_k=10 | 6f110a:1.00; 11822e:0.77; 051699:0.67; 23f83b:0.56; 4808b3:0.48",
+    "timestamp": "2026-05-29T09:19:19.912290"
+  },
+  {
+    "log_id": "a58d58c8",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_03 q=comparison of budgeting apps for young adults \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T09:19:19.913288"
+  },
+  {
+    "log_id": "aed82b48",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_03",
+    "value_summary": "5 chunks for query: statistics on automated savings success",
+    "timestamp": "2026-05-29T09:19:39.485992"
+  },
+  {
+    "log_id": "26c4c2a1",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_03 q=statistics on automated savings success \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:19:39.486992"
+  },
+  {
+    "log_id": "aa5f606c",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=statistics on automated savings success | no hits",
+    "timestamp": "2026-05-29T09:19:39.486992"
+  },
+  {
+    "log_id": "72132519",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=statistics on automated savings success | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:19:39.486992"
+  },
+  {
+    "log_id": "e33a6058",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_03",
+    "value_summary": "q=statistics on automated savings success | e6e68f:0.95; 1f0d39:0.83; e95777:0.82; 33121d:0.76; 6f110a:0.54",
+    "timestamp": "2026-05-29T09:19:39.492317"
+  },
+  {
+    "log_id": "bcf53b00",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_03",
+    "value_summary": "query=statistics on automated savings success | top_k=10 | e6e68f:0.95; 1f0d39:0.83; e95777:0.82; 33121d:0.76; 6f110a:0.54",
+    "timestamp": "2026-05-29T09:19:39.492317"
+  },
+  {
+    "log_id": "cbac1926",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_03 q=statistics on automated savings success \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T09:19:39.493318"
+  },
+  {
+    "log_id": "6f1809b2",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_04",
+    "value_summary": "5 chunks for query: comparison of debt snowball and avalanche methods",
+    "timestamp": "2026-05-29T09:19:57.570148"
+  },
+  {
+    "log_id": "5c0a683d",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_04 q=comparison of debt snowball and avalanche methods \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:19:57.571127"
+  },
+  {
+    "log_id": "179ee3a1",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=comparison of debt snowball and avalanche methods | no hits",
+    "timestamp": "2026-05-29T09:19:57.571127"
+  },
+  {
+    "log_id": "12abb1de",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=comparison of debt snowball and avalanche methods | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:19:57.571127"
+  },
+  {
+    "log_id": "8e0c64e8",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_04",
+    "value_summary": "q=comparison of debt snowball and avalanche methods | 9dcaec:1.00; 93c817:0.89; 62786b:0.81; b0d1c9:0.47; fbbbaf:0.35",
+    "timestamp": "2026-05-29T09:19:57.574116"
+  },
+  {
+    "log_id": "d0969baa",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_04",
+    "value_summary": "query=comparison of debt snowball and avalanche methods | top_k=5 | 9dcaec:1.00; 93c817:0.89; 62786b:0.81; b0d1c9:0.47; fbbbaf:0.35",
+    "timestamp": "2026-05-29T09:19:57.574116"
+  },
+  {
+    "log_id": "70705884",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_04 q=comparison of debt snowball and avalanche methods \u2192 5 chunks after rerank",
+    "timestamp": "2026-05-29T09:19:57.575115"
+  },
+  {
+    "log_id": "6f68df6e",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_04",
+    "value_summary": "5 chunks for query: impact of credit score on loan rates",
+    "timestamp": "2026-05-29T09:20:09.553506"
+  },
+  {
+    "log_id": "715cf026",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_04 q=impact of credit score on loan rates \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:20:09.554499"
+  },
+  {
+    "log_id": "7a584375",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=impact of credit score on loan rates | no hits",
+    "timestamp": "2026-05-29T09:20:09.554499"
+  },
+  {
+    "log_id": "a38517e6",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=impact of credit score on loan rates | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:20:09.554499"
+  },
+  {
+    "log_id": "476b9d0c",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_04",
+    "value_summary": "q=impact of credit score on loan rates | 5eacaa:1.00; b18fc2:0.87; d1812f:0.82; 7fb5bc:0.64; b71b75:0.50",
+    "timestamp": "2026-05-29T09:20:09.559737"
+  },
+  {
+    "log_id": "06afbdd8",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_04",
+    "value_summary": "query=impact of credit score on loan rates | top_k=9 | 5eacaa:1.00; b18fc2:0.87; d1812f:0.82; 7fb5bc:0.64; b71b75:0.50",
+    "timestamp": "2026-05-29T09:20:09.559737"
+  },
+  {
+    "log_id": "f1d471fb",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_04 q=impact of credit score on loan rates \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T09:20:09.560733"
+  },
+  {
+    "log_id": "8f5db843",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_04",
+    "value_summary": "5 chunks for query: effective strategies for credit score improvement",
+    "timestamp": "2026-05-29T09:20:23.854103"
+  },
+  {
+    "log_id": "e8cde6ea",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_04 q=effective strategies for credit score improvement \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:20:23.855076"
+  },
+  {
+    "log_id": "c5ceb226",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=effective strategies for credit score improvement | no hits",
+    "timestamp": "2026-05-29T09:20:23.855076"
+  },
+  {
+    "log_id": "63a88163",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=effective strategies for credit score improvement | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:20:23.855076"
+  },
+  {
+    "log_id": "205db5f6",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_04",
+    "value_summary": "q=effective strategies for credit score improvement | ee0d66:1.00; 3616ab:0.94; 5eacaa:0.94; e1f100:0.75; d1812f:0.70",
+    "timestamp": "2026-05-29T09:20:23.861085"
+  },
+  {
+    "log_id": "0e7db908",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_04",
+    "value_summary": "query=effective strategies for credit score improvement | top_k=12 | ee0d66:1.00; 3616ab:0.94; 5eacaa:0.94; e1f100:0.75; d1812f:0.70",
+    "timestamp": "2026-05-29T09:20:23.861085"
+  },
+  {
+    "log_id": "cfb5f378",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_04 q=effective strategies for credit score improvement \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T09:20:23.862068"
+  },
+  {
+    "log_id": "4a108883",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_05",
+    "value_summary": "5 chunks for query: recommended emergency fund sizes",
+    "timestamp": "2026-05-29T09:20:38.902555"
+  },
+  {
+    "log_id": "61ac7583",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_05 q=recommended emergency fund sizes \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:20:38.903552"
+  },
+  {
+    "log_id": "0929e0dc",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=recommended emergency fund sizes | no hits",
+    "timestamp": "2026-05-29T09:20:38.904550"
+  },
+  {
+    "log_id": "00ef9289",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=recommended emergency fund sizes | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:20:38.904550"
+  },
+  {
+    "log_id": "b4fb182c",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_05",
+    "value_summary": "q=recommended emergency fund sizes | 1bf46d:1.00; dfd739:0.68; fe1463:0.67; 6094c9:0.57",
+    "timestamp": "2026-05-29T09:20:38.908539"
+  },
+  {
+    "log_id": "e05bbc7a",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_05",
+    "value_summary": "query=recommended emergency fund sizes | top_k=4 | 1bf46d:1.00; dfd739:0.68; fe1463:0.67; 6094c9:0.57",
+    "timestamp": "2026-05-29T09:20:38.908539"
+  },
+  {
+    "log_id": "60846599",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_05 q=recommended emergency fund sizes \u2192 4 chunks after rerank",
+    "timestamp": "2026-05-29T09:20:38.909537"
+  },
+  {
+    "log_id": "deae1a25",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_05",
+    "value_summary": "5 chunks for query: comparison of high-yield savings accounts",
+    "timestamp": "2026-05-29T09:20:55.079560"
+  },
+  {
+    "log_id": "9fd4d479",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_05 q=comparison of high-yield savings accounts \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:20:55.081557"
+  },
+  {
+    "log_id": "a4092dcb",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=comparison of high-yield savings accounts | no hits",
+    "timestamp": "2026-05-29T09:20:55.081557"
+  },
+  {
+    "log_id": "31984412",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=comparison of high-yield savings accounts | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:20:55.081557"
+  },
+  {
+    "log_id": "0302f8c3",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_05",
+    "value_summary": "q=comparison of high-yield savings accounts | 569bbb:1.00; c701e5:0.99; f1c789:0.59; dfd739:0.44; ebf44c:0.44",
+    "timestamp": "2026-05-29T09:20:55.086543"
+  },
+  {
+    "log_id": "17618146",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_05",
+    "value_summary": "query=comparison of high-yield savings accounts | top_k=10 | 569bbb:1.00; c701e5:0.99; f1c789:0.59; dfd739:0.44; ebf44c:0.44",
+    "timestamp": "2026-05-29T09:20:55.086543"
+  },
+  {
+    "log_id": "ad71e0a0",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_05 q=comparison of high-yield savings accounts \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T09:20:55.088563"
+  },
+  {
+    "log_id": "020855fb",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_05",
+    "value_summary": "5 chunks for query: statistics on emergency fund usage",
+    "timestamp": "2026-05-29T09:21:26.753645"
+  },
+  {
+    "log_id": "3ecff9e2",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_05 q=statistics on emergency fund usage \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:21:26.754640"
+  },
+  {
+    "log_id": "2509c98f",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=statistics on emergency fund usage | no hits",
+    "timestamp": "2026-05-29T09:21:26.754640"
+  },
+  {
+    "log_id": "b3affbb3",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=statistics on emergency fund usage | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:21:26.754640"
+  },
+  {
+    "log_id": "8f4ab961",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_05",
+    "value_summary": "q=statistics on emergency fund usage | 1bf46d:0.88; dfd739:0.87; 11246c:0.62; fe1463:0.56; 6ef277:0.55",
+    "timestamp": "2026-05-29T09:21:26.760624"
+  },
+  {
+    "log_id": "cc3b503d",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_05",
+    "value_summary": "query=statistics on emergency fund usage | top_k=14 | 1bf46d:0.88; dfd739:0.87; 11246c:0.62; fe1463:0.56; 6ef277:0.55",
+    "timestamp": "2026-05-29T09:21:26.760624"
+  },
+  {
+    "log_id": "71919dcd",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_05 q=statistics on emergency fund usage \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T09:21:26.762618"
+  },
+  {
+    "log_id": "966658d1",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_06",
+    "value_summary": "5 chunks for query: impact of risk tolerance on investment choices",
+    "timestamp": "2026-05-29T09:21:44.240384"
+  },
+  {
+    "log_id": "67db93d7",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_06 q=impact of risk tolerance on investment choices \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:21:44.241382"
+  },
+  {
+    "log_id": "3a632cbd",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=impact of risk tolerance on investment choices | no hits",
+    "timestamp": "2026-05-29T09:21:44.241382"
+  },
+  {
+    "log_id": "87d135b3",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=impact of risk tolerance on investment choices | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:21:44.241382"
+  },
+  {
+    "log_id": "75fceb2b",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_06",
+    "value_summary": "q=impact of risk tolerance on investment choices | 77b7e4:1.00; 118435:0.74; addc33:0.69; 739a76:0.64; 050b2d:0.35",
+    "timestamp": "2026-05-29T09:21:44.246369"
+  },
+  {
+    "log_id": "ae56aab2",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_06",
+    "value_summary": "query=impact of risk tolerance on investment choices | top_k=5 | 77b7e4:1.00; 118435:0.74; addc33:0.69; 739a76:0.64; 050b2d:0.35",
+    "timestamp": "2026-05-29T09:21:44.246369"
+  },
+  {
+    "log_id": "49f7a326",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_06 q=impact of risk tolerance on investment choices \u2192 5 chunks after rerank",
+    "timestamp": "2026-05-29T09:21:44.246369"
+  },
+  {
+    "log_id": "d32367bc",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_06",
+    "value_summary": "5 chunks for query: benefits of diversification in portfolios",
+    "timestamp": "2026-05-29T09:22:21.138062"
+  },
+  {
+    "log_id": "e09cd92c",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_06 q=benefits of diversification in portfolios \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:22:21.139058"
+  },
+  {
+    "log_id": "2a076e13",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=benefits of diversification in portfolios | no hits",
+    "timestamp": "2026-05-29T09:22:21.139058"
+  },
+  {
+    "log_id": "64af8d56",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=benefits of diversification in portfolios | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:22:21.139058"
+  },
+  {
+    "log_id": "8a6da57c",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_06",
+    "value_summary": "q=benefits of diversification in portfolios | ef5073:1.00; f0a6b8:0.78; d747f9:0.77; f6c831:0.59; 118435:0.49",
+    "timestamp": "2026-05-29T09:22:21.146038"
+  },
+  {
+    "log_id": "0c43d24b",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_06",
+    "value_summary": "query=benefits of diversification in portfolios | top_k=9 | ef5073:1.00; f0a6b8:0.78; d747f9:0.77; f6c831:0.59; 118435:0.49",
+    "timestamp": "2026-05-29T09:22:21.146038"
+  },
+  {
+    "log_id": "d377572c",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_06 q=benefits of diversification in portfolios \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T09:22:21.149030"
+  },
+  {
+    "log_id": "e33eeae6",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_06",
+    "value_summary": "5 chunks for query: comparison of brokerage accounts for beginners",
+    "timestamp": "2026-05-29T09:22:39.695420"
+  },
+  {
+    "log_id": "0b839747",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_06 q=comparison of brokerage accounts for beginners \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:22:39.697415"
+  },
+  {
+    "log_id": "1e640df4",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=comparison of brokerage accounts for beginners | no hits",
+    "timestamp": "2026-05-29T09:22:39.697415"
+  },
+  {
+    "log_id": "f1db139b",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=comparison of brokerage accounts for beginners | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:22:39.697415"
+  },
+  {
+    "log_id": "a6a1f0eb",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_06",
+    "value_summary": "q=comparison of brokerage accounts for beginners | 59a40e:1.00; 270b26:0.74; 52e5b4:0.52; 77b7e4:0.48; 118435:0.44",
+    "timestamp": "2026-05-29T09:22:39.706390"
+  },
+  {
+    "log_id": "03e82b53",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_06",
+    "value_summary": "query=comparison of brokerage accounts for beginners | top_k=12 | 59a40e:1.00; 270b26:0.74; 52e5b4:0.52; 77b7e4:0.48; 118435:0.44",
+    "timestamp": "2026-05-29T09:22:39.706390"
+  },
+  {
+    "log_id": "60acbbcd",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_06 q=comparison of brokerage accounts for beginners \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T09:22:39.711378"
+  },
+  {
+    "log_id": "e9d555a1",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_07",
+    "value_summary": "5 chunks for query: effectiveness of dollar-cost averaging",
+    "timestamp": "2026-05-29T09:23:04.571879"
+  },
+  {
+    "log_id": "715b6655",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_07 q=effectiveness of dollar-cost averaging \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:23:04.573873"
+  },
+  {
+    "log_id": "b1c8ebce",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=effectiveness of dollar-cost averaging | no hits",
+    "timestamp": "2026-05-29T09:23:04.573873"
+  },
+  {
+    "log_id": "f566c8c6",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=effectiveness of dollar-cost averaging | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:23:04.573873"
+  },
+  {
+    "log_id": "04edcfca",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_07",
+    "value_summary": "q=effectiveness of dollar-cost averaging | 7d4374:1.00; 831696:0.90; 522517:0.81; a7c163:0.75; 3831a0:0.66",
+    "timestamp": "2026-05-29T09:23:04.579856"
+  },
+  {
+    "log_id": "58c12569",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_07",
+    "value_summary": "query=effectiveness of dollar-cost averaging | top_k=5 | 7d4374:1.00; 831696:0.90; 522517:0.81; a7c163:0.75; 3831a0:0.66",
+    "timestamp": "2026-05-29T09:23:04.579856"
+  },
+  {
+    "log_id": "0b730ae8",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_07 q=effectiveness of dollar-cost averaging \u2192 5 chunks after rerank",
+    "timestamp": "2026-05-29T09:23:04.580853"
+  },
+  {
+    "log_id": "416cbd4d",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_07",
+    "value_summary": "5 chunks for query: comparison of tax-advantaged accounts",
+    "timestamp": "2026-05-29T09:23:25.508871"
+  },
+  {
+    "log_id": "5c183f8b",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_07 q=comparison of tax-advantaged accounts \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:23:25.510866"
+  },
+  {
+    "log_id": "ff7ba8bc",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=comparison of tax-advantaged accounts | no hits",
+    "timestamp": "2026-05-29T09:23:25.510866"
+  },
+  {
+    "log_id": "27e4f544",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=comparison of tax-advantaged accounts | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:23:25.510866"
+  },
+  {
+    "log_id": "3cc4dcc2",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_07",
+    "value_summary": "q=comparison of tax-advantaged accounts | 1bd70b:1.00; c8bd73:0.96; fa7e51:0.83; 230f13:0.68; 7d4374:0.46",
+    "timestamp": "2026-05-29T09:23:25.518845"
+  },
+  {
+    "log_id": "28bc0405",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_07",
+    "value_summary": "query=comparison of tax-advantaged accounts | top_k=10 | 1bd70b:1.00; c8bd73:0.96; fa7e51:0.83; 230f13:0.68; 7d4374:0.46",
+    "timestamp": "2026-05-29T09:23:25.518845"
+  },
+  {
+    "log_id": "24683612",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_07 q=comparison of tax-advantaged accounts \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T09:23:25.521842"
+  },
+  {
+    "log_id": "6f5abd85",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_07",
+    "value_summary": "5 chunks for query: performance of index funds vs. actively managed funds",
+    "timestamp": "2026-05-29T09:23:45.516354"
+  },
+  {
+    "log_id": "b1c423ae",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_07 q=performance of index funds vs. actively managed funds \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:23:45.518348"
+  },
+  {
+    "log_id": "999a9939",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=performance of index funds vs. actively managed funds | no hits",
+    "timestamp": "2026-05-29T09:23:45.518348"
+  },
+  {
+    "log_id": "658185a2",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=performance of index funds vs. actively managed funds | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:23:45.518348"
+  },
+  {
+    "log_id": "f3ebea95",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_07",
+    "value_summary": "q=performance of index funds vs. actively managed funds | 2e2979:0.94; e3d37b:0.65; 4ca9ad:0.62; ffb479:0.61; 456d67:0.38",
+    "timestamp": "2026-05-29T09:23:45.526326"
+  },
+  {
+    "log_id": "676b4aa1",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_07",
+    "value_summary": "query=performance of index funds vs. actively managed funds | top_k=15 | 2e2979:0.94; e3d37b:0.65; 4ca9ad:0.62; ffb479:0.61; 456d67:0.38",
+    "timestamp": "2026-05-29T09:23:45.526326"
+  },
+  {
+    "log_id": "3b951a75",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_07 q=performance of index funds vs. actively managed fu \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T09:23:45.527323"
+  },
+  {
+    "log_id": "fec6d06e",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_08",
+    "value_summary": "5 chunks for query: comparison of 401(k) and IRA accounts",
+    "timestamp": "2026-05-29T09:23:59.802140"
+  },
+  {
+    "log_id": "58ca7ec3",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_08 q=comparison of 401(k) and IRA accounts \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:23:59.804135"
+  },
+  {
+    "log_id": "694c7b24",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=comparison of 401(k) and IRA accounts | no hits",
+    "timestamp": "2026-05-29T09:23:59.804135"
+  },
+  {
+    "log_id": "576c4320",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=comparison of 401(k) and IRA accounts | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:23:59.804135"
+  },
+  {
+    "log_id": "ecd5d98b",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_08",
+    "value_summary": "q=comparison of 401(k) and IRA accounts | 0cd6b7:0.91; bf354f:0.87; 8671a9:0.81; bcedfe:0.50; 54e906:0.41",
+    "timestamp": "2026-05-29T09:23:59.810118"
+  },
+  {
+    "log_id": "b79868ff",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_08",
+    "value_summary": "query=comparison of 401(k) and IRA accounts | top_k=5 | 0cd6b7:0.91; bf354f:0.87; 8671a9:0.81; bcedfe:0.50; 54e906:0.41",
+    "timestamp": "2026-05-29T09:23:59.810118"
+  },
+  {
+    "log_id": "0680fda7",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_08 q=comparison of 401(k) and IRA accounts \u2192 5 chunks after rerank",
+    "timestamp": "2026-05-29T09:23:59.811115"
+  },
+  {
+    "log_id": "69b87b26",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_08",
+    "value_summary": "5 chunks for query: benefits of Roth IRA conversions",
+    "timestamp": "2026-05-29T09:24:16.047683"
+  },
+  {
+    "log_id": "4fbbd5a5",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_08 q=benefits of Roth IRA conversions \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:24:16.048680"
+  },
+  {
+    "log_id": "9a432b94",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=benefits of Roth IRA conversions | no hits",
+    "timestamp": "2026-05-29T09:24:16.048680"
+  },
+  {
+    "log_id": "03709246",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=benefits of Roth IRA conversions | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:24:16.048680"
+  },
+  {
+    "log_id": "9b88e318",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_08",
+    "value_summary": "q=benefits of Roth IRA conversions | dd0c6a:1.00; 04a1d7:0.98; 31c75e:0.92; ad3e44:0.72; bf354f:0.70",
+    "timestamp": "2026-05-29T09:24:16.057657"
+  },
+  {
+    "log_id": "8b464dcc",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_08",
+    "value_summary": "query=benefits of Roth IRA conversions | top_k=9 | dd0c6a:1.00; 04a1d7:0.98; 31c75e:0.92; ad3e44:0.72; bf354f:0.70",
+    "timestamp": "2026-05-29T09:24:16.057657"
+  },
+  {
+    "log_id": "bc7db64e",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_08 q=benefits of Roth IRA conversions \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T09:24:16.059652"
+  },
+  {
+    "log_id": "67b053aa",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_08",
+    "value_summary": "5 chunks for query: statistics on retirement readiness among young adults",
+    "timestamp": "2026-05-29T09:24:36.142940"
+  },
+  {
+    "log_id": "96260df7",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_08 q=statistics on retirement readiness among young adults \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:24:36.144924"
+  },
+  {
+    "log_id": "ea899e59",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=statistics on retirement readiness among young adults | no hits",
+    "timestamp": "2026-05-29T09:24:36.144924"
+  },
+  {
+    "log_id": "ab350378",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=statistics on retirement readiness among young adults | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:24:36.144924"
+  },
+  {
+    "log_id": "042ce8d0",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_08",
+    "value_summary": "q=statistics on retirement readiness among young adults | 1a09fb:1.00; 8671a9:0.79; 1c0b52:0.78; 001218:0.71; 0cd6b7:0.67",
+    "timestamp": "2026-05-29T09:24:36.152902"
+  },
+  {
+    "log_id": "f317b7cb",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_08",
+    "value_summary": "query=statistics on retirement readiness among young adults | top_k=13 | 1a09fb:1.00; 8671a9:0.79; 1c0b52:0.78; 001218:0.71; 0cd6b7:0.67",
+    "timestamp": "2026-05-29T09:24:36.152902"
+  },
+  {
+    "log_id": "97f88e34",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_08 q=statistics on retirement readiness among young adu \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T09:24:36.154897"
+  },
+  {
+    "log_id": "e610f728",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_09",
+    "value_summary": "5 chunks for query: statistics on lifestyle inflation",
+    "timestamp": "2026-05-29T09:24:54.183681"
+  },
+  {
+    "log_id": "21e2a24b",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_09 q=statistics on lifestyle inflation \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:24:54.185666"
+  },
+  {
+    "log_id": "889634ab",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=statistics on lifestyle inflation | no hits",
+    "timestamp": "2026-05-29T09:24:54.185666"
+  },
+  {
+    "log_id": "baae899f",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=statistics on lifestyle inflation | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:24:54.185666"
+  },
+  {
+    "log_id": "aa13d59c",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_09",
+    "value_summary": "q=statistics on lifestyle inflation | 794bec:1.00; 53108b:0.73; 3a720e:0.73; 4faf38:0.72; 8c44db:0.72",
+    "timestamp": "2026-05-29T09:24:54.191650"
+  },
+  {
+    "log_id": "d7603460",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_09",
+    "value_summary": "query=statistics on lifestyle inflation | top_k=5 | 794bec:1.00; 53108b:0.73; 3a720e:0.73; 4faf38:0.72; 8c44db:0.72",
+    "timestamp": "2026-05-29T09:24:54.191650"
+  },
+  {
+    "log_id": "a9934c9a",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_09 q=statistics on lifestyle inflation \u2192 5 chunks after rerank",
+    "timestamp": "2026-05-29T09:24:54.192647"
+  },
+  {
+    "log_id": "a21ab162",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_09",
+    "value_summary": "5 chunks for query: benefits of different types of insurance",
+    "timestamp": "2026-05-29T09:25:13.335441"
+  },
+  {
+    "log_id": "92f8fd02",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_09 q=benefits of different types of insurance \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:25:13.337437"
+  },
+  {
+    "log_id": "7045b741",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=benefits of different types of insurance | no hits",
+    "timestamp": "2026-05-29T09:25:13.337437"
+  },
+  {
+    "log_id": "ab168eb5",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=benefits of different types of insurance | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:25:13.337437"
+  },
+  {
+    "log_id": "4044f20f",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_09",
+    "value_summary": "q=benefits of different types of insurance | 48688a:1.00; 7234b0:0.75; 42e80f:0.65; 25a920:0.41; 794bec:0.28",
+    "timestamp": "2026-05-29T09:25:13.344417"
+  },
+  {
+    "log_id": "f97ee27a",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_09",
+    "value_summary": "query=benefits of different types of insurance | top_k=7 | 48688a:1.00; 7234b0:0.75; 42e80f:0.65; 25a920:0.41; 794bec:0.28",
+    "timestamp": "2026-05-29T09:25:13.344417"
+  },
+  {
+    "log_id": "294937a6",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_09 q=benefits of different types of insurance \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T09:25:13.346412"
+  },
+  {
+    "log_id": "bc092c90",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_09",
+    "value_summary": "5 chunks for query: common investment mistakes among young adults",
+    "timestamp": "2026-05-29T09:25:36.529400"
+  },
+  {
+    "log_id": "1377a8b4",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_09 q=common investment mistakes among young adults \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:25:36.531394"
+  },
+  {
+    "log_id": "e04b2b45",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=common investment mistakes among young adults | no hits",
+    "timestamp": "2026-05-29T09:25:36.531394"
+  },
+  {
+    "log_id": "6752330d",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=common investment mistakes among young adults | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:25:36.531394"
+  },
+  {
+    "log_id": "6882d02b",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_09",
+    "value_summary": "q=common investment mistakes among young adults | 5b67f7:1.00; 8b486c:0.96; 794bec:0.32; 42e80f:0.31; 25a920:0.31",
+    "timestamp": "2026-05-29T09:25:36.537378"
+  },
+  {
+    "log_id": "95a439e7",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_09",
+    "value_summary": "query=common investment mistakes among young adults | top_k=14 | 5b67f7:1.00; 8b486c:0.96; 794bec:0.32; 42e80f:0.31; 25a920:0.31",
+    "timestamp": "2026-05-29T09:25:36.537378"
+  },
+  {
+    "log_id": "b952bbb5",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_09 q=common investment mistakes among young adults \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T09:25:36.539372"
+  },
+  {
+    "log_id": "7b2d3d87",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_10",
+    "value_summary": "5 chunks for query: statistics on financial freedom among young adults",
+    "timestamp": "2026-05-29T09:26:01.289168"
+  },
+  {
+    "log_id": "b75c0642",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_10 q=statistics on financial freedom among young adults \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:26:01.290166"
+  },
+  {
+    "log_id": "14971548",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=statistics on financial freedom among young adults | no hits",
+    "timestamp": "2026-05-29T09:26:01.290166"
+  },
+  {
+    "log_id": "0c213e3b",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=statistics on financial freedom among young adults | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:26:01.290166"
+  },
+  {
+    "log_id": "9ef2b630",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_10",
+    "value_summary": "q=statistics on financial freedom among young adults | fc68cc:0.91; 72fe82:0.90; f8a65e:0.59; 59153c:0.28",
+    "timestamp": "2026-05-29T09:26:01.297146"
+  },
+  {
+    "log_id": "716a7895",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_10",
+    "value_summary": "query=statistics on financial freedom among young adults | top_k=4 | fc68cc:0.91; 72fe82:0.90; f8a65e:0.59; 59153c:0.28",
+    "timestamp": "2026-05-29T09:26:01.297146"
+  },
+  {
+    "log_id": "095f3669",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_10 q=statistics on financial freedom among young adults \u2192 4 chunks after rerank",
+    "timestamp": "2026-05-29T09:26:01.297146"
+  },
+  {
+    "log_id": "88c821b7",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_10",
+    "value_summary": "5 chunks for query: benefits of ongoing financial education",
+    "timestamp": "2026-05-29T09:26:15.301690"
+  },
+  {
+    "log_id": "18de5516",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_10 q=benefits of ongoing financial education \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:26:15.303680"
+  },
+  {
+    "log_id": "97e5f7bb",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=benefits of ongoing financial education | no hits",
+    "timestamp": "2026-05-29T09:26:15.303680"
+  },
+  {
+    "log_id": "4d2f1b3a",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=benefits of ongoing financial education | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:26:15.303680"
+  },
+  {
+    "log_id": "84ae3645",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_10",
+    "value_summary": "q=benefits of ongoing financial education | 83c107:1.00; 72fe82:0.71; 3a834a:0.63; 728257:0.55; e6edc2:0.54",
+    "timestamp": "2026-05-29T09:26:15.309665"
+  },
+  {
+    "log_id": "2ab0ab6a",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_10",
+    "value_summary": "query=benefits of ongoing financial education | top_k=8 | 83c107:1.00; 72fe82:0.71; 3a834a:0.63; 728257:0.55; e6edc2:0.54",
+    "timestamp": "2026-05-29T09:26:15.309665"
+  },
+  {
+    "log_id": "82e0f668",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_10 q=benefits of ongoing financial education \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T09:26:15.310661"
+  },
+  {
+    "log_id": "d3fe7fc9",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_10",
+    "value_summary": "5 chunks for query: impact of community support on financial success",
+    "timestamp": "2026-05-29T09:26:40.439443"
+  },
+  {
+    "log_id": "3b3e3fb8",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_10 q=impact of community support on financial success \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:26:40.441438"
+  },
+  {
+    "log_id": "dd101c2b",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=impact of community support on financial success | no hits",
+    "timestamp": "2026-05-29T09:26:40.441438"
+  },
+  {
+    "log_id": "682d2d01",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=impact of community support on financial success | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:26:40.441438"
+  },
+  {
+    "log_id": "d715c9d5",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_10",
+    "value_summary": "q=impact of community support on financial success | 741c7e:1.00; 72fe82:0.69; dc47a1:0.51; e6edc2:0.45; 59153c:0.38",
+    "timestamp": "2026-05-29T09:26:40.449417"
+  },
+  {
+    "log_id": "0b59276e",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_10",
+    "value_summary": "query=impact of community support on financial success | top_k=12 | 741c7e:1.00; 72fe82:0.69; dc47a1:0.51; e6edc2:0.45; 59153c:0.38",
+    "timestamp": "2026-05-29T09:26:40.449417"
+  },
+  {
+    "log_id": "cf3a5220",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_10 q=impact of community support on financial success \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T09:26:40.452408"
+  },
+  {
+    "log_id": "a60f933b",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_01",
+    "value_summary": "5 chunks for query: Facing Your Financial Fears This chapter explores the emotional relationship bet",
+    "timestamp": "2026-05-29T09:27:06.085841"
+  },
+  {
+    "log_id": "7c57f8cc",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_01 q=Facing Your Financial Fears This chapter explores the emotio \u2192 5 chunks",
+    "timestamp": "2026-05-29T09:27:06.086838"
+  },
+  {
+    "log_id": "dfeb4975",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=Facing Your Financial Fears This chapter explores the emotio | no hits",
+    "timestamp": "2026-05-29T09:27:06.086838"
+  },
+  {
+    "log_id": "a686210d",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=Facing Your Financial Fears This chapter explores the emotional relationship bet | top_k=0 | no hits",
+    "timestamp": "2026-05-29T09:27:06.086838"
+  },
+  {
+    "log_id": "7389eca0",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_01",
+    "value_summary": "q=Facing Your Financial Fears This chapter explores the emotio | 18e9f1:1.00; a308d6:0.90; 553fb8:0.83; 12d8c6:0.82; 322b71:0.77",
+    "timestamp": "2026-05-29T09:27:06.096812"
+  },
+  {
+    "log_id": "7f4af6bf",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/ch_01",
+    "value_summary": "query=Facing Your Financial Fears This chapter explores the emotional relationship bet | top_k=18 | 18e9f1:1.00; a308d6:0.90; 553fb8:0.83; 12d8c6:0.82; 322b71:0.77",
+    "timestamp": "2026-05-29T09:27:06.096812"
+  },
+  {
+    "log_id": "1d262966",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_01 q=Facing Your Financial Fears This chapter explores  \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T09:27:06.100801"
+  },
+  {
+    "log_id": "cc47e746",
+    "run_id": "74ed0af9-f74b-40f1-bdfc-2e68e1cf713c",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch1",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-29T09:27:06.100801"
+  }
+]

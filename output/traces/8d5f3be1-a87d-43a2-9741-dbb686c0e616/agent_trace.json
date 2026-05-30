@@ -1,0 +1,22 @@
+[
+  {
+    "trace_id": "aed7f276",
+    "run_id": "8d5f3be1-a87d-43a2-9741-dbb686c0e616",
+    "agent_name": "planner",
+    "status": "failed",
+    "input_summary": "Topic: Personal Finance: Building Wealth from Zero",
+    "output_summary": "",
+    "started_at": "2026-05-29T08:37:53.484118",
+    "completed_at": "2026-05-29T08:38:11.638927",
+    "duration_seconds": 18.15480899810791,
+    "token_usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "model": "",
+      "cost_usd": 0.0
+    },
+    "error": "2 validation errors for BookOutline\nfront_matter_notes\n  Input should be a valid string [type=string_type, input_value={'dedication': 'To those ...for financial freedom.'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/string_type\nback_matter_notes\n  Input should be a valid string [type=string_type, input_value={'appendix_topics': ['Add...', 'Wealth Management']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/string_type",
+    "retries": 0
+  }
+]

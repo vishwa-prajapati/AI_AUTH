@@ -1,0 +1,1964 @@
+[
+  {
+    "log_id": "2d148427",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_01",
+    "value_summary": "5 chunks for query: What are the most common financial stressors for young adults?",
+    "timestamp": "2026-05-29T13:09:28.033911"
+  },
+  {
+    "log_id": "849ffcfc",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_01 q=What are the most common financial stressors for young adult \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:09:28.034907"
+  },
+  {
+    "log_id": "293a1981",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the most common financial stressors for young adult | no hits",
+    "timestamp": "2026-05-29T13:09:28.207446"
+  },
+  {
+    "log_id": "dd660191",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the most common financial stressors for young adults? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:09:28.207446"
+  },
+  {
+    "log_id": "04935395",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_01",
+    "value_summary": "q=What are the most common financial stressors for young adult | 625ace:1.00; 962567:0.90; e6ba42:0.71; 5fddfe:0.50; 62ac3a:0.49",
+    "timestamp": "2026-05-29T13:09:28.218417"
+  },
+  {
+    "log_id": "e558956f",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_01",
+    "value_summary": "query=What are the most common financial stressors for young adults? | top_k=5 | 625ace:1.00; 962567:0.90; e6ba42:0.71; 5fddfe:0.50; 62ac3a:0.49",
+    "timestamp": "2026-05-29T13:09:28.218417"
+  },
+  {
+    "log_id": "cf3ac11f",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_01 q=What are the most common financial stressors for y \u2192 5 chunks after rerank",
+    "timestamp": "2026-05-29T13:09:28.219414"
+  },
+  {
+    "log_id": "c74ae389",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_01",
+    "value_summary": "5 chunks for query: How does financial literacy impact mental health?",
+    "timestamp": "2026-05-29T13:09:31.368374"
+  },
+  {
+    "log_id": "44bcf31e",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_01 q=How does financial literacy impact mental health? \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:09:31.369371"
+  },
+  {
+    "log_id": "508d2d2a",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How does financial literacy impact mental health? | no hits",
+    "timestamp": "2026-05-29T13:09:31.369371"
+  },
+  {
+    "log_id": "39ef6923",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How does financial literacy impact mental health? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:09:31.369371"
+  },
+  {
+    "log_id": "fc8356b6",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_01",
+    "value_summary": "q=How does financial literacy impact mental health? | a9783d:1.00; ef038c:0.90; 6eeda0:0.53; 625ace:0.45; c73bb9:0.38",
+    "timestamp": "2026-05-29T13:09:31.374754"
+  },
+  {
+    "log_id": "3c99ac05",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_01",
+    "value_summary": "query=How does financial literacy impact mental health? | top_k=8 | a9783d:1.00; ef038c:0.90; 6eeda0:0.53; 625ace:0.45; c73bb9:0.38",
+    "timestamp": "2026-05-29T13:09:31.374754"
+  },
+  {
+    "log_id": "d3fded3d",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_01 q=How does financial literacy impact mental health? \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T13:09:31.375752"
+  },
+  {
+    "log_id": "a8d6a607",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_01",
+    "value_summary": "5 chunks for query: What are the long-term benefits of financial planning?",
+    "timestamp": "2026-05-29T13:09:42.884284"
+  },
+  {
+    "log_id": "64d1f0a9",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_01 q=What are the long-term benefits of financial planning? \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:09:42.885283"
+  },
+  {
+    "log_id": "7ffc78ef",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the long-term benefits of financial planning? | no hits",
+    "timestamp": "2026-05-29T13:09:42.885283"
+  },
+  {
+    "log_id": "dc1490a6",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the long-term benefits of financial planning? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:09:42.885283"
+  },
+  {
+    "log_id": "00450e78",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_01",
+    "value_summary": "q=What are the long-term benefits of financial planning? | a9783d:1.00; 425cc0:0.92; 6eeda0:0.84; ef038c:0.82; 4337f3:0.72",
+    "timestamp": "2026-05-29T13:09:42.895256"
+  },
+  {
+    "log_id": "87027184",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_01",
+    "value_summary": "query=What are the long-term benefits of financial planning? | top_k=15 | a9783d:1.00; 425cc0:0.92; 6eeda0:0.84; ef038c:0.82; 4337f3:0.72",
+    "timestamp": "2026-05-29T13:09:42.895256"
+  },
+  {
+    "log_id": "5d963b2e",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_01 q=What are the long-term benefits of financial plann \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T13:09:42.897250"
+  },
+  {
+    "log_id": "1deed705",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_02",
+    "value_summary": "5 chunks for query: What are the most effective budgeting methods for young adults?",
+    "timestamp": "2026-05-29T13:09:47.046776"
+  },
+  {
+    "log_id": "30ee061d",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_02 q=What are the most effective budgeting methods for young adul \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:09:47.047774"
+  },
+  {
+    "log_id": "53879852",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the most effective budgeting methods for young adul | no hits",
+    "timestamp": "2026-05-29T13:09:47.048771"
+  },
+  {
+    "log_id": "362029a7",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the most effective budgeting methods for young adults? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:09:47.048771"
+  },
+  {
+    "log_id": "1b15959e",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_02",
+    "value_summary": "q=What are the most effective budgeting methods for young adul | af08ba:1.00; 8598b8:0.82; 21c631:0.80; cf3d12:0.67; 242ad1:0.43",
+    "timestamp": "2026-05-29T13:09:47.052761"
+  },
+  {
+    "log_id": "dcbfc3dc",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_02",
+    "value_summary": "query=What are the most effective budgeting methods for young adults? | top_k=5 | af08ba:1.00; 8598b8:0.82; 21c631:0.80; cf3d12:0.67; 242ad1:0.43",
+    "timestamp": "2026-05-29T13:09:47.052761"
+  },
+  {
+    "log_id": "3e232be7",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_02 q=What are the most effective budgeting methods for  \u2192 5 chunks after rerank",
+    "timestamp": "2026-05-29T13:09:47.052761"
+  },
+  {
+    "log_id": "ed417dad",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_02",
+    "value_summary": "5 chunks for query: How can readers prioritize needs over wants?",
+    "timestamp": "2026-05-29T13:10:20.060676"
+  },
+  {
+    "log_id": "ae4de309",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_02 q=How can readers prioritize needs over wants? \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:10:20.062672"
+  },
+  {
+    "log_id": "07e28f01",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How can readers prioritize needs over wants? | no hits",
+    "timestamp": "2026-05-29T13:10:20.062672"
+  },
+  {
+    "log_id": "e8836d26",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How can readers prioritize needs over wants? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:10:20.062672"
+  },
+  {
+    "log_id": "d7f33a64",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_02",
+    "value_summary": "q=How can readers prioritize needs over wants? | 8598b8:0.88; 21c631:0.82; af08ba:0.56; d4cf23:0.51; 0ef710:0.34",
+    "timestamp": "2026-05-29T13:10:20.067660"
+  },
+  {
+    "log_id": "431a2c94",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_02",
+    "value_summary": "query=How can readers prioritize needs over wants? | top_k=9 | 8598b8:0.88; 21c631:0.82; af08ba:0.56; d4cf23:0.51; 0ef710:0.34",
+    "timestamp": "2026-05-29T13:10:20.067660"
+  },
+  {
+    "log_id": "9f6155c3",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_02 q=How can readers prioritize needs over wants? \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T13:10:20.068658"
+  },
+  {
+    "log_id": "ee5aaedc",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_02",
+    "value_summary": "5 chunks for query: What role does budgeting play in achieving long-term financial goals?",
+    "timestamp": "2026-05-29T13:10:23.368880"
+  },
+  {
+    "log_id": "2b4f31c4",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_02 q=What role does budgeting play in achieving long-term financi \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:10:23.369880"
+  },
+  {
+    "log_id": "f96081a8",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What role does budgeting play in achieving long-term financi | no hits",
+    "timestamp": "2026-05-29T13:10:23.369880"
+  },
+  {
+    "log_id": "b0bf0fe4",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What role does budgeting play in achieving long-term financial goals? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:10:23.369880"
+  },
+  {
+    "log_id": "328da734",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_02",
+    "value_summary": "q=What role does budgeting play in achieving long-term financi | 65a881:0.93; af08ba:0.86; fa032a:0.66; 21c631:0.55; 8598b8:0.51",
+    "timestamp": "2026-05-29T13:10:23.374865"
+  },
+  {
+    "log_id": "295ce180",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_02",
+    "value_summary": "query=What role does budgeting play in achieving long-term financial goals? | top_k=13 | 65a881:0.93; af08ba:0.86; fa032a:0.66; 21c631:0.55; 8598b8:0.51",
+    "timestamp": "2026-05-29T13:10:23.374865"
+  },
+  {
+    "log_id": "91e97ed3",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_02 q=What role does budgeting play in achieving long-te \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T13:10:23.376859"
+  },
+  {
+    "log_id": "0a016401",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_03",
+    "value_summary": "5 chunks for query: What are the most effective debt repayment strategies?",
+    "timestamp": "2026-05-29T13:10:56.382539"
+  },
+  {
+    "log_id": "36a7b4b8",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_03 q=What are the most effective debt repayment strategies? \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:10:56.383536"
+  },
+  {
+    "log_id": "2ef42f25",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the most effective debt repayment strategies? | no hits",
+    "timestamp": "2026-05-29T13:10:56.383536"
+  },
+  {
+    "log_id": "dca43116",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the most effective debt repayment strategies? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:10:56.383536"
+  },
+  {
+    "log_id": "c7aee6df",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_03",
+    "value_summary": "q=What are the most effective debt repayment strategies? | def098:1.00; 016bf7:0.42; e775a4:0.26; 0e888a:0.21; 0e4188:0.09",
+    "timestamp": "2026-05-29T13:10:56.387526"
+  },
+  {
+    "log_id": "414fb047",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_03",
+    "value_summary": "query=What are the most effective debt repayment strategies? | top_k=5 | def098:1.00; 016bf7:0.42; e775a4:0.26; 0e888a:0.21; 0e4188:0.09",
+    "timestamp": "2026-05-29T13:10:56.387526"
+  },
+  {
+    "log_id": "d40024ee",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_03 q=What are the most effective debt repayment strateg \u2192 5 chunks after rerank",
+    "timestamp": "2026-05-29T13:10:56.388523"
+  },
+  {
+    "log_id": "0d9daa40",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_03",
+    "value_summary": "5 chunks for query: How can readers improve their credit scores?",
+    "timestamp": "2026-05-29T13:11:26.284755"
+  },
+  {
+    "log_id": "65771d94",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_03 q=How can readers improve their credit scores? \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:11:26.285754"
+  },
+  {
+    "log_id": "a2b671f1",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How can readers improve their credit scores? | no hits",
+    "timestamp": "2026-05-29T13:11:26.285754"
+  },
+  {
+    "log_id": "a1e8660b",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How can readers improve their credit scores? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:11:26.286752"
+  },
+  {
+    "log_id": "43fd4931",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_03",
+    "value_summary": "q=How can readers improve their credit scores? | 3e603f:1.00; 7f454c:0.87; 903097:0.72; 43eb91:0.43; def098:0.36",
+    "timestamp": "2026-05-29T13:11:26.290739"
+  },
+  {
+    "log_id": "67a0e129",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_03",
+    "value_summary": "query=How can readers improve their credit scores? | top_k=7 | 3e603f:1.00; 7f454c:0.87; 903097:0.72; 43eb91:0.43; def098:0.36",
+    "timestamp": "2026-05-29T13:11:26.291737"
+  },
+  {
+    "log_id": "b0084f11",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_03 q=How can readers improve their credit scores? \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T13:11:26.291737"
+  },
+  {
+    "log_id": "c1bf01f2",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_03",
+    "value_summary": "5 chunks for query: What are the long-term consequences of high-interest debt?",
+    "timestamp": "2026-05-29T13:11:29.720493"
+  },
+  {
+    "log_id": "f39a2421",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_03 q=What are the long-term consequences of high-interest debt? \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:11:29.721492"
+  },
+  {
+    "log_id": "156478be",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the long-term consequences of high-interest debt? | no hits",
+    "timestamp": "2026-05-29T13:11:29.721492"
+  },
+  {
+    "log_id": "097542b4",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the long-term consequences of high-interest debt? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:11:29.721492"
+  },
+  {
+    "log_id": "c26690cf",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_03",
+    "value_summary": "q=What are the long-term consequences of high-interest debt? | def098:0.96; 7daf1c:0.94; 43eb91:0.91; 3e603f:0.54; f79756:0.47",
+    "timestamp": "2026-05-29T13:11:29.727474"
+  },
+  {
+    "log_id": "eec26563",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_03",
+    "value_summary": "query=What are the long-term consequences of high-interest debt? | top_k=11 | def098:0.96; 7daf1c:0.94; 43eb91:0.91; 3e603f:0.54; f79756:0.47",
+    "timestamp": "2026-05-29T13:11:29.727474"
+  },
+  {
+    "log_id": "b1d44463",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_03 q=What are the long-term consequences of high-intere \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T13:11:29.729469"
+  },
+  {
+    "log_id": "c8d3acd8",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_04",
+    "value_summary": "5 chunks for query: What are the most common emergency fund mistakes?",
+    "timestamp": "2026-05-29T13:12:04.690081"
+  },
+  {
+    "log_id": "367a1673",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_04 q=What are the most common emergency fund mistakes? \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:12:04.691082"
+  },
+  {
+    "log_id": "e6ab416a",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the most common emergency fund mistakes? | no hits",
+    "timestamp": "2026-05-29T13:12:04.691082"
+  },
+  {
+    "log_id": "458d5ba4",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the most common emergency fund mistakes? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:12:04.691082"
+  },
+  {
+    "log_id": "06d9a87e",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_04",
+    "value_summary": "q=What are the most common emergency fund mistakes? | 664fe7:1.00; 8975c1:0.92; dd14eb:0.62; d74ae7:0.49; 076a5d:0.49",
+    "timestamp": "2026-05-29T13:12:04.696096"
+  },
+  {
+    "log_id": "9095c57b",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_04",
+    "value_summary": "query=What are the most common emergency fund mistakes? | top_k=5 | 664fe7:1.00; 8975c1:0.92; dd14eb:0.62; d74ae7:0.49; 076a5d:0.49",
+    "timestamp": "2026-05-29T13:12:04.696096"
+  },
+  {
+    "log_id": "41ac1a46",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_04 q=What are the most common emergency fund mistakes? \u2192 5 chunks after rerank",
+    "timestamp": "2026-05-29T13:12:04.696096"
+  },
+  {
+    "log_id": "f05db167",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_04",
+    "value_summary": "5 chunks for query: How can readers prioritize emergency fund savings?",
+    "timestamp": "2026-05-29T13:12:37.121044"
+  },
+  {
+    "log_id": "fa90a36b",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_04 q=How can readers prioritize emergency fund savings? \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:12:37.122045"
+  },
+  {
+    "log_id": "7ec1bee0",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How can readers prioritize emergency fund savings? | no hits",
+    "timestamp": "2026-05-29T13:12:37.122045"
+  },
+  {
+    "log_id": "bcbc7b3b",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How can readers prioritize emergency fund savings? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:12:37.122045"
+  },
+  {
+    "log_id": "169ee333",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_04",
+    "value_summary": "q=How can readers prioritize emergency fund savings? | 5c92c8:0.91; aab470:0.77; dd14eb:0.58; 49f472:0.57; 8975c1:0.57",
+    "timestamp": "2026-05-29T13:12:37.129023"
+  },
+  {
+    "log_id": "6e4abb95",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_04",
+    "value_summary": "query=How can readers prioritize emergency fund savings? | top_k=9 | 5c92c8:0.91; aab470:0.77; dd14eb:0.58; 49f472:0.57; 8975c1:0.57",
+    "timestamp": "2026-05-29T13:12:37.129023"
+  },
+  {
+    "log_id": "c44dbfd2",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_04 q=How can readers prioritize emergency fund savings? \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T13:12:37.130021"
+  },
+  {
+    "log_id": "6b34baf3",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_04",
+    "value_summary": "5 chunks for query: What are the benefits of having a fully-funded emergency fund?",
+    "timestamp": "2026-05-29T13:12:40.682583"
+  },
+  {
+    "log_id": "5b50504c",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_04 q=What are the benefits of having a fully-funded emergency fun \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:12:40.683581"
+  },
+  {
+    "log_id": "cdd141f8",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the benefits of having a fully-funded emergency fun | no hits",
+    "timestamp": "2026-05-29T13:12:40.683581"
+  },
+  {
+    "log_id": "d618d11a",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the benefits of having a fully-funded emergency fund? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:12:40.683581"
+  },
+  {
+    "log_id": "890f8046",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_04",
+    "value_summary": "q=What are the benefits of having a fully-funded emergency fun | a6b80a:0.90; 8153d1:0.80; 076a5d:0.76; 8975c1:0.75; 49f472:0.75",
+    "timestamp": "2026-05-29T13:12:40.689999"
+  },
+  {
+    "log_id": "fb6d7264",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_04",
+    "value_summary": "query=What are the benefits of having a fully-funded emergency fund? | top_k=15 | a6b80a:0.90; 8153d1:0.80; 076a5d:0.76; 8975c1:0.75; 49f472:0.75",
+    "timestamp": "2026-05-29T13:12:40.689999"
+  },
+  {
+    "log_id": "639de7e3",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_04 q=What are the benefits of having a fully-funded eme \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T13:12:40.691982"
+  },
+  {
+    "log_id": "70b017e4",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_05",
+    "value_summary": "5 chunks for query: What are the most common investing mistakes for beginners?",
+    "timestamp": "2026-05-29T13:12:59.813561"
+  },
+  {
+    "log_id": "77f7cf1f",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_05 q=What are the most common investing mistakes for beginners? \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:12:59.814559"
+  },
+  {
+    "log_id": "ea594101",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the most common investing mistakes for beginners? | no hits",
+    "timestamp": "2026-05-29T13:12:59.814559"
+  },
+  {
+    "log_id": "5b4e0d20",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the most common investing mistakes for beginners? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:12:59.814559"
+  },
+  {
+    "log_id": "84944869",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_05",
+    "value_summary": "q=What are the most common investing mistakes for beginners? | a459f7:1.00; 202886:0.69; 6548dc:0.41; 6b75ba:0.27; ffe098:0.25",
+    "timestamp": "2026-05-29T13:12:59.820544"
+  },
+  {
+    "log_id": "7a31a17d",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_05",
+    "value_summary": "query=What are the most common investing mistakes for beginners? | top_k=5 | a459f7:1.00; 202886:0.69; 6548dc:0.41; 6b75ba:0.27; ffe098:0.25",
+    "timestamp": "2026-05-29T13:12:59.820544"
+  },
+  {
+    "log_id": "aa5862a5",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_05 q=What are the most common investing mistakes for be \u2192 5 chunks after rerank",
+    "timestamp": "2026-05-29T13:12:59.821541"
+  },
+  {
+    "log_id": "d3ca35c1",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_05",
+    "value_summary": "5 chunks for query: How can readers choose the right investments for their goals?",
+    "timestamp": "2026-05-29T13:13:14.575182"
+  },
+  {
+    "log_id": "5d27f750",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_05 q=How can readers choose the right investments for their goals \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:13:14.576177"
+  },
+  {
+    "log_id": "511834c4",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How can readers choose the right investments for their goals | no hits",
+    "timestamp": "2026-05-29T13:13:14.576177"
+  },
+  {
+    "log_id": "3e6d7dc2",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How can readers choose the right investments for their goals? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:13:14.576177"
+  },
+  {
+    "log_id": "0b816c0f",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_05",
+    "value_summary": "q=How can readers choose the right investments for their goals | 202886:0.93; a459f7:0.91; ca2432:0.83; 7c68aa:0.77; 0ec30f:0.74",
+    "timestamp": "2026-05-29T13:13:14.582191"
+  },
+  {
+    "log_id": "e9adcdba",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_05",
+    "value_summary": "query=How can readers choose the right investments for their goals? | top_k=8 | 202886:0.93; a459f7:0.91; ca2432:0.83; 7c68aa:0.77; 0ec30f:0.74",
+    "timestamp": "2026-05-29T13:13:14.582191"
+  },
+  {
+    "log_id": "29a30c77",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_05 q=How can readers choose the right investments for t \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T13:13:14.584157"
+  },
+  {
+    "log_id": "63d2030a",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_05",
+    "value_summary": "5 chunks for query: What role does dollar-cost averaging play in investing?",
+    "timestamp": "2026-05-29T13:13:53.814523"
+  },
+  {
+    "log_id": "da4ef2c0",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_05 q=What role does dollar-cost averaging play in investing? \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:13:53.815521"
+  },
+  {
+    "log_id": "23bcdec1",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What role does dollar-cost averaging play in investing? | no hits",
+    "timestamp": "2026-05-29T13:13:53.815521"
+  },
+  {
+    "log_id": "7d47feea",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What role does dollar-cost averaging play in investing? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:13:53.815521"
+  },
+  {
+    "log_id": "91a511aa",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_05",
+    "value_summary": "q=What role does dollar-cost averaging play in investing? | 7c68aa:0.99; 60fc7d:0.80; a1de6d:0.76; 0ec30f:0.76; bf8f2b:0.74",
+    "timestamp": "2026-05-29T13:13:53.821505"
+  },
+  {
+    "log_id": "a784ee5a",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_05",
+    "value_summary": "query=What role does dollar-cost averaging play in investing? | top_k=15 | 7c68aa:0.99; 60fc7d:0.80; a1de6d:0.76; 0ec30f:0.76; bf8f2b:0.74",
+    "timestamp": "2026-05-29T13:13:53.821505"
+  },
+  {
+    "log_id": "81e25ae1",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_05 q=What role does dollar-cost averaging play in inves \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T13:13:53.823499"
+  },
+  {
+    "log_id": "baf79719",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_06",
+    "value_summary": "5 chunks for query: What are the most common retirement savings mistakes?",
+    "timestamp": "2026-05-29T13:14:34.828236"
+  },
+  {
+    "log_id": "b2c3500b",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_06 q=What are the most common retirement savings mistakes? \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:14:34.829234"
+  },
+  {
+    "log_id": "72bd2a4b",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the most common retirement savings mistakes? | no hits",
+    "timestamp": "2026-05-29T13:14:34.830231"
+  },
+  {
+    "log_id": "407365bd",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the most common retirement savings mistakes? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:14:34.830231"
+  },
+  {
+    "log_id": "d9a6f7b6",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_06",
+    "value_summary": "q=What are the most common retirement savings mistakes? | 5db4ed:1.00; 2e5717:0.92; 99df21:0.83; 9f0d25:0.60; 8856b8:0.56",
+    "timestamp": "2026-05-29T13:14:34.836216"
+  },
+  {
+    "log_id": "ffff1a3b",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_06",
+    "value_summary": "query=What are the most common retirement savings mistakes? | top_k=5 | 5db4ed:1.00; 2e5717:0.92; 99df21:0.83; 9f0d25:0.60; 8856b8:0.56",
+    "timestamp": "2026-05-29T13:14:34.836216"
+  },
+  {
+    "log_id": "bece00a4",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_06 q=What are the most common retirement savings mistak \u2192 5 chunks after rerank",
+    "timestamp": "2026-05-29T13:14:34.837214"
+  },
+  {
+    "log_id": "385f9489",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_06",
+    "value_summary": "5 chunks for query: How can readers prioritize retirement savings?",
+    "timestamp": "2026-05-29T13:14:46.743886"
+  },
+  {
+    "log_id": "18ba812c",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_06 q=How can readers prioritize retirement savings? \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:14:46.746877"
+  },
+  {
+    "log_id": "a79ac9c1",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How can readers prioritize retirement savings? | no hits",
+    "timestamp": "2026-05-29T13:14:46.746877"
+  },
+  {
+    "log_id": "ac334d65",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How can readers prioritize retirement savings? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:14:46.746877"
+  },
+  {
+    "log_id": "019b5cb6",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_06",
+    "value_summary": "q=How can readers prioritize retirement savings? | 2e5717:1.00; 9f0d25:0.83; c3e2ff:0.79; cdf72c:0.65; fdea13:0.58",
+    "timestamp": "2026-05-29T13:14:46.754855"
+  },
+  {
+    "log_id": "ec8b0abb",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_06",
+    "value_summary": "query=How can readers prioritize retirement savings? | top_k=10 | 2e5717:1.00; 9f0d25:0.83; c3e2ff:0.79; cdf72c:0.65; fdea13:0.58",
+    "timestamp": "2026-05-29T13:14:46.754855"
+  },
+  {
+    "log_id": "7dc3cc29",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_06 q=How can readers prioritize retirement savings? \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T13:14:46.757848"
+  },
+  {
+    "log_id": "f0883b0a",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_06",
+    "value_summary": "5 chunks for query: What role does employer matching play in retirement savings?",
+    "timestamp": "2026-05-29T13:15:11.724064"
+  },
+  {
+    "log_id": "eab18b51",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_06 q=What role does employer matching play in retirement savings? \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:15:11.726058"
+  },
+  {
+    "log_id": "5a02ed6e",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What role does employer matching play in retirement savings? | no hits",
+    "timestamp": "2026-05-29T13:15:11.726058"
+  },
+  {
+    "log_id": "6096494d",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What role does employer matching play in retirement savings? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:15:11.726058"
+  },
+  {
+    "log_id": "c9f9724a",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_06",
+    "value_summary": "q=What role does employer matching play in retirement savings? | a92bf1:0.86; 9f1b58:0.78; 664f66:0.68; 8856b8:0.59; 2e5717:0.56",
+    "timestamp": "2026-05-29T13:15:11.766949"
+  },
+  {
+    "log_id": "9e4596ad",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_06",
+    "value_summary": "query=What role does employer matching play in retirement savings? | top_k=15 | a92bf1:0.86; 9f1b58:0.78; 664f66:0.68; 8856b8:0.59; 2e5717:0.56",
+    "timestamp": "2026-05-29T13:15:11.766949"
+  },
+  {
+    "log_id": "af238a91",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_06 q=What role does employer matching play in retiremen \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T13:15:11.770937"
+  },
+  {
+    "log_id": "40b9f3e5",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_07",
+    "value_summary": "5 chunks for query: What are the most common real estate investing mistakes?",
+    "timestamp": "2026-05-29T13:15:32.551351"
+  },
+  {
+    "log_id": "f186e38d",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_07 q=What are the most common real estate investing mistakes? \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:15:32.553346"
+  },
+  {
+    "log_id": "a77c57e5",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the most common real estate investing mistakes? | no hits",
+    "timestamp": "2026-05-29T13:15:32.553346"
+  },
+  {
+    "log_id": "a51b0a26",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the most common real estate investing mistakes? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:15:32.553346"
+  },
+  {
+    "log_id": "1c788c68",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_07",
+    "value_summary": "q=What are the most common real estate investing mistakes? | 63ce1e:1.00; 302228:0.86; 27c81d:0.40",
+    "timestamp": "2026-05-29T13:15:32.561325"
+  },
+  {
+    "log_id": "1374aacb",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_07",
+    "value_summary": "query=What are the most common real estate investing mistakes? | top_k=3 | 63ce1e:1.00; 302228:0.86; 27c81d:0.40",
+    "timestamp": "2026-05-29T13:15:32.562322"
+  },
+  {
+    "log_id": "3812de1f",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_07 q=What are the most common real estate investing mis \u2192 3 chunks after rerank",
+    "timestamp": "2026-05-29T13:15:32.562322"
+  },
+  {
+    "log_id": "dfac69b6",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_07",
+    "value_summary": "5 chunks for query: How can readers choose the right real estate investments for their goals?",
+    "timestamp": "2026-05-29T13:15:43.023849"
+  },
+  {
+    "log_id": "f8703368",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_07 q=How can readers choose the right real estate investments for \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:15:43.024847"
+  },
+  {
+    "log_id": "8c65e18c",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How can readers choose the right real estate investments for | no hits",
+    "timestamp": "2026-05-29T13:15:43.024847"
+  },
+  {
+    "log_id": "5ee5b721",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How can readers choose the right real estate investments for their goals? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:15:43.024847"
+  },
+  {
+    "log_id": "85f215be",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_07",
+    "value_summary": "q=How can readers choose the right real estate investments for | 96c087:0.95; b0320f:0.89; 63ce1e:0.67; 0b641d:0.59; 302228:0.52",
+    "timestamp": "2026-05-29T13:15:43.032826"
+  },
+  {
+    "log_id": "9cad5337",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_07",
+    "value_summary": "query=How can readers choose the right real estate investments for their goals? | top_k=10 | 96c087:0.95; b0320f:0.89; 63ce1e:0.67; 0b641d:0.59; 302228:0.52",
+    "timestamp": "2026-05-29T13:15:43.032826"
+  },
+  {
+    "log_id": "5530e961",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_07 q=How can readers choose the right real estate inves \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T13:15:43.035817"
+  },
+  {
+    "log_id": "a7b5315d",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_07",
+    "value_summary": "5 chunks for query: What role does leverage play in real estate investing?",
+    "timestamp": "2026-05-29T13:16:02.830359"
+  },
+  {
+    "log_id": "4679477e",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_07 q=What role does leverage play in real estate investing? \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:16:02.831356"
+  },
+  {
+    "log_id": "2dc42df4",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What role does leverage play in real estate investing? | no hits",
+    "timestamp": "2026-05-29T13:16:02.831356"
+  },
+  {
+    "log_id": "9e5cdf10",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What role does leverage play in real estate investing? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:16:02.831356"
+  },
+  {
+    "log_id": "eb2bdf21",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_07",
+    "value_summary": "q=What role does leverage play in real estate investing? | b0320f:0.96; 37162c:0.82; 96c087:0.69; 0b641d:0.67; dbbeaf:0.58",
+    "timestamp": "2026-05-29T13:16:02.863270"
+  },
+  {
+    "log_id": "924acedb",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_07",
+    "value_summary": "query=What role does leverage play in real estate investing? | top_k=13 | b0320f:0.96; 37162c:0.82; 96c087:0.69; 0b641d:0.67; dbbeaf:0.58",
+    "timestamp": "2026-05-29T13:16:02.863270"
+  },
+  {
+    "log_id": "61ecec2a",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_07 q=What role does leverage play in real estate invest \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T13:16:02.866262"
+  },
+  {
+    "log_id": "20641b97",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_08",
+    "value_summary": "5 chunks for query: What are the most common financial pitfalls for young adults?",
+    "timestamp": "2026-05-29T13:16:34.163544"
+  },
+  {
+    "log_id": "35ddc208",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_08 q=What are the most common financial pitfalls for young adults \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:16:34.164541"
+  },
+  {
+    "log_id": "33ba636f",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the most common financial pitfalls for young adults | no hits",
+    "timestamp": "2026-05-29T13:16:34.165539"
+  },
+  {
+    "log_id": "614da60d",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the most common financial pitfalls for young adults? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:16:34.165539"
+  },
+  {
+    "log_id": "01b075ea",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_08",
+    "value_summary": "q=What are the most common financial pitfalls for young adults | 5a9962:0.95; fd5f28:0.94; 3238ed:0.88; f13bcf:0.87; 40261f:0.83",
+    "timestamp": "2026-05-29T13:16:34.172519"
+  },
+  {
+    "log_id": "4f0b04d1",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_08",
+    "value_summary": "query=What are the most common financial pitfalls for young adults? | top_k=5 | 5a9962:0.95; fd5f28:0.94; 3238ed:0.88; f13bcf:0.87; 40261f:0.83",
+    "timestamp": "2026-05-29T13:16:34.172519"
+  },
+  {
+    "log_id": "94ac487a",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_08 q=What are the most common financial pitfalls for yo \u2192 5 chunks after rerank",
+    "timestamp": "2026-05-29T13:16:34.172519"
+  },
+  {
+    "log_id": "c48c41c4",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_08",
+    "value_summary": "5 chunks for query: How can readers avoid lifestyle inflation?",
+    "timestamp": "2026-05-29T13:16:57.739479"
+  },
+  {
+    "log_id": "37f663d6",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_08 q=How can readers avoid lifestyle inflation? \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:16:57.740478"
+  },
+  {
+    "log_id": "dc2bda54",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How can readers avoid lifestyle inflation? | no hits",
+    "timestamp": "2026-05-29T13:16:57.740478"
+  },
+  {
+    "log_id": "09012df7",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How can readers avoid lifestyle inflation? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:16:57.740478"
+  },
+  {
+    "log_id": "82933424",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_08",
+    "value_summary": "q=How can readers avoid lifestyle inflation? | f13bcf:1.00; a87ab6:0.82; 123212:0.79; 5a9962:0.78; 946fc3:0.78",
+    "timestamp": "2026-05-29T13:16:57.749453"
+  },
+  {
+    "log_id": "154ae2e3",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_08",
+    "value_summary": "query=How can readers avoid lifestyle inflation? | top_k=10 | f13bcf:1.00; a87ab6:0.82; 123212:0.79; 5a9962:0.78; 946fc3:0.78",
+    "timestamp": "2026-05-29T13:16:57.749453"
+  },
+  {
+    "log_id": "178d0dd5",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_08 q=How can readers avoid lifestyle inflation? \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T13:16:57.752444"
+  },
+  {
+    "log_id": "0851cf60",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_08",
+    "value_summary": "5 chunks for query: What are the warning signs of financial scams?",
+    "timestamp": "2026-05-29T13:17:20.014539"
+  },
+  {
+    "log_id": "91a36ae1",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_08 q=What are the warning signs of financial scams? \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:17:20.016533"
+  },
+  {
+    "log_id": "a02def5a",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the warning signs of financial scams? | no hits",
+    "timestamp": "2026-05-29T13:17:20.016533"
+  },
+  {
+    "log_id": "828201ec",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the warning signs of financial scams? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:17:20.016533"
+  },
+  {
+    "log_id": "9951b8e9",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_08",
+    "value_summary": "q=What are the warning signs of financial scams? | 0ac664:1.00; 022295:0.59; 40261f:0.56; f13bcf:0.49; fd5f28:0.48",
+    "timestamp": "2026-05-29T13:17:20.028503"
+  },
+  {
+    "log_id": "dd6850b2",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_08",
+    "value_summary": "query=What are the warning signs of financial scams? | top_k=14 | 0ac664:1.00; 022295:0.59; 40261f:0.56; f13bcf:0.49; fd5f28:0.48",
+    "timestamp": "2026-05-29T13:17:20.028503"
+  },
+  {
+    "log_id": "2b69e112",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_08 q=What are the warning signs of financial scams? \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T13:17:20.032490"
+  },
+  {
+    "log_id": "43e8e8ca",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_09",
+    "value_summary": "5 chunks for query: What are the most common ways to build multiple income streams?",
+    "timestamp": "2026-05-29T13:17:47.428582"
+  },
+  {
+    "log_id": "662ebcba",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_09 q=What are the most common ways to build multiple income strea \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:17:47.429580"
+  },
+  {
+    "log_id": "beca7689",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the most common ways to build multiple income strea | no hits",
+    "timestamp": "2026-05-29T13:17:47.429580"
+  },
+  {
+    "log_id": "ce61e7c0",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the most common ways to build multiple income streams? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:17:47.429580"
+  },
+  {
+    "log_id": "ed4fb38d",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_09",
+    "value_summary": "q=What are the most common ways to build multiple income strea | 7d2b10:1.00; 582e20:0.89; 19f1e8:0.33; 44257b:0.32; 42eda6:0.13",
+    "timestamp": "2026-05-29T13:17:47.436561"
+  },
+  {
+    "log_id": "77a877d9",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_09",
+    "value_summary": "query=What are the most common ways to build multiple income streams? | top_k=5 | 7d2b10:1.00; 582e20:0.89; 19f1e8:0.33; 44257b:0.32; 42eda6:0.13",
+    "timestamp": "2026-05-29T13:17:47.436561"
+  },
+  {
+    "log_id": "9ab79cbf",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_09 q=What are the most common ways to build multiple in \u2192 5 chunks after rerank",
+    "timestamp": "2026-05-29T13:17:47.437559"
+  },
+  {
+    "log_id": "9f81c025",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_09",
+    "value_summary": "5 chunks for query: How can readers prioritize building additional income streams?",
+    "timestamp": "2026-05-29T13:18:03.352377"
+  },
+  {
+    "log_id": "7531de99",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_09 q=How can readers prioritize building additional income stream \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:18:03.353379"
+  },
+  {
+    "log_id": "bdd22eaa",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How can readers prioritize building additional income stream | no hits",
+    "timestamp": "2026-05-29T13:18:03.354374"
+  },
+  {
+    "log_id": "3d958db0",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How can readers prioritize building additional income streams? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:18:03.354374"
+  },
+  {
+    "log_id": "0403fa93",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_09",
+    "value_summary": "q=How can readers prioritize building additional income stream | 19f1e8:1.00; 7d2b10:0.91; 152f60:0.78; 243c47:0.68; 92f486:0.63",
+    "timestamp": "2026-05-29T13:18:03.361353"
+  },
+  {
+    "log_id": "eb4b4537",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_09",
+    "value_summary": "query=How can readers prioritize building additional income streams? | top_k=10 | 19f1e8:1.00; 7d2b10:0.91; 152f60:0.78; 243c47:0.68; 92f486:0.63",
+    "timestamp": "2026-05-29T13:18:03.361353"
+  },
+  {
+    "log_id": "2a763049",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_09 q=How can readers prioritize building additional inc \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T13:18:03.363348"
+  },
+  {
+    "log_id": "acfc2a60",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_09",
+    "value_summary": "5 chunks for query: What role does entrepreneurship play in building multiple income streams?",
+    "timestamp": "2026-05-29T13:18:20.536772"
+  },
+  {
+    "log_id": "860e0e94",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_09 q=What role does entrepreneurship play in building multiple in \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:18:20.537771"
+  },
+  {
+    "log_id": "935eec94",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What role does entrepreneurship play in building multiple in | no hits",
+    "timestamp": "2026-05-29T13:18:20.537771"
+  },
+  {
+    "log_id": "b9425983",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What role does entrepreneurship play in building multiple income streams? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:18:20.538768"
+  },
+  {
+    "log_id": "769eb89e",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_09",
+    "value_summary": "q=What role does entrepreneurship play in building multiple in | 7d2b10:1.00; 243c47:0.87; ea783b:0.82; 551db7:0.74; 833640:0.70",
+    "timestamp": "2026-05-29T13:18:20.548741"
+  },
+  {
+    "log_id": "a14613a5",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_09",
+    "value_summary": "query=What role does entrepreneurship play in building multiple income streams? | top_k=15 | 7d2b10:1.00; 243c47:0.87; ea783b:0.82; 551db7:0.74; 833640:0.70",
+    "timestamp": "2026-05-29T13:18:20.548741"
+  },
+  {
+    "log_id": "90d4b671",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_09 q=What role does entrepreneurship play in building m \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T13:18:20.551734"
+  },
+  {
+    "log_id": "068b9a07",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_10",
+    "value_summary": "5 chunks for query: What are the most common obstacles to achieving financial freedom?",
+    "timestamp": "2026-05-29T13:18:35.315009"
+  },
+  {
+    "log_id": "a360b569",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_10 q=What are the most common obstacles to achieving financial fr \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:18:35.316004"
+  },
+  {
+    "log_id": "dedd1750",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the most common obstacles to achieving financial fr | no hits",
+    "timestamp": "2026-05-29T13:18:35.316004"
+  },
+  {
+    "log_id": "b3448c1f",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the most common obstacles to achieving financial freedom? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:18:35.316004"
+  },
+  {
+    "log_id": "fc9713db",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_10",
+    "value_summary": "q=What are the most common obstacles to achieving financial fr | 1dad28:0.93; 161f9c:0.85; 4914da:0.70; f9575d:0.62; 8640ec:0.14",
+    "timestamp": "2026-05-29T13:18:35.321988"
+  },
+  {
+    "log_id": "5329cdae",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_10",
+    "value_summary": "query=What are the most common obstacles to achieving financial freedom? | top_k=5 | 1dad28:0.93; 161f9c:0.85; 4914da:0.70; f9575d:0.62; 8640ec:0.14",
+    "timestamp": "2026-05-29T13:18:35.321988"
+  },
+  {
+    "log_id": "fa803f2a",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_10 q=What are the most common obstacles to achieving fi \u2192 5 chunks after rerank",
+    "timestamp": "2026-05-29T13:18:35.322985"
+  },
+  {
+    "log_id": "1ed3eacc",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_10",
+    "value_summary": "5 chunks for query: How can readers stay motivated and disciplined?",
+    "timestamp": "2026-05-29T13:18:49.479550"
+  },
+  {
+    "log_id": "2e176d61",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_10 q=How can readers stay motivated and disciplined? \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:18:49.481544"
+  },
+  {
+    "log_id": "de13240b",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How can readers stay motivated and disciplined? | no hits",
+    "timestamp": "2026-05-29T13:18:49.481544"
+  },
+  {
+    "log_id": "94788b94",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How can readers stay motivated and disciplined? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:18:49.481544"
+  },
+  {
+    "log_id": "9bfdec6f",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_10",
+    "value_summary": "q=How can readers stay motivated and disciplined? | d94bcf:1.00; 1dad28:0.63; 161f9c:0.60; 0b14d2:0.60; 22225f:0.58",
+    "timestamp": "2026-05-29T13:18:49.488525"
+  },
+  {
+    "log_id": "06af15a2",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_10",
+    "value_summary": "query=How can readers stay motivated and disciplined? | top_k=6 | d94bcf:1.00; 1dad28:0.63; 161f9c:0.60; 0b14d2:0.60; 22225f:0.58",
+    "timestamp": "2026-05-29T13:18:49.488525"
+  },
+  {
+    "log_id": "4e615367",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_10 q=How can readers stay motivated and disciplined? \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T13:18:49.489522"
+  },
+  {
+    "log_id": "db005164",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_10",
+    "value_summary": "5 chunks for query: What role does community and support play in achieving financial freedom?",
+    "timestamp": "2026-05-29T13:19:09.820756"
+  },
+  {
+    "log_id": "110a2dac",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_10 q=What role does community and support play in achieving finan \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:19:09.821753"
+  },
+  {
+    "log_id": "068e5ecd",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What role does community and support play in achieving finan | no hits",
+    "timestamp": "2026-05-29T13:19:09.821753"
+  },
+  {
+    "log_id": "0c5ac193",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What role does community and support play in achieving financial freedom? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:19:09.821753"
+  },
+  {
+    "log_id": "15a63388",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_10",
+    "value_summary": "q=What role does community and support play in achieving finan | 43b7b3:1.00; 75fb85:0.81; d94bcf:0.76; 1dad28:0.72; 161f9c:0.66",
+    "timestamp": "2026-05-29T13:19:09.829732"
+  },
+  {
+    "log_id": "61e376cb",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_10",
+    "value_summary": "query=What role does community and support play in achieving financial freedom? | top_k=15 | 43b7b3:1.00; 75fb85:0.81; d94bcf:0.76; 1dad28:0.72; 161f9c:0.66",
+    "timestamp": "2026-05-29T13:19:09.829732"
+  },
+  {
+    "log_id": "316798a3",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_10 q=What role does community and support play in achie \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T13:19:09.832725"
+  },
+  {
+    "log_id": "d6697069",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_01",
+    "value_summary": "5 chunks for query: Why Money Matters This chapter introduces the importance of financial literacy a",
+    "timestamp": "2026-05-29T13:19:33.083764"
+  },
+  {
+    "log_id": "58c4b907",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_01 q=Why Money Matters This chapter introduces the importance of  \u2192 5 chunks",
+    "timestamp": "2026-05-29T13:19:33.084761"
+  },
+  {
+    "log_id": "c5c2362c",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=Why Money Matters This chapter introduces the importance of  | no hits",
+    "timestamp": "2026-05-29T13:19:33.084761"
+  },
+  {
+    "log_id": "9ae400cb",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=Why Money Matters This chapter introduces the importance of financial literacy a | top_k=0 | no hits",
+    "timestamp": "2026-05-29T13:19:33.084761"
+  },
+  {
+    "log_id": "8cbaec75",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_01",
+    "value_summary": "q=Why Money Matters This chapter introduces the importance of  | a9783d:0.95; 8f2b6f:0.90; 6eeda0:0.87; ef038c:0.82; 9d507c:0.75",
+    "timestamp": "2026-05-29T13:19:33.094735"
+  },
+  {
+    "log_id": "42117a77",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/ch_01",
+    "value_summary": "query=Why Money Matters This chapter introduces the importance of financial literacy a | top_k=18 | a9783d:0.95; 8f2b6f:0.90; 6eeda0:0.87; ef038c:0.82; 9d507c:0.75",
+    "timestamp": "2026-05-29T13:19:33.094735"
+  },
+  {
+    "log_id": "692a666b",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_01 q=Why Money Matters This chapter introduces the impo \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T13:19:33.099721"
+  },
+  {
+    "log_id": "720e1e14",
+    "run_id": "686bad15-07dc-47ba-ab8d-ec61cf2a05b5",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch1",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-29T13:19:33.099721"
+  }
+]

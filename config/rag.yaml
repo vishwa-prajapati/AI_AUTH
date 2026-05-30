@@ -1,0 +1,38 @@
+# RAG configuration — chunking, embeddings, hybrid retrieval (PDF requirement)
+
+enabled: true
+
+vector_store:
+  backend: memory   # chromadb PersistentClient crashes on this machine; use in-memory BM25
+  persist_root: memory/vectorstore/chroma
+
+chunking:
+  chunk_size: 512
+  chunk_overlap: 64
+
+embedding:
+  model: "all-MiniLM-L6-v2"
+  # If torch fails on Windows (WinError 193), pipeline uses hash+BM25 automatically
+  use_sentence_transformers: false  # disabled: torch DLL crash on this machine (WinError 1114); uses hash+BM25
+
+retrieval:
+  top_k: 6
+  hybrid_alpha: 0.65   # 0 = BM25 only, 1 = dense only
+  min_score: 0.05
+
+rerank:
+  enabled: true
+  fetch_k: 18          # candidates before rerank (top_k * 3)
+
+# PDF: tool use — reference docs ingested at run start (optional upload)
+sources:
+  auto_load_dir: "input/sources"   # also checks output/books/{run_id}/sources/
+
+web_search:
+  provider: tavily
+  max_results: 5
+  search_depth: basic
+
+synthesis:
+  # Researcher must ground answers in retrieved chunks only
+  require_citations: true

@@ -1,0 +1,12 @@
+[
+  {
+    "prompt": "Continue this passage: You've been there, haven't you? Standing at the edge of exhaustion, wondering how you'll make it through the night shift.",
+    "chosen": "As a doctor, you've seen it all \u2013 from life-saving surgeries to comforting patients in their final hours. But what about you? How do you take care of yourself when the demands of the job are so high?",
+    "rejected": "You're just being lazy and need to work harder to take care of yourself."
+  },
+  {
+    "prompt": "Explain the consequences of burnout in healthcare professionals.",
+    "chosen": "Decreased job satisfaction is a significant concern, as it can lead to turnover and decreased morale among healthcare professionals. When you're burnt out, you're more likely to feel disconnected from your work, your patients, and your colleagues.",
+    "rejected": "Burnout is just a minor issue that doesn't affect anyone. You should just suck it up and keep working."
+  }
+]

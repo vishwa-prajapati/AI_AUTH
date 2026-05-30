@@ -1,0 +1,64 @@
+# =============================================================================
+# AIuthor — USER BOOK GENERATION CONFIG (edit this file for live demos)
+# =============================================================================
+# The assessment PDF describes sample tests (A–D) in config/test_cases.yaml.
+# For live generation, set YOUR defaults here; the UI and API pre-fill from
+# this file. You can still override any field per run in the UI or API body.
+# =============================================================================
+
+limits:
+  num_chapters:
+    min: 1
+    max: 30
+    default: 5
+  words_per_chapter:
+    min: 500
+    max: 10000
+    default: 2500
+  named_characters:
+    max: 12
+    min: 0
+  research_queries_per_chapter:
+    min: 3
+    max: 5
+
+# Default brief when opening the UI or calling API without optional fields
+defaults:
+  topic: ""
+  reader_profile: ""
+  genre: non_fiction
+  tonality: conversational
+  num_chapters: 5
+  words_per_chapter: 2500
+  author_name: AIuthor
+  book_title: null
+  subtitle: null
+  special_instructions: ""
+  # Fiction / novella: list character names (writer & planner use these)
+  characters: []
+
+# Genres where at least one character name is recommended
+fiction:
+  genres_requiring_characters:
+    - fiction
+    - novella
+  min_characters_when_required: 1
+
+# Optional: quick presets for live demo (shown in UI dropdown)
+presets:
+  demo_short:
+    label: "Short demo (3 chapters)"
+    num_chapters: 3
+    words_per_chapter: 1500
+  demo_standard:
+    label: "Standard (5 chapters)"
+    num_chapters: 5
+    words_per_chapter: 2500
+  demo_full:
+    label: "Full guide (10 chapters)"
+    num_chapters: 10
+    words_per_chapter: 2500
+
+assessment_note: >
+  PDF rubric uses fixed test cases in test_cases.yaml (Test A: 10ch finance,
+  Test B: 5ch novella, Test C/D variants). Live reviewers configure books here.

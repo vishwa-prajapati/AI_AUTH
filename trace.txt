@@ -1,0 +1,16 @@
+2026-05-30 08:55:42.930 | INFO     | core.logging:setup_logging:76 | Logging initialized | stderr=INFO | log_dir=C:\Users\SHREE\Downloads\Gateway (2)\Gateway\output\logs
+2026-05-30 08:55:42.949 | INFO     | orchestrator.orchestrator:generate_book:133 | ============================================================
+2026-05-30 08:55:42.950 | INFO     | orchestrator.orchestrator:generate_book:134 | AIuthor Pipeline START | Run: abe56700-4e4c-49c6-977a-490e81260fdc
+2026-05-30 08:55:42.950 | INFO     | orchestrator.orchestrator:generate_book:135 | Topic: Personal Finance: Building Wealth from Zero
+2026-05-30 08:55:42.950 | INFO     | orchestrator.orchestrator:generate_book:136 | Tonality: conversational | Chapters: 10
+2026-05-30 08:55:42.951 | INFO     | orchestrator.orchestrator:generate_book:139 | ============================================================
+
+======================================================================
+  AIuthor | TEST A
+  Personal Finance Guide — Conversational — 10 Chapters
+======================================================================
+
+> PLANNER Building book outline...
+2026-05-30 08:55:48.920 | INFO     | llm_client:chat:256 | [planner] llama-3.3-70b-versatile | 2803 tokens ($0.0021) | 5.8s
+2026-05-30 08:55:48.922 | SUCCESS  | agents.agents:run:130 | [Planner] 'Wealth from Scratch' — 10 chapters
+> RESEARCHER Researching 10 chapters...

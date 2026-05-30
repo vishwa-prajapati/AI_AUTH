@@ -1,0 +1,41 @@
+# Pipeline defaults — override via env where noted in core/config.py
+
+generation:
+  chapter_word_target: 2500
+  max_research_queries_per_chapter: 5
+  writer_temperature: 0.75
+  researcher_temperature: 0.2
+  editor_temperature: 0.4
+  assembler_temperature: 0.6
+  # Groq free/on-demand rejects requests whose prompt + max_tokens exceed TPM.
+  # The client also enforces max_request_tokens_free_tier before each call.
+  max_request_tokens_free_tier: 5500
+  min_completion_tokens: 512
+  max_tokens_chapter: 4500
+  max_tokens_research: 2000
+
+book_output:
+  isbn_placeholder: "978-0-000000-00-0"
+  publisher_name: "AIuthor Press"
+  page_margin_inches: 1.25
+  body_font_size: 11
+
+agent_models:
+  planner: LARGE
+  researcher: SMALL
+  writer: LARGE
+  humanizer: LARGE
+  editor: LARGE
+  fact_checker: SMALL
+  memory_keeper: SMALL
+  assembler: LARGE
+  evaluator: SMALL
+  tonality_calibrator: SMALL
+
+groq_pricing_per_million:
+  llama-3.3-70b-versatile:
+    input: 0.59
+    output: 0.79
+  llama-3.1-8b-instant:
+    input: 0.05
+    output: 0.08

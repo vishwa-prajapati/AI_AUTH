@@ -1,0 +1,322 @@
+[
+  {
+    "trace_id": "c1fd8e8f",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "planner",
+    "status": "completed",
+    "input_summary": "Topic: Personal Finance: Building Wealth from Zero",
+    "output_summary": "Outline: Building Wealth from Zero: A Practical Guide to Personal Finance | 10 chapters",
+    "started_at": "2026-05-29T08:26:35.058297",
+    "completed_at": "2026-05-29T08:26:39.111904",
+    "duration_seconds": 4.0536065101623535,
+    "token_usage": {
+      "prompt_tokens": 563,
+      "completion_tokens": 2246,
+      "total_tokens": 2809,
+      "model": "llama-3.1-8b-instant",
+      "cost_usd": 0.00020783000000000002
+    },
+    "error": null,
+    "retries": 0
+  },
+  {
+    "trace_id": "33ae4642",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "status": "completed",
+    "input_summary": "Ch1: Breaking Free from Financial Anxiety",
+    "output_summary": "3 queries completed",
+    "started_at": "2026-05-29T08:26:39.134336",
+    "completed_at": "2026-05-29T08:27:19.761239",
+    "duration_seconds": 40.62690305709839,
+    "token_usage": {
+      "prompt_tokens": 4718,
+      "completion_tokens": 1064,
+      "total_tokens": 5782,
+      "model": "",
+      "cost_usd": 0.00032102000000000004
+    },
+    "error": null,
+    "retries": 0
+  },
+  {
+    "trace_id": "f19e1095",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "status": "completed",
+    "input_summary": "Ch2: Assessing Your Financial Situation",
+    "output_summary": "3 queries completed",
+    "started_at": "2026-05-29T08:27:19.761239",
+    "completed_at": "2026-05-29T08:28:10.580591",
+    "duration_seconds": 50.8193519115448,
+    "token_usage": {
+      "prompt_tokens": 3156,
+      "completion_tokens": 693,
+      "total_tokens": 3849,
+      "model": "",
+      "cost_usd": 0.00021324
+    },
+    "error": null,
+    "retries": 0
+  },
+  {
+    "trace_id": "b5fb6c38",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "status": "completed",
+    "input_summary": "Ch3: Building an Emergency Fund",
+    "output_summary": "3 queries completed",
+    "started_at": "2026-05-29T08:28:10.580591",
+    "completed_at": "2026-05-29T08:29:30.269681",
+    "duration_seconds": 79.68909072875977,
+    "token_usage": {
+      "prompt_tokens": 3022,
+      "completion_tokens": 855,
+      "total_tokens": 3877,
+      "model": "",
+      "cost_usd": 0.0002195
+    },
+    "error": null,
+    "retries": 0
+  },
+  {
+    "trace_id": "1048ee52",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "status": "completed",
+    "input_summary": "Ch4: Understanding Credit Scores",
+    "output_summary": "3 queries completed",
+    "started_at": "2026-05-29T08:29:30.269681",
+    "completed_at": "2026-05-29T08:30:31.088928",
+    "duration_seconds": 60.819246768951416,
+    "token_usage": {
+      "prompt_tokens": 3566,
+      "completion_tokens": 1146,
+      "total_tokens": 4712,
+      "model": "",
+      "cost_usd": 0.00026998
+    },
+    "error": null,
+    "retries": 0
+  },
+  {
+    "trace_id": "821b18b7",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "status": "completed",
+    "input_summary": "Ch5: Investing for the Future",
+    "output_summary": "3 queries completed",
+    "started_at": "2026-05-29T08:30:31.089930",
+    "completed_at": "2026-05-29T08:31:15.724530",
+    "duration_seconds": 44.6346001625061,
+    "token_usage": {
+      "prompt_tokens": 3390,
+      "completion_tokens": 972,
+      "total_tokens": 4362,
+      "model": "",
+      "cost_usd": 0.00024726
+    },
+    "error": null,
+    "retries": 0
+  },
+  {
+    "trace_id": "aef62d2e",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "status": "completed",
+    "input_summary": "Ch6: Taxes and Financial Planning",
+    "output_summary": "3 queries completed",
+    "started_at": "2026-05-29T08:31:15.724530",
+    "completed_at": "2026-05-29T08:32:07.216792",
+    "duration_seconds": 51.49226140975952,
+    "token_usage": {
+      "prompt_tokens": 3987,
+      "completion_tokens": 1066,
+      "total_tokens": 5053,
+      "model": "",
+      "cost_usd": 0.00028463
+    },
+    "error": null,
+    "retries": 0
+  },
+  {
+    "trace_id": "67c18480",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "status": "completed",
+    "input_summary": "Ch7: Debt Management and Credit",
+    "output_summary": "3 queries completed",
+    "started_at": "2026-05-29T08:32:07.216792",
+    "completed_at": "2026-05-29T08:33:21.046302",
+    "duration_seconds": 73.82951045036316,
+    "token_usage": {
+      "prompt_tokens": 3525,
+      "completion_tokens": 947,
+      "total_tokens": 4472,
+      "model": "",
+      "cost_usd": 0.00025201
+    },
+    "error": null,
+    "retries": 0
+  },
+  {
+    "trace_id": "6e4f7964",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "status": "completed",
+    "input_summary": "Ch8: Retirement Planning and Savings",
+    "output_summary": "3 queries completed",
+    "started_at": "2026-05-29T08:33:21.047300",
+    "completed_at": "2026-05-29T08:35:27.069197",
+    "duration_seconds": 126.02189707756042,
+    "token_usage": {
+      "prompt_tokens": 3898,
+      "completion_tokens": 1089,
+      "total_tokens": 4987,
+      "model": "",
+      "cost_usd": 0.00028202
+    },
+    "error": null,
+    "retries": 0
+  },
+  {
+    "trace_id": "555e74e6",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "status": "completed",
+    "input_summary": "Ch9: Building Multiple Income Streams",
+    "output_summary": "3 queries completed",
+    "started_at": "2026-05-29T08:35:27.069197",
+    "completed_at": "2026-05-29T08:36:14.632967",
+    "duration_seconds": 47.563769817352295,
+    "token_usage": {
+      "prompt_tokens": 3594,
+      "completion_tokens": 941,
+      "total_tokens": 4535,
+      "model": "",
+      "cost_usd": 0.00025498000000000003
+    },
+    "error": null,
+    "retries": 0
+  },
+  {
+    "trace_id": "de96aaac",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "status": "completed",
+    "input_summary": "Ch10: Achieving Financial Independence",
+    "output_summary": "3 queries completed",
+    "started_at": "2026-05-29T08:36:14.632967",
+    "completed_at": "2026-05-29T08:36:59.829070",
+    "duration_seconds": 45.19610261917114,
+    "token_usage": {
+      "prompt_tokens": 2362,
+      "completion_tokens": 755,
+      "total_tokens": 3117,
+      "model": "",
+      "cost_usd": 0.0001785
+    },
+    "error": null,
+    "retries": 0
+  },
+  {
+    "trace_id": "67fcbef3",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "writer",
+    "status": "completed",
+    "input_summary": "Ch1: Breaking Free from Financial Anxiety",
+    "output_summary": "943 words written",
+    "started_at": "2026-05-29T08:36:59.839043",
+    "completed_at": "2026-05-29T08:37:31.977200",
+    "duration_seconds": 32.13815641403198,
+    "token_usage": {
+      "prompt_tokens": 2167,
+      "completion_tokens": 1204,
+      "total_tokens": 3371,
+      "model": "llama-3.1-8b-instant",
+      "cost_usd": 0.00020467
+    },
+    "error": null,
+    "retries": 0
+  },
+  {
+    "trace_id": "d976fbf0",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "humanizer",
+    "status": "completed",
+    "input_summary": "Ch1: Breaking Free from Financial Anxiety",
+    "output_summary": "Humanized 976 words | 1 tells remaining",
+    "started_at": "2026-05-29T08:37:31.977200",
+    "completed_at": "2026-05-29T08:38:57.179490",
+    "duration_seconds": 85.20129156112671,
+    "token_usage": {
+      "prompt_tokens": 2007,
+      "completion_tokens": 1245,
+      "total_tokens": 3252,
+      "model": "llama-3.1-8b-instant",
+      "cost_usd": 0.00019995
+    },
+    "error": null,
+    "retries": 0
+  },
+  {
+    "trace_id": "8fc93c63",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "editor",
+    "status": "completed",
+    "input_summary": "Ch1: Breaking Free from Financial Anxiety",
+    "output_summary": "Edited: 634 words | 6 edit notes",
+    "started_at": "2026-05-29T08:38:57.179490",
+    "completed_at": "2026-05-29T08:39:27.422558",
+    "duration_seconds": 30.24306845664978,
+    "token_usage": {
+      "prompt_tokens": 1719,
+      "completion_tokens": 884,
+      "total_tokens": 2603,
+      "model": "llama-3.1-8b-instant",
+      "cost_usd": 0.00015667
+    },
+    "error": null,
+    "retries": 0
+  },
+  {
+    "trace_id": "7febbf98",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "writer",
+    "status": "completed",
+    "input_summary": "Ch1: Breaking Free from Financial Anxiety",
+    "output_summary": "1140 words written",
+    "started_at": "2026-05-29T08:39:27.424555",
+    "completed_at": "2026-05-29T08:39:58.373414",
+    "duration_seconds": 30.948858976364136,
+    "token_usage": {
+      "prompt_tokens": 2204,
+      "completion_tokens": 1350,
+      "total_tokens": 3554,
+      "model": "llama-3.1-8b-instant",
+      "cost_usd": 0.0002182
+    },
+    "error": null,
+    "retries": 0
+  },
+  {
+    "trace_id": "7db949ac",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "humanizer",
+    "status": "failed",
+    "input_summary": "Ch1: Breaking Free from Financial Anxiety",
+    "output_summary": "",
+    "started_at": "2026-05-29T08:39:58.374412",
+    "completed_at": "2026-05-29T08:43:58.024527",
+    "duration_seconds": 239.65011501312256,
+    "token_usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "model": "",
+      "cost_usd": 0.0
+    },
+    "error": "[humanizer] Exhausted 5 attempts",
+    "retries": 0
+  }
+]

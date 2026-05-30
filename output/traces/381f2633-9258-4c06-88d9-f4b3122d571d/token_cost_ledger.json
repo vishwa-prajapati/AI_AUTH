@@ -1,0 +1,71 @@
+{
+  "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+  "total_tokens": 262330,
+  "total_cost_usd": 0.017817,
+  "total_duration_seconds": 3046.276563644409,
+  "per_agent": {
+    "planner": {
+      "tokens": 2508,
+      "cost": 0.00018375,
+      "calls": 1
+    },
+    "researcher": {
+      "tokens": 17309,
+      "cost": 0.0009505,
+      "calls": 30
+    },
+    "writer": {
+      "tokens": 71637,
+      "cost": 0.004341660000000001,
+      "calls": 20
+    },
+    "humanizer": {
+      "tokens": 62805,
+      "cost": 0.0037832700000000005,
+      "calls": 20
+    },
+    "editor": {
+      "tokens": 52506,
+      "cost": 0.00520579,
+      "calls": 20
+    },
+    "fact_checker": {
+      "tokens": 16369,
+      "cost": 0.00098309,
+      "calls": 10
+    },
+    "memory_keeper": {
+      "tokens": 31062,
+      "cost": 0.0018820499999999997,
+      "calls": 17
+    },
+    "tonality_calibrator": {
+      "tokens": 1202,
+      "cost": 7.318e-05,
+      "calls": 1
+    },
+    "assembler": {
+      "tokens": 5802,
+      "cost": 0.00035364,
+      "calls": 3
+    },
+    "evaluator": {
+      "tokens": 1130,
+      "cost": 6.0370000000000006e-05,
+      "calls": 1
+    }
+  },
+  "per_model": {
+    "llama-3.1-8b-instant": {
+      "tokens": 259148,
+      "cost": 0.01570132,
+      "calls": 122
+    },
+    "llama-3.3-70b-versatile": {
+      "tokens": 3182,
+      "cost": 0.00211598,
+      "calls": 1
+    }
+  },
+  "generated_at": "2026-05-30T04:34:30.047122"
+}

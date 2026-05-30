@@ -1,0 +1,22 @@
+[
+  {
+    "trace_id": "28e4b3bb",
+    "run_id": "7a4aca8d-84ec-4c41-bf51-2067d4d07702",
+    "agent_name": "planner",
+    "status": "failed",
+    "input_summary": "Topic: Personal Finance: Building Wealth from Zero",
+    "output_summary": "",
+    "started_at": "2026-05-30T03:26:23.445071",
+    "completed_at": "2026-05-30T03:26:24.037590",
+    "duration_seconds": 0.5925188064575195,
+    "token_usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "model": "",
+      "cost_usd": 0.0
+    },
+    "error": "[planner] Exhausted 5 attempts",
+    "retries": 0
+  }
+]

@@ -1,0 +1,4637 @@
+[
+  {
+    "log_id": "a066264e",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_01",
+    "value_summary": "5 chunks for query: What are the most common financial stressors among young adults?",
+    "timestamp": "2026-05-30T03:43:49.099457"
+  },
+  {
+    "log_id": "d4a1212f",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_01 q=What are the most common financial stressors among young adu \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:43:49.101712"
+  },
+  {
+    "log_id": "440c81a7",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the most common financial stressors among young adu | no hits",
+    "timestamp": "2026-05-30T03:43:49.105415"
+  },
+  {
+    "log_id": "ceb49a55",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the most common financial stressors among young adults? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:43:49.105415"
+  },
+  {
+    "log_id": "808036b1",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_01",
+    "value_summary": "q=What are the most common financial stressors among young adu | no hits",
+    "timestamp": "2026-05-30T03:43:49.105415"
+  },
+  {
+    "log_id": "27e16f80",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_01",
+    "value_summary": "query=What are the most common financial stressors among young adults? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:43:49.105415"
+  },
+  {
+    "log_id": "823cdc99",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_01 q=What are the most common financial stressors among \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:43:49.106456"
+  },
+  {
+    "log_id": "1efd4b42",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_01",
+    "value_summary": "5 chunks for query: How does financial anxiety impact mental health?",
+    "timestamp": "2026-05-30T03:44:20.135812"
+  },
+  {
+    "log_id": "01d22f95",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_01 q=How does financial anxiety impact mental health? \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:44:20.137866"
+  },
+  {
+    "log_id": "2eab3131",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How does financial anxiety impact mental health? | no hits",
+    "timestamp": "2026-05-30T03:44:20.137866"
+  },
+  {
+    "log_id": "249340d4",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How does financial anxiety impact mental health? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:44:20.137866"
+  },
+  {
+    "log_id": "35274750",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_01",
+    "value_summary": "q=How does financial anxiety impact mental health? | no hits",
+    "timestamp": "2026-05-30T03:44:20.137866"
+  },
+  {
+    "log_id": "f378327e",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_01",
+    "value_summary": "query=How does financial anxiety impact mental health? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:44:20.137866"
+  },
+  {
+    "log_id": "d768a009",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_01 q=How does financial anxiety impact mental health? \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:44:20.138863"
+  },
+  {
+    "log_id": "7256e36b",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_01",
+    "value_summary": "5 chunks for query: What are some effective strategies for managing financial anxiety?",
+    "timestamp": "2026-05-30T03:44:22.886259"
+  },
+  {
+    "log_id": "aa2fab17",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_01 q=What are some effective strategies for managing financial an \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:44:22.889260"
+  },
+  {
+    "log_id": "ef4459b4",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are some effective strategies for managing financial an | no hits",
+    "timestamp": "2026-05-30T03:44:22.889260"
+  },
+  {
+    "log_id": "5f30a704",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are some effective strategies for managing financial anxiety? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:44:22.889260"
+  },
+  {
+    "log_id": "fed461b2",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_01",
+    "value_summary": "q=What are some effective strategies for managing financial an | no hits",
+    "timestamp": "2026-05-30T03:44:22.889260"
+  },
+  {
+    "log_id": "2b9ebc66",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_01",
+    "value_summary": "query=What are some effective strategies for managing financial anxiety? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:44:22.889260"
+  },
+  {
+    "log_id": "92277177",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_01 q=What are some effective strategies for managing fi \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:44:22.890257"
+  },
+  {
+    "log_id": "5dbd2a65",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_02",
+    "value_summary": "5 chunks for query: What are the most effective ways to track expenses?",
+    "timestamp": "2026-05-30T03:44:25.425745"
+  },
+  {
+    "log_id": "55ae892f",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_02 q=What are the most effective ways to track expenses? \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:44:25.429771"
+  },
+  {
+    "log_id": "8aecbbe2",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the most effective ways to track expenses? | no hits",
+    "timestamp": "2026-05-30T03:44:25.429771"
+  },
+  {
+    "log_id": "37e578e2",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the most effective ways to track expenses? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:44:25.429771"
+  },
+  {
+    "log_id": "844b0ee1",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_02",
+    "value_summary": "q=What are the most effective ways to track expenses? | no hits",
+    "timestamp": "2026-05-30T03:44:25.429771"
+  },
+  {
+    "log_id": "805bef54",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_02",
+    "value_summary": "query=What are the most effective ways to track expenses? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:44:25.429771"
+  },
+  {
+    "log_id": "099be2d3",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_02 q=What are the most effective ways to track expenses \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:44:25.430768"
+  },
+  {
+    "log_id": "01cd351e",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_02",
+    "value_summary": "5 chunks for query: How do I create a budget that accounts for irregular income?",
+    "timestamp": "2026-05-30T03:44:28.730606"
+  },
+  {
+    "log_id": "5d6071d2",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_02 q=How do I create a budget that accounts for irregular income? \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:44:28.732601"
+  },
+  {
+    "log_id": "4e3b4fb6",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How do I create a budget that accounts for irregular income? | no hits",
+    "timestamp": "2026-05-30T03:44:28.732601"
+  },
+  {
+    "log_id": "4f597ce1",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How do I create a budget that accounts for irregular income? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:44:28.732601"
+  },
+  {
+    "log_id": "955163fe",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_02",
+    "value_summary": "q=How do I create a budget that accounts for irregular income? | no hits",
+    "timestamp": "2026-05-30T03:44:28.732601"
+  },
+  {
+    "log_id": "b012b603",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_02",
+    "value_summary": "query=How do I create a budget that accounts for irregular income? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:44:28.732601"
+  },
+  {
+    "log_id": "22569f84",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_02 q=How do I create a budget that accounts for irregul \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:44:28.732601"
+  },
+  {
+    "log_id": "101dc915",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_02",
+    "value_summary": "5 chunks for query: What are some strategies for improving credit scores?",
+    "timestamp": "2026-05-30T03:44:30.875242"
+  },
+  {
+    "log_id": "26794c82",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_02 q=What are some strategies for improving credit scores? \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:44:30.876474"
+  },
+  {
+    "log_id": "c54507c2",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are some strategies for improving credit scores? | no hits",
+    "timestamp": "2026-05-30T03:44:30.876474"
+  },
+  {
+    "log_id": "ca8e9938",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are some strategies for improving credit scores? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:44:30.876474"
+  },
+  {
+    "log_id": "7930a108",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_02",
+    "value_summary": "q=What are some strategies for improving credit scores? | no hits",
+    "timestamp": "2026-05-30T03:44:30.876474"
+  },
+  {
+    "log_id": "295a3d75",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_02",
+    "value_summary": "query=What are some strategies for improving credit scores? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:44:30.876474"
+  },
+  {
+    "log_id": "868bdaf7",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_02 q=What are some strategies for improving credit scor \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:44:30.877520"
+  },
+  {
+    "log_id": "34176074",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_03",
+    "value_summary": "5 chunks for query: What are the most effective budgeting strategies for young adults?",
+    "timestamp": "2026-05-30T03:45:02.463163"
+  },
+  {
+    "log_id": "32993d36",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_03 q=What are the most effective budgeting strategies for young a \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:45:02.464668"
+  },
+  {
+    "log_id": "5b3fc4ba",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the most effective budgeting strategies for young a | no hits",
+    "timestamp": "2026-05-30T03:45:02.464668"
+  },
+  {
+    "log_id": "07d88a48",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the most effective budgeting strategies for young adults? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:45:02.464668"
+  },
+  {
+    "log_id": "eaf72785",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_03",
+    "value_summary": "q=What are the most effective budgeting strategies for young a | no hits",
+    "timestamp": "2026-05-30T03:45:02.464668"
+  },
+  {
+    "log_id": "65da7a46",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_03",
+    "value_summary": "query=What are the most effective budgeting strategies for young adults? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:45:02.464668"
+  },
+  {
+    "log_id": "f1feb9ff",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_03 q=What are the most effective budgeting strategies f \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:45:02.464668"
+  },
+  {
+    "log_id": "973c6fe6",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_03",
+    "value_summary": "5 chunks for query: How can I prioritize needs over wants?",
+    "timestamp": "2026-05-30T03:45:04.782843"
+  },
+  {
+    "log_id": "0ac6bb25",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_03 q=How can I prioritize needs over wants? \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:45:04.785388"
+  },
+  {
+    "log_id": "02b98fd1",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How can I prioritize needs over wants? | no hits",
+    "timestamp": "2026-05-30T03:45:04.785388"
+  },
+  {
+    "log_id": "1311cfad",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How can I prioritize needs over wants? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:45:04.785388"
+  },
+  {
+    "log_id": "8387f84c",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_03",
+    "value_summary": "q=How can I prioritize needs over wants? | no hits",
+    "timestamp": "2026-05-30T03:45:04.785388"
+  },
+  {
+    "log_id": "1fdd2278",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_03",
+    "value_summary": "query=How can I prioritize needs over wants? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:45:04.785388"
+  },
+  {
+    "log_id": "e5c28ddc",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_03 q=How can I prioritize needs over wants? \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:45:04.786410"
+  },
+  {
+    "log_id": "6f0743ba",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_03",
+    "value_summary": "5 chunks for query: What are some apps and tools for automating savings and investments?",
+    "timestamp": "2026-05-30T03:45:29.897912"
+  },
+  {
+    "log_id": "ba45c458",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_03 q=What are some apps and tools for automating savings and inve \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:45:29.899343"
+  },
+  {
+    "log_id": "2d578fad",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are some apps and tools for automating savings and inve | no hits",
+    "timestamp": "2026-05-30T03:45:29.900444"
+  },
+  {
+    "log_id": "682e55ee",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are some apps and tools for automating savings and investments? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:45:29.900444"
+  },
+  {
+    "log_id": "dc332e7b",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_03",
+    "value_summary": "q=What are some apps and tools for automating savings and inve | no hits",
+    "timestamp": "2026-05-30T03:45:29.900444"
+  },
+  {
+    "log_id": "bfb43852",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_03",
+    "value_summary": "query=What are some apps and tools for automating savings and investments? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:45:29.900444"
+  },
+  {
+    "log_id": "6950be15",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_03 q=What are some apps and tools for automating saving \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:45:29.901523"
+  },
+  {
+    "log_id": "2902b70e",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_04",
+    "value_summary": "5 chunks for query: What are the most effective strategies for paying off high-interest debt?",
+    "timestamp": "2026-05-30T03:45:36.261667"
+  },
+  {
+    "log_id": "eedc35f9",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_04 q=What are the most effective strategies for paying off high-i \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:45:36.266323"
+  },
+  {
+    "log_id": "eb961e6d",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the most effective strategies for paying off high-i | no hits",
+    "timestamp": "2026-05-30T03:45:36.266323"
+  },
+  {
+    "log_id": "e22221e9",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the most effective strategies for paying off high-interest debt? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:45:36.266323"
+  },
+  {
+    "log_id": "6fa99b5e",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_04",
+    "value_summary": "q=What are the most effective strategies for paying off high-i | no hits",
+    "timestamp": "2026-05-30T03:45:36.266323"
+  },
+  {
+    "log_id": "bbf1ac4b",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_04",
+    "value_summary": "query=What are the most effective strategies for paying off high-interest debt? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:45:36.266323"
+  },
+  {
+    "log_id": "6cd2215d",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_04 q=What are the most effective strategies for paying  \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:45:36.268513"
+  },
+  {
+    "log_id": "80141df6",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_04",
+    "value_summary": "5 chunks for query: How can I negotiate with creditors?",
+    "timestamp": "2026-05-30T03:45:38.366321"
+  },
+  {
+    "log_id": "5e7fea81",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_04 q=How can I negotiate with creditors? \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:45:38.367326"
+  },
+  {
+    "log_id": "e02a5a9b",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How can I negotiate with creditors? | no hits",
+    "timestamp": "2026-05-30T03:45:38.367326"
+  },
+  {
+    "log_id": "7ddf2e4e",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How can I negotiate with creditors? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:45:38.367326"
+  },
+  {
+    "log_id": "f84259b1",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_04",
+    "value_summary": "q=How can I negotiate with creditors? | no hits",
+    "timestamp": "2026-05-30T03:45:38.367326"
+  },
+  {
+    "log_id": "9bd32c1d",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_04",
+    "value_summary": "query=How can I negotiate with creditors? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:45:38.367326"
+  },
+  {
+    "log_id": "f909d7d4",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_04 q=How can I negotiate with creditors? \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:45:38.367326"
+  },
+  {
+    "log_id": "171002fa",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_04",
+    "value_summary": "5 chunks for query: What are some alternatives to debt consolidation?",
+    "timestamp": "2026-05-30T03:45:47.583051"
+  },
+  {
+    "log_id": "590f2f92",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_04 q=What are some alternatives to debt consolidation? \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:45:47.584575"
+  },
+  {
+    "log_id": "e33dcefe",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are some alternatives to debt consolidation? | no hits",
+    "timestamp": "2026-05-30T03:45:47.585608"
+  },
+  {
+    "log_id": "e46dd993",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are some alternatives to debt consolidation? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:45:47.585608"
+  },
+  {
+    "log_id": "939764cf",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_04",
+    "value_summary": "q=What are some alternatives to debt consolidation? | no hits",
+    "timestamp": "2026-05-30T03:45:47.585608"
+  },
+  {
+    "log_id": "c77353ab",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_04",
+    "value_summary": "query=What are some alternatives to debt consolidation? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:45:47.585608"
+  },
+  {
+    "log_id": "5656d704",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_04 q=What are some alternatives to debt consolidation? \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:45:47.585608"
+  },
+  {
+    "log_id": "779defc7",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_05",
+    "value_summary": "5 chunks for query: What are the most effective ways to build an emergency fund?",
+    "timestamp": "2026-05-30T03:45:54.244596"
+  },
+  {
+    "log_id": "61953212",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_05 q=What are the most effective ways to build an emergency fund? \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:45:54.247202"
+  },
+  {
+    "log_id": "a7694c11",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the most effective ways to build an emergency fund? | no hits",
+    "timestamp": "2026-05-30T03:45:54.247202"
+  },
+  {
+    "log_id": "4323690b",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the most effective ways to build an emergency fund? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:45:54.247202"
+  },
+  {
+    "log_id": "35167909",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_05",
+    "value_summary": "q=What are the most effective ways to build an emergency fund? | no hits",
+    "timestamp": "2026-05-30T03:45:54.247202"
+  },
+  {
+    "log_id": "293aa63d",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_05",
+    "value_summary": "query=What are the most effective ways to build an emergency fund? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:45:54.247202"
+  },
+  {
+    "log_id": "e84ad544",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_05 q=What are the most effective ways to build an emerg \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:45:54.248199"
+  },
+  {
+    "log_id": "8246b751",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_05",
+    "value_summary": "5 chunks for query: How can I create a separate savings account?",
+    "timestamp": "2026-05-30T03:45:57.813939"
+  },
+  {
+    "log_id": "2027cf99",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_05 q=How can I create a separate savings account? \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:45:57.814470"
+  },
+  {
+    "log_id": "8ee6ca8b",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How can I create a separate savings account? | no hits",
+    "timestamp": "2026-05-30T03:45:57.814470"
+  },
+  {
+    "log_id": "b1b5b4d8",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How can I create a separate savings account? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:45:57.814470"
+  },
+  {
+    "log_id": "61ca04eb",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_05",
+    "value_summary": "q=How can I create a separate savings account? | no hits",
+    "timestamp": "2026-05-30T03:45:57.814470"
+  },
+  {
+    "log_id": "25d6df93",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_05",
+    "value_summary": "query=How can I create a separate savings account? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:45:57.814470"
+  },
+  {
+    "log_id": "56080091",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_05 q=How can I create a separate savings account? \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:45:57.815512"
+  },
+  {
+    "log_id": "475ea51f",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_05",
+    "value_summary": "5 chunks for query: What are some strategies for automating emergency fund contributions?",
+    "timestamp": "2026-05-30T03:46:01.186125"
+  },
+  {
+    "log_id": "00b1e524",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_05 q=What are some strategies for automating emergency fund contr \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:46:01.187128"
+  },
+  {
+    "log_id": "fe158ebf",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are some strategies for automating emergency fund contr | no hits",
+    "timestamp": "2026-05-30T03:46:01.187128"
+  },
+  {
+    "log_id": "db06f5da",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are some strategies for automating emergency fund contributions? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:46:01.187128"
+  },
+  {
+    "log_id": "2550857f",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_05",
+    "value_summary": "q=What are some strategies for automating emergency fund contr | no hits",
+    "timestamp": "2026-05-30T03:46:01.187128"
+  },
+  {
+    "log_id": "11dc9ba2",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_05",
+    "value_summary": "query=What are some strategies for automating emergency fund contributions? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:46:01.187128"
+  },
+  {
+    "log_id": "842f9591",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_05 q=What are some strategies for automating emergency  \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:46:01.188229"
+  },
+  {
+    "log_id": "0810ea4e",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_06",
+    "value_summary": "5 chunks for query: What are the most effective strategies for overcoming financial shame and guilt?",
+    "timestamp": "2026-05-30T03:46:03.985345"
+  },
+  {
+    "log_id": "32bc7b80",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_06 q=What are the most effective strategies for overcoming financ \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:46:03.986810"
+  },
+  {
+    "log_id": "61d8758b",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the most effective strategies for overcoming financ | no hits",
+    "timestamp": "2026-05-30T03:46:03.987807"
+  },
+  {
+    "log_id": "202c80e4",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the most effective strategies for overcoming financial shame and guilt? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:46:03.987807"
+  },
+  {
+    "log_id": "254f94fb",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_06",
+    "value_summary": "q=What are the most effective strategies for overcoming financ | no hits",
+    "timestamp": "2026-05-30T03:46:03.987807"
+  },
+  {
+    "log_id": "34261751",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_06",
+    "value_summary": "query=What are the most effective strategies for overcoming financial shame and guilt? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:46:03.987807"
+  },
+  {
+    "log_id": "f9670026",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_06 q=What are the most effective strategies for overcom \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:46:03.987807"
+  },
+  {
+    "log_id": "3cdca9f6",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_06",
+    "value_summary": "5 chunks for query: How can I challenge negative thought patterns?",
+    "timestamp": "2026-05-30T03:46:15.523082"
+  },
+  {
+    "log_id": "b08a910b",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_06 q=How can I challenge negative thought patterns? \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:46:15.524596"
+  },
+  {
+    "log_id": "3e48ece5",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How can I challenge negative thought patterns? | no hits",
+    "timestamp": "2026-05-30T03:46:15.524596"
+  },
+  {
+    "log_id": "c7be2fbf",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How can I challenge negative thought patterns? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:46:15.524596"
+  },
+  {
+    "log_id": "7613946b",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_06",
+    "value_summary": "q=How can I challenge negative thought patterns? | no hits",
+    "timestamp": "2026-05-30T03:46:15.524596"
+  },
+  {
+    "log_id": "7e24922c",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_06",
+    "value_summary": "query=How can I challenge negative thought patterns? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:46:15.524596"
+  },
+  {
+    "log_id": "be4f0fe1",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_06 q=How can I challenge negative thought patterns? \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:46:15.525106"
+  },
+  {
+    "log_id": "c609936e",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_06",
+    "value_summary": "5 chunks for query: What are some resources for developing a growth mindset?",
+    "timestamp": "2026-05-30T03:46:18.191127"
+  },
+  {
+    "log_id": "284ded21",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_06 q=What are some resources for developing a growth mindset? \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:46:18.192557"
+  },
+  {
+    "log_id": "cb847ed7",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are some resources for developing a growth mindset? | no hits",
+    "timestamp": "2026-05-30T03:46:18.192557"
+  },
+  {
+    "log_id": "5f529ccf",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are some resources for developing a growth mindset? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:46:18.192557"
+  },
+  {
+    "log_id": "2f579417",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_06",
+    "value_summary": "q=What are some resources for developing a growth mindset? | no hits",
+    "timestamp": "2026-05-30T03:46:18.192557"
+  },
+  {
+    "log_id": "5830b7a4",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_06",
+    "value_summary": "query=What are some resources for developing a growth mindset? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:46:18.192557"
+  },
+  {
+    "log_id": "7371cdaa",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_06 q=What are some resources for developing a growth mi \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:46:18.194081"
+  },
+  {
+    "log_id": "9cb4f57d",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_07",
+    "value_summary": "5 chunks for query: What are the most effective strategies for investing for the future?",
+    "timestamp": "2026-05-30T03:46:27.554629"
+  },
+  {
+    "log_id": "6bb639af",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_07 q=What are the most effective strategies for investing for the \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:46:27.557163"
+  },
+  {
+    "log_id": "6641a3fd",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the most effective strategies for investing for the | no hits",
+    "timestamp": "2026-05-30T03:46:27.557163"
+  },
+  {
+    "log_id": "32a2957b",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the most effective strategies for investing for the future? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:46:27.557163"
+  },
+  {
+    "log_id": "d88fbfb9",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_07",
+    "value_summary": "q=What are the most effective strategies for investing for the | no hits",
+    "timestamp": "2026-05-30T03:46:27.557163"
+  },
+  {
+    "log_id": "a620fbf2",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_07",
+    "value_summary": "query=What are the most effective strategies for investing for the future? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:46:27.557163"
+  },
+  {
+    "log_id": "d63e81c7",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_07 q=What are the most effective strategies for investi \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:46:27.558457"
+  },
+  {
+    "log_id": "9de48956",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_07",
+    "value_summary": "5 chunks for query: How can I start investing with a small amount of money?",
+    "timestamp": "2026-05-30T03:46:32.787593"
+  },
+  {
+    "log_id": "876c36cf",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_07 q=How can I start investing with a small amount of money? \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:46:32.789749"
+  },
+  {
+    "log_id": "4eb2038d",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How can I start investing with a small amount of money? | no hits",
+    "timestamp": "2026-05-30T03:46:32.789749"
+  },
+  {
+    "log_id": "920f906e",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How can I start investing with a small amount of money? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:46:32.789749"
+  },
+  {
+    "log_id": "3e1cf571",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_07",
+    "value_summary": "q=How can I start investing with a small amount of money? | no hits",
+    "timestamp": "2026-05-30T03:46:32.789749"
+  },
+  {
+    "log_id": "2d91a35c",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_07",
+    "value_summary": "query=How can I start investing with a small amount of money? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:46:32.789749"
+  },
+  {
+    "log_id": "2985179f",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_07 q=How can I start investing with a small amount of m \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:46:32.790776"
+  },
+  {
+    "log_id": "4ed87f0e",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_07",
+    "value_summary": "5 chunks for query: What are some apps and tools for automating investments?",
+    "timestamp": "2026-05-30T03:46:37.735371"
+  },
+  {
+    "log_id": "23fc505e",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_07 q=What are some apps and tools for automating investments? \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:46:37.737456"
+  },
+  {
+    "log_id": "065c9a26",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are some apps and tools for automating investments? | no hits",
+    "timestamp": "2026-05-30T03:46:37.737456"
+  },
+  {
+    "log_id": "1b3be6ac",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are some apps and tools for automating investments? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:46:37.737456"
+  },
+  {
+    "log_id": "8d7956bd",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_07",
+    "value_summary": "q=What are some apps and tools for automating investments? | no hits",
+    "timestamp": "2026-05-30T03:46:37.737456"
+  },
+  {
+    "log_id": "f5ce903a",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_07",
+    "value_summary": "query=What are some apps and tools for automating investments? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:46:37.737456"
+  },
+  {
+    "log_id": "c07463ed",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_07 q=What are some apps and tools for automating invest \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:46:37.738453"
+  },
+  {
+    "log_id": "ecd444b4",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_08",
+    "value_summary": "5 chunks for query: What are the most effective tax strategies for wealth creation?",
+    "timestamp": "2026-05-30T03:46:45.229420"
+  },
+  {
+    "log_id": "decd485a",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_08 q=What are the most effective tax strategies for wealth creati \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:46:45.231802"
+  },
+  {
+    "log_id": "323302e5",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the most effective tax strategies for wealth creati | no hits",
+    "timestamp": "2026-05-30T03:46:45.231802"
+  },
+  {
+    "log_id": "724b62c2",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the most effective tax strategies for wealth creation? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:46:45.231802"
+  },
+  {
+    "log_id": "96b8cb38",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_08",
+    "value_summary": "q=What are the most effective tax strategies for wealth creati | no hits",
+    "timestamp": "2026-05-30T03:46:45.231802"
+  },
+  {
+    "log_id": "e49b7f7a",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_08",
+    "value_summary": "query=What are the most effective tax strategies for wealth creation? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:46:45.231802"
+  },
+  {
+    "log_id": "ee7393a8",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_08 q=What are the most effective tax strategies for wea \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:46:45.232802"
+  },
+  {
+    "log_id": "3b7848df",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_08",
+    "value_summary": "5 chunks for query: How can I optimize my tax-advantaged accounts?",
+    "timestamp": "2026-05-30T03:46:50.188471"
+  },
+  {
+    "log_id": "9319bbfe",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_08 q=How can I optimize my tax-advantaged accounts? \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:46:50.190474"
+  },
+  {
+    "log_id": "aeb3a596",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How can I optimize my tax-advantaged accounts? | no hits",
+    "timestamp": "2026-05-30T03:46:50.190474"
+  },
+  {
+    "log_id": "17b181ad",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How can I optimize my tax-advantaged accounts? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:46:50.190474"
+  },
+  {
+    "log_id": "bcbc006e",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_08",
+    "value_summary": "q=How can I optimize my tax-advantaged accounts? | no hits",
+    "timestamp": "2026-05-30T03:46:50.190474"
+  },
+  {
+    "log_id": "df38c12d",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_08",
+    "value_summary": "query=How can I optimize my tax-advantaged accounts? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:46:50.190474"
+  },
+  {
+    "log_id": "0d26aafd",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_08 q=How can I optimize my tax-advantaged accounts? \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:46:50.190474"
+  },
+  {
+    "log_id": "63c35bcb",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_08",
+    "value_summary": "5 chunks for query: What are some strategies for charitable giving?",
+    "timestamp": "2026-05-30T03:46:55.097615"
+  },
+  {
+    "log_id": "1ce126c4",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_08 q=What are some strategies for charitable giving? \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:46:55.098758"
+  },
+  {
+    "log_id": "5f427dc0",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are some strategies for charitable giving? | no hits",
+    "timestamp": "2026-05-30T03:46:55.098758"
+  },
+  {
+    "log_id": "524949bd",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are some strategies for charitable giving? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:46:55.098758"
+  },
+  {
+    "log_id": "4078bcce",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_08",
+    "value_summary": "q=What are some strategies for charitable giving? | no hits",
+    "timestamp": "2026-05-30T03:46:55.098758"
+  },
+  {
+    "log_id": "518c3fad",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_08",
+    "value_summary": "query=What are some strategies for charitable giving? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:46:55.098758"
+  },
+  {
+    "log_id": "c7891871",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_08 q=What are some strategies for charitable giving? \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:46:55.099782"
+  },
+  {
+    "log_id": "1110f275",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_09",
+    "value_summary": "5 chunks for query: What are the most effective strategies for protecting your wealth?",
+    "timestamp": "2026-05-30T03:47:01.452745"
+  },
+  {
+    "log_id": "788b5e1a",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_09 q=What are the most effective strategies for protecting your w \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:47:01.454254"
+  },
+  {
+    "log_id": "7ec72a48",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the most effective strategies for protecting your w | no hits",
+    "timestamp": "2026-05-30T03:47:01.454254"
+  },
+  {
+    "log_id": "c181ac95",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the most effective strategies for protecting your wealth? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:47:01.454254"
+  },
+  {
+    "log_id": "2baa8850",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_09",
+    "value_summary": "q=What are the most effective strategies for protecting your w | no hits",
+    "timestamp": "2026-05-30T03:47:01.454254"
+  },
+  {
+    "log_id": "4d4326d9",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_09",
+    "value_summary": "query=What are the most effective strategies for protecting your wealth? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:47:01.454254"
+  },
+  {
+    "log_id": "9c01a307",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_09 q=What are the most effective strategies for protect \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:47:01.455259"
+  },
+  {
+    "log_id": "b78c6ed0",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_09",
+    "value_summary": "5 chunks for query: How can I minimize risk with insurance?",
+    "timestamp": "2026-05-30T03:47:06.690272"
+  },
+  {
+    "log_id": "58123d46",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_09 q=How can I minimize risk with insurance? \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:47:06.691270"
+  },
+  {
+    "log_id": "91420c96",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How can I minimize risk with insurance? | no hits",
+    "timestamp": "2026-05-30T03:47:06.691270"
+  },
+  {
+    "log_id": "e335a0bb",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How can I minimize risk with insurance? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:47:06.691270"
+  },
+  {
+    "log_id": "abd2d858",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_09",
+    "value_summary": "q=How can I minimize risk with insurance? | no hits",
+    "timestamp": "2026-05-30T03:47:06.691270"
+  },
+  {
+    "log_id": "2734fe2a",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_09",
+    "value_summary": "query=How can I minimize risk with insurance? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:47:06.691270"
+  },
+  {
+    "log_id": "16bda9b2",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_09 q=How can I minimize risk with insurance? \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:47:06.692743"
+  },
+  {
+    "log_id": "137fcf30",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_09",
+    "value_summary": "5 chunks for query: What are some strategies for asset protection?",
+    "timestamp": "2026-05-30T03:47:09.287595"
+  },
+  {
+    "log_id": "20a62069",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_09 q=What are some strategies for asset protection? \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:47:09.288592"
+  },
+  {
+    "log_id": "f049d90f",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are some strategies for asset protection? | no hits",
+    "timestamp": "2026-05-30T03:47:09.288592"
+  },
+  {
+    "log_id": "121f9971",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are some strategies for asset protection? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:47:09.288592"
+  },
+  {
+    "log_id": "07605694",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_09",
+    "value_summary": "q=What are some strategies for asset protection? | no hits",
+    "timestamp": "2026-05-30T03:47:09.288592"
+  },
+  {
+    "log_id": "f56564b2",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_09",
+    "value_summary": "query=What are some strategies for asset protection? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:47:09.288592"
+  },
+  {
+    "log_id": "32d7be26",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_09 q=What are some strategies for asset protection? \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:47:09.289821"
+  },
+  {
+    "log_id": "a7b85d73",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_10",
+    "value_summary": "5 chunks for query: What are the most effective strategies for maintaining financial momentum?",
+    "timestamp": "2026-05-30T03:47:12.390650"
+  },
+  {
+    "log_id": "6d2137d3",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_10 q=What are the most effective strategies for maintaining finan \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:47:12.392445"
+  },
+  {
+    "log_id": "3c81c294",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the most effective strategies for maintaining finan | no hits",
+    "timestamp": "2026-05-30T03:47:12.392445"
+  },
+  {
+    "log_id": "849fd2ab",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the most effective strategies for maintaining financial momentum? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:47:12.392445"
+  },
+  {
+    "log_id": "fd0d1aca",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_10",
+    "value_summary": "q=What are the most effective strategies for maintaining finan | no hits",
+    "timestamp": "2026-05-30T03:47:12.392445"
+  },
+  {
+    "log_id": "439f8257",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_10",
+    "value_summary": "query=What are the most effective strategies for maintaining financial momentum? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:47:12.392445"
+  },
+  {
+    "log_id": "1e094335",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_10 q=What are the most effective strategies for maintai \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:47:12.393957"
+  },
+  {
+    "log_id": "2272e70a",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_10",
+    "value_summary": "5 chunks for query: How can I stay motivated and accountable?",
+    "timestamp": "2026-05-30T03:47:14.610331"
+  },
+  {
+    "log_id": "467207b1",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_10 q=How can I stay motivated and accountable? \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:47:14.611342"
+  },
+  {
+    "log_id": "327b419d",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How can I stay motivated and accountable? | no hits",
+    "timestamp": "2026-05-30T03:47:14.611342"
+  },
+  {
+    "log_id": "b9fbf8c3",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How can I stay motivated and accountable? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:47:14.611342"
+  },
+  {
+    "log_id": "4547ac76",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_10",
+    "value_summary": "q=How can I stay motivated and accountable? | no hits",
+    "timestamp": "2026-05-30T03:47:14.611342"
+  },
+  {
+    "log_id": "7381e120",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_10",
+    "value_summary": "query=How can I stay motivated and accountable? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:47:14.611342"
+  },
+  {
+    "log_id": "7430ef79",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_10 q=How can I stay motivated and accountable? \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:47:14.611342"
+  },
+  {
+    "log_id": "e9e0fdab",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_10",
+    "value_summary": "5 chunks for query: What are some resources for regular financial reviews?",
+    "timestamp": "2026-05-30T03:47:30.196559"
+  },
+  {
+    "log_id": "246d4215",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_10 q=What are some resources for regular financial reviews? \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:47:30.198632"
+  },
+  {
+    "log_id": "ca1fc7ff",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are some resources for regular financial reviews? | no hits",
+    "timestamp": "2026-05-30T03:47:30.198632"
+  },
+  {
+    "log_id": "31992efd",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are some resources for regular financial reviews? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:47:30.198632"
+  },
+  {
+    "log_id": "f356358c",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_10",
+    "value_summary": "q=What are some resources for regular financial reviews? | no hits",
+    "timestamp": "2026-05-30T03:47:30.198632"
+  },
+  {
+    "log_id": "58c89883",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_10",
+    "value_summary": "query=What are some resources for regular financial reviews? | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:47:30.198632"
+  },
+  {
+    "log_id": "e87e67a7",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_10 q=What are some resources for regular financial revi \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:47:30.199731"
+  },
+  {
+    "log_id": "157a50a3",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_01",
+    "value_summary": "5 chunks for query: Breaking Up with Financial Anxiety In this chapter, we'll explore the emotional ",
+    "timestamp": "2026-05-30T03:47:36.813029"
+  },
+  {
+    "log_id": "0c5ede5a",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_01 q=Breaking Up with Financial Anxiety In this chapter, we'll ex \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:47:36.814055"
+  },
+  {
+    "log_id": "1a609fac",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=Breaking Up with Financial Anxiety In this chapter, we'll ex | no hits",
+    "timestamp": "2026-05-30T03:47:36.814055"
+  },
+  {
+    "log_id": "c6560506",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=Breaking Up with Financial Anxiety In this chapter, we'll explore the emotional  | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:47:36.814055"
+  },
+  {
+    "log_id": "8e9f179b",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_01",
+    "value_summary": "q=Breaking Up with Financial Anxiety In this chapter, we'll ex | no hits",
+    "timestamp": "2026-05-30T03:47:36.814055"
+  },
+  {
+    "log_id": "16e015dd",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/ch_01",
+    "value_summary": "query=Breaking Up with Financial Anxiety In this chapter, we'll explore the emotional  | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:47:36.814055"
+  },
+  {
+    "log_id": "6ff0e984",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_01 q=Breaking Up with Financial Anxiety In this chapter \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:47:36.815173"
+  },
+  {
+    "log_id": "e89e2dee",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch1",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T03:47:36.815173"
+  },
+  {
+    "log_id": "10efac36",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_01",
+    "value_summary": "5 chunks for query: Breaking Up with Financial Anxiety In this chapter, we'll explore the emotional ",
+    "timestamp": "2026-05-30T03:49:04.395391"
+  },
+  {
+    "log_id": "321c58c4",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_01 q=Breaking Up with Financial Anxiety In this chapter, we'll ex \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:49:04.396765"
+  },
+  {
+    "log_id": "4ae8c12e",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=Breaking Up with Financial Anxiety In this chapter, we'll ex | no hits",
+    "timestamp": "2026-05-30T03:49:04.396765"
+  },
+  {
+    "log_id": "541f0a6c",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=Breaking Up with Financial Anxiety In this chapter, we'll explore the emotional  | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:49:04.396765"
+  },
+  {
+    "log_id": "dac1f293",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_01",
+    "value_summary": "q=Breaking Up with Financial Anxiety In this chapter, we'll ex | no hits",
+    "timestamp": "2026-05-30T03:49:04.396765"
+  },
+  {
+    "log_id": "763bbd08",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/ch_01",
+    "value_summary": "query=Breaking Up with Financial Anxiety In this chapter, we'll explore the emotional  | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:49:04.396765"
+  },
+  {
+    "log_id": "1beb535a",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_01 q=Breaking Up with Financial Anxiety In this chapter \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:49:04.398294"
+  },
+  {
+    "log_id": "589217ae",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch1",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T03:49:04.398294"
+  },
+  {
+    "log_id": "3d827546",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch1",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T03:50:31.866731"
+  },
+  {
+    "log_id": "3705d7dc",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:b7b3a496",
+    "value_summary": "Millions of people struggle with financial anxiety.",
+    "timestamp": "2026-05-30T03:51:52.123797"
+  },
+  {
+    "log_id": "11464e47",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:e4f55d49",
+    "value_summary": "Financial anxiety is a complex emotional response to financial uncertainty.",
+    "timestamp": "2026-05-30T03:51:52.148832"
+  },
+  {
+    "log_id": "fe19884c",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:cc8fcd78",
+    "value_summary": "Tracking expenses can help manage financial anxiety.",
+    "timestamp": "2026-05-30T03:51:52.172451"
+  },
+  {
+    "log_id": "78346089",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:ba1f6824",
+    "value_summary": "Creating a safety net can help alleviate financial anxiety.",
+    "timestamp": "2026-05-30T03:51:52.195505"
+  },
+  {
+    "log_id": "3b88c305",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:97bd1bfe",
+    "value_summary": "Financial anxiety can affect relationships, work performance, and physical healt",
+    "timestamp": "2026-05-30T03:51:52.221883"
+  },
+  {
+    "log_id": "8f2cbfe5",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "callback:433582ee",
+    "value_summary": "ch_01\u2192Chapter 2",
+    "timestamp": "2026-05-30T03:51:52.347657"
+  },
+  {
+    "log_id": "526a26b2",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Financial Anxiety",
+    "value_summary": "A complex emotional response to financial uncertainty.",
+    "timestamp": "2026-05-30T03:51:52.367552"
+  },
+  {
+    "log_id": "bb2c9846",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Financial Uncertainty",
+    "value_summary": "The state of being unsure about one's financial situation.",
+    "timestamp": "2026-05-30T03:51:52.390380"
+  },
+  {
+    "log_id": "47ed9fa5",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Budgeting",
+    "value_summary": "The process of planning and managing one's finances.",
+    "timestamp": "2026-05-30T03:51:52.414676"
+  },
+  {
+    "log_id": "d30c7208",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Safety Net",
+    "value_summary": "A cushion in place to protect against unexpected expenses or financial setbacks.",
+    "timestamp": "2026-05-30T03:51:52.435723"
+  },
+  {
+    "log_id": "94cb0ffb",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Financial Stress",
+    "value_summary": "The emotional and psychological toll of financial anxiety.",
+    "timestamp": "2026-05-30T03:51:52.460492"
+  },
+  {
+    "log_id": "f959588e",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "summary:ch_01",
+    "value_summary": "The chapter introduces the concept of financial anxiety, a common emotional resp",
+    "timestamp": "2026-05-30T03:51:56.108848"
+  },
+  {
+    "log_id": "5d7a4a23",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_02",
+    "value_summary": "5 chunks for query: Getting Real About Your Finances In this chapter, we'll discuss the importance o",
+    "timestamp": "2026-05-30T03:51:58.461613"
+  },
+  {
+    "log_id": "0076312e",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_02 q=Getting Real About Your Finances In this chapter, we'll disc \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:51:58.462610"
+  },
+  {
+    "log_id": "2c07b36d",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=Getting Real About Your Finances In this chapter, we'll disc | no hits",
+    "timestamp": "2026-05-30T03:51:58.462610"
+  },
+  {
+    "log_id": "d485892d",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=Getting Real About Your Finances In this chapter, we'll discuss the importance o | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:51:58.462610"
+  },
+  {
+    "log_id": "9159bf6c",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_02",
+    "value_summary": "q=Getting Real About Your Finances In this chapter, we'll disc | no hits",
+    "timestamp": "2026-05-30T03:51:58.462610"
+  },
+  {
+    "log_id": "e2e2f4c4",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/ch_02",
+    "value_summary": "query=Getting Real About Your Finances In this chapter, we'll discuss the importance o | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:51:58.462610"
+  },
+  {
+    "log_id": "16394f4f",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_02 q=Getting Real About Your Finances In this chapter,  \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:51:58.463327"
+  },
+  {
+    "log_id": "49f95e27",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch2",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T03:51:58.463327"
+  },
+  {
+    "log_id": "950045d0",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_02",
+    "value_summary": "5 chunks for query: Getting Real About Your Finances In this chapter, we'll discuss the importance o",
+    "timestamp": "2026-05-30T03:53:21.633674"
+  },
+  {
+    "log_id": "fc92a48a",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_02 q=Getting Real About Your Finances In this chapter, we'll disc \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:53:21.634671"
+  },
+  {
+    "log_id": "0f212844",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=Getting Real About Your Finances In this chapter, we'll disc | no hits",
+    "timestamp": "2026-05-30T03:53:21.634671"
+  },
+  {
+    "log_id": "f849bd9c",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=Getting Real About Your Finances In this chapter, we'll discuss the importance o | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:53:21.634671"
+  },
+  {
+    "log_id": "bfff6d06",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_02",
+    "value_summary": "q=Getting Real About Your Finances In this chapter, we'll disc | no hits",
+    "timestamp": "2026-05-30T03:53:21.634671"
+  },
+  {
+    "log_id": "0ae640e2",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/ch_02",
+    "value_summary": "query=Getting Real About Your Finances In this chapter, we'll discuss the importance o | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:53:21.634671"
+  },
+  {
+    "log_id": "938da292",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_02 q=Getting Real About Your Finances In this chapter,  \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:53:21.635676"
+  },
+  {
+    "log_id": "6a1309ba",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch2",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T03:53:21.635676"
+  },
+  {
+    "log_id": "7b53adaf",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch2",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T03:55:24.720898"
+  },
+  {
+    "log_id": "f2c171db",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:ec2ca364",
+    "value_summary": "Financial anxiety can take a toll on relationships, work performance, and physic",
+    "timestamp": "2026-05-30T03:55:43.041588"
+  },
+  {
+    "log_id": "6a853f50",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:ffe5fba4",
+    "value_summary": "Tracking expenses is key to creating a clear picture of financial situation.",
+    "timestamp": "2026-05-30T03:55:43.075873"
+  },
+  {
+    "log_id": "2225c3b8",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:fd4dda4c",
+    "value_summary": "Debt is a significant part of many people's financial picture.",
+    "timestamp": "2026-05-30T03:55:43.110668"
+  },
+  {
+    "log_id": "e43b1909",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:9576acf1",
+    "value_summary": "Understanding credit scores is critical for financial health.",
+    "timestamp": "2026-05-30T03:55:43.143245"
+  },
+  {
+    "log_id": "ebf3b0a6",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "callback:9016115d",
+    "value_summary": "ch_02\u2192Chapter 1",
+    "timestamp": "2026-05-30T03:55:43.276182"
+  },
+  {
+    "log_id": "5b5119fe",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Financial Uncertainty",
+    "value_summary": "A constant feeling of confusion, worry, and uncertainty about making the right f",
+    "timestamp": "2026-05-30T03:55:43.307881"
+  },
+  {
+    "log_id": "361bf897",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Tracking Expenses",
+    "value_summary": "The process of recording and analyzing financial transactions to understand spen",
+    "timestamp": "2026-05-30T03:55:43.339456"
+  },
+  {
+    "log_id": "7fcd6f4b",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Debt",
+    "value_summary": "An amount of money borrowed from a lender, often with interest and repayment ter",
+    "timestamp": "2026-05-30T03:55:43.370551"
+  },
+  {
+    "log_id": "13b6e1cd",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Credit Scores",
+    "value_summary": "A numerical representation of an individual's creditworthiness, used to determin",
+    "timestamp": "2026-05-30T03:55:43.401347"
+  },
+  {
+    "log_id": "e3e55829",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Financial Clarity",
+    "value_summary": "A clear understanding of one's financial situation, including income, expenses, ",
+    "timestamp": "2026-05-30T03:55:43.434003"
+  },
+  {
+    "log_id": "45bb5eac",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Budget",
+    "value_summary": "A plan for managing finances, allocating income towards expenses, savings, and d",
+    "timestamp": "2026-05-30T03:55:43.465351"
+  },
+  {
+    "log_id": "b52bee36",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Financial Health",
+    "value_summary": "A state of financial stability, security, and well-being, achieved through respo",
+    "timestamp": "2026-05-30T03:55:43.497361"
+  },
+  {
+    "log_id": "4048c765",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "summary:ch_02",
+    "value_summary": "This chapter emphasizes the importance of having a clear picture of one's financ",
+    "timestamp": "2026-05-30T03:55:44.310391"
+  },
+  {
+    "log_id": "328b99e0",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_03",
+    "value_summary": "5 chunks for query: The Power of Budgeting In this chapter, we'll explore the benefits of budgeting,",
+    "timestamp": "2026-05-30T03:55:46.655279"
+  },
+  {
+    "log_id": "e7a85408",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_03 q=The Power of Budgeting In this chapter, we'll explore the be \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:55:46.656377"
+  },
+  {
+    "log_id": "018e8044",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=The Power of Budgeting In this chapter, we'll explore the be | no hits",
+    "timestamp": "2026-05-30T03:55:46.656377"
+  },
+  {
+    "log_id": "eba56e3a",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=The Power of Budgeting In this chapter, we'll explore the benefits of budgeting, | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:55:46.656377"
+  },
+  {
+    "log_id": "328286cf",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_03",
+    "value_summary": "q=The Power of Budgeting In this chapter, we'll explore the be | no hits",
+    "timestamp": "2026-05-30T03:55:46.656377"
+  },
+  {
+    "log_id": "e634aecb",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/ch_03",
+    "value_summary": "query=The Power of Budgeting In this chapter, we'll explore the benefits of budgeting, | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:55:46.656377"
+  },
+  {
+    "log_id": "9eaf5209",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_03 q=The Power of Budgeting In this chapter, we'll expl \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:55:46.656377"
+  },
+  {
+    "log_id": "f090ca86",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch3",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T03:55:46.656377"
+  },
+  {
+    "log_id": "87404e34",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_03",
+    "value_summary": "5 chunks for query: The Power of Budgeting In this chapter, we'll explore the benefits of budgeting,",
+    "timestamp": "2026-05-30T03:57:18.691611"
+  },
+  {
+    "log_id": "15f20865",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_03 q=The Power of Budgeting In this chapter, we'll explore the be \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:57:18.693165"
+  },
+  {
+    "log_id": "927c63a4",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=The Power of Budgeting In this chapter, we'll explore the be | no hits",
+    "timestamp": "2026-05-30T03:57:18.693165"
+  },
+  {
+    "log_id": "9a3cdeb6",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=The Power of Budgeting In this chapter, we'll explore the benefits of budgeting, | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:57:18.693165"
+  },
+  {
+    "log_id": "c4de25f9",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_03",
+    "value_summary": "q=The Power of Budgeting In this chapter, we'll explore the be | no hits",
+    "timestamp": "2026-05-30T03:57:18.693165"
+  },
+  {
+    "log_id": "62885cb5",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/ch_03",
+    "value_summary": "query=The Power of Budgeting In this chapter, we'll explore the benefits of budgeting, | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:57:18.693165"
+  },
+  {
+    "log_id": "1c5a9d35",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_03 q=The Power of Budgeting In this chapter, we'll expl \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:57:18.694239"
+  },
+  {
+    "log_id": "42de7e66",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch3",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T03:57:18.694239"
+  },
+  {
+    "log_id": "6551225b",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch3",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T03:59:01.937051"
+  },
+  {
+    "log_id": "5d01baa7",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:d3399c32",
+    "value_summary": "Millions of people struggle with financial stress.",
+    "timestamp": "2026-05-30T03:59:17.319071"
+  },
+  {
+    "log_id": "448834a9",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:3ff71476",
+    "value_summary": "The 50/30/20 rule suggests that 50% of your income should go towards necessary e",
+    "timestamp": "2026-05-30T03:59:17.352731"
+  },
+  {
+    "log_id": "c99ab1a9",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:6f2747cc",
+    "value_summary": "Automating savings and investments can be a helpful way to make budgeting easier",
+    "timestamp": "2026-05-30T03:59:17.381527"
+  },
+  {
+    "log_id": "14fd81a3",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:252577b0",
+    "value_summary": "There are many apps and tools available that can help you automate your savings ",
+    "timestamp": "2026-05-30T03:59:17.409790"
+  },
+  {
+    "log_id": "6cceeefd",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "callback:83d9ba26",
+    "value_summary": "ch_03\u2192Chapter 2",
+    "timestamp": "2026-05-30T03:59:17.504022"
+  },
+  {
+    "log_id": "f7ce64ee",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "callback:3c120f09",
+    "value_summary": "ch_03\u2192Chapter 4",
+    "timestamp": "2026-05-30T03:59:17.526679"
+  },
+  {
+    "log_id": "31f8914a",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Budgeting",
+    "value_summary": "The process of allocating your income towards different expenses, savings, and i",
+    "timestamp": "2026-05-30T03:59:17.548312"
+  },
+  {
+    "log_id": "de09e5eb",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Needs and wants",
+    "value_summary": "A categorization of expenses into essential expenses (needs) and discretionary s",
+    "timestamp": "2026-05-30T03:59:17.569885"
+  },
+  {
+    "log_id": "f80e8a01",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Financial stability and security",
+    "value_summary": "A state of being financially secure and stable, achieved through budgeting and m",
+    "timestamp": "2026-05-30T03:59:17.591444"
+  },
+  {
+    "log_id": "fcea7434",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Automating savings and investments",
+    "value_summary": "The process of setting up automatic transfers from your checking account to your",
+    "timestamp": "2026-05-30T03:59:17.615936"
+  },
+  {
+    "log_id": "a7de9b65",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "summary:ch_03",
+    "value_summary": "This chapter focuses on creating a budget that works for you, building on the im",
+    "timestamp": "2026-05-30T03:59:26.158957"
+  },
+  {
+    "log_id": "e3f98675",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_04",
+    "value_summary": "5 chunks for query: Taming the Debt Monster In this chapter, we'll discuss the dangers of high-inter",
+    "timestamp": "2026-05-30T03:59:29.772737"
+  },
+  {
+    "log_id": "b56ee6bc",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_04 q=Taming the Debt Monster In this chapter, we'll discuss the d \u2192 5 chunks",
+    "timestamp": "2026-05-30T03:59:29.774783"
+  },
+  {
+    "log_id": "36c881b8",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=Taming the Debt Monster In this chapter, we'll discuss the d | no hits",
+    "timestamp": "2026-05-30T03:59:29.774783"
+  },
+  {
+    "log_id": "966dfd4e",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=Taming the Debt Monster In this chapter, we'll discuss the dangers of high-inter | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:59:29.774783"
+  },
+  {
+    "log_id": "67a9ad39",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_04",
+    "value_summary": "q=Taming the Debt Monster In this chapter, we'll discuss the d | no hits",
+    "timestamp": "2026-05-30T03:59:29.774783"
+  },
+  {
+    "log_id": "bd19c72d",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/ch_04",
+    "value_summary": "query=Taming the Debt Monster In this chapter, we'll discuss the dangers of high-inter | top_k=0 | no hits",
+    "timestamp": "2026-05-30T03:59:29.775377"
+  },
+  {
+    "log_id": "a0f7ed5b",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_04 q=Taming the Debt Monster In this chapter, we'll dis \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T03:59:29.775967"
+  },
+  {
+    "log_id": "de3f4851",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch4",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T03:59:29.775967"
+  },
+  {
+    "log_id": "2642e9a2",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_04",
+    "value_summary": "5 chunks for query: Taming the Debt Monster In this chapter, we'll discuss the dangers of high-inter",
+    "timestamp": "2026-05-30T04:01:22.737511"
+  },
+  {
+    "log_id": "47ab1b61",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_04 q=Taming the Debt Monster In this chapter, we'll discuss the d \u2192 5 chunks",
+    "timestamp": "2026-05-30T04:01:22.739019"
+  },
+  {
+    "log_id": "ee5d55b3",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=Taming the Debt Monster In this chapter, we'll discuss the d | no hits",
+    "timestamp": "2026-05-30T04:01:22.739019"
+  },
+  {
+    "log_id": "3f8596f0",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=Taming the Debt Monster In this chapter, we'll discuss the dangers of high-inter | top_k=0 | no hits",
+    "timestamp": "2026-05-30T04:01:22.739019"
+  },
+  {
+    "log_id": "28d2a786",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_04",
+    "value_summary": "q=Taming the Debt Monster In this chapter, we'll discuss the d | no hits",
+    "timestamp": "2026-05-30T04:01:22.739019"
+  },
+  {
+    "log_id": "75b2fe43",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/ch_04",
+    "value_summary": "query=Taming the Debt Monster In this chapter, we'll discuss the dangers of high-inter | top_k=0 | no hits",
+    "timestamp": "2026-05-30T04:01:22.739019"
+  },
+  {
+    "log_id": "ade2df4c",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_04 q=Taming the Debt Monster In this chapter, we'll dis \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T04:01:22.740020"
+  },
+  {
+    "log_id": "4fa2b070",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch4",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T04:01:22.740020"
+  },
+  {
+    "log_id": "6984ebe1",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch4",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T04:03:47.013987"
+  },
+  {
+    "log_id": "8ee03350",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:c1ab32c8",
+    "value_summary": "Millions of people are in debt.",
+    "timestamp": "2026-05-30T04:04:08.521901"
+  },
+  {
+    "log_id": "15c7b6d1",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:ca0f38f8",
+    "value_summary": "The snowball method involves paying off the smallest debt first.",
+    "timestamp": "2026-05-30T04:04:08.555772"
+  },
+  {
+    "log_id": "eb309efd",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:6766f75f",
+    "value_summary": "The debt avalanche method involves paying off the debt with the highest interest",
+    "timestamp": "2026-05-30T04:04:08.588973"
+  },
+  {
+    "log_id": "7c33f2d1",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:65ccc8af",
+    "value_summary": "Debt consolidation can simplify finances and potentially save money on interest ",
+    "timestamp": "2026-05-30T04:04:08.628143"
+  },
+  {
+    "log_id": "faed083d",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:23379c78",
+    "value_summary": "LendingClub has helped over 2,000 customers pay off debt and improve their credi",
+    "timestamp": "2026-05-30T04:04:08.669603"
+  },
+  {
+    "log_id": "92de9f68",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:1bdd6d26",
+    "value_summary": "Negotiating with creditors can help build a relationship and potentially work ou",
+    "timestamp": "2026-05-30T04:04:08.713290"
+  },
+  {
+    "log_id": "a6bee0a2",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "character:None",
+    "value_summary": "",
+    "timestamp": "2026-05-30T04:04:08.824779"
+  },
+  {
+    "log_id": "a3668b7f",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "callback:b8394ad0",
+    "value_summary": "ch_04\u2192future chapter theme",
+    "timestamp": "2026-05-30T04:04:08.850568"
+  },
+  {
+    "log_id": "ba8e58cc",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "callback:e333aa67",
+    "value_summary": "ch_04\u2192future chapter theme",
+    "timestamp": "2026-05-30T04:04:08.879858"
+  },
+  {
+    "log_id": "77d42178",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:High-interest debt",
+    "value_summary": "Debt with a high interest rate, making it difficult to pay off.",
+    "timestamp": "2026-05-30T04:04:08.912164"
+  },
+  {
+    "log_id": "f557534e",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Minimum payments",
+    "value_summary": "The smallest amount of money that must be paid on a debt each month.",
+    "timestamp": "2026-05-30T04:04:08.943587"
+  },
+  {
+    "log_id": "8ed68b93",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "summary:ch_04",
+    "value_summary": "This chapter focuses on strategies for paying off high-interest debt. The snowba",
+    "timestamp": "2026-05-30T04:04:09.592681"
+  },
+  {
+    "log_id": "5b82f6bf",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_05",
+    "value_summary": "5 chunks for query: Building an Emergency Fund In this chapter, we'll discuss the importance of havi",
+    "timestamp": "2026-05-30T04:04:12.786233"
+  },
+  {
+    "log_id": "595af726",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_05 q=Building an Emergency Fund In this chapter, we'll discuss th \u2192 5 chunks",
+    "timestamp": "2026-05-30T04:04:12.787565"
+  },
+  {
+    "log_id": "ee9c6aa8",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=Building an Emergency Fund In this chapter, we'll discuss th | no hits",
+    "timestamp": "2026-05-30T04:04:12.787565"
+  },
+  {
+    "log_id": "f70d4851",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=Building an Emergency Fund In this chapter, we'll discuss the importance of havi | top_k=0 | no hits",
+    "timestamp": "2026-05-30T04:04:12.787565"
+  },
+  {
+    "log_id": "ac657d35",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_05",
+    "value_summary": "q=Building an Emergency Fund In this chapter, we'll discuss th | no hits",
+    "timestamp": "2026-05-30T04:04:12.787565"
+  },
+  {
+    "log_id": "d3ba25f0",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/ch_05",
+    "value_summary": "query=Building an Emergency Fund In this chapter, we'll discuss the importance of havi | top_k=0 | no hits",
+    "timestamp": "2026-05-30T04:04:12.787565"
+  },
+  {
+    "log_id": "6e33ad65",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_05 q=Building an Emergency Fund In this chapter, we'll  \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T04:04:12.788612"
+  },
+  {
+    "log_id": "cef7f828",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch5",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T04:04:12.788612"
+  },
+  {
+    "log_id": "41114b56",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_05",
+    "value_summary": "5 chunks for query: Building an Emergency Fund In this chapter, we'll discuss the importance of havi",
+    "timestamp": "2026-05-30T04:06:22.020212"
+  },
+  {
+    "log_id": "5059c08a",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_05 q=Building an Emergency Fund In this chapter, we'll discuss th \u2192 5 chunks",
+    "timestamp": "2026-05-30T04:06:22.021239"
+  },
+  {
+    "log_id": "d0c680c6",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=Building an Emergency Fund In this chapter, we'll discuss th | no hits",
+    "timestamp": "2026-05-30T04:06:22.021239"
+  },
+  {
+    "log_id": "bb26b9d3",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=Building an Emergency Fund In this chapter, we'll discuss the importance of havi | top_k=0 | no hits",
+    "timestamp": "2026-05-30T04:06:22.021239"
+  },
+  {
+    "log_id": "e7b775b2",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_05",
+    "value_summary": "q=Building an Emergency Fund In this chapter, we'll discuss th | no hits",
+    "timestamp": "2026-05-30T04:06:22.021239"
+  },
+  {
+    "log_id": "11e4e28c",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/ch_05",
+    "value_summary": "query=Building an Emergency Fund In this chapter, we'll discuss the importance of havi | top_k=0 | no hits",
+    "timestamp": "2026-05-30T04:06:22.021239"
+  },
+  {
+    "log_id": "242142be",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_05 q=Building an Emergency Fund In this chapter, we'll  \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T04:06:22.022236"
+  },
+  {
+    "log_id": "7920fc3f",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch5",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T04:06:22.022236"
+  },
+  {
+    "log_id": "db18ba61",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch5",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T04:08:09.909720"
+  },
+  {
+    "log_id": "5e45268f",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:732dd5de",
+    "value_summary": "Having an emergency fund is not a luxury, it's a necessity.",
+    "timestamp": "2026-05-30T04:08:29.128043"
+  },
+  {
+    "log_id": "d31106fe",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:a8b7a062",
+    "value_summary": "Aim to save 3-12 months' worth of expenses for an emergency fund.",
+    "timestamp": "2026-05-30T04:08:29.145032"
+  },
+  {
+    "log_id": "da0a1be6",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:2585065b",
+    "value_summary": "An emergency fund can help cover unexpected costs like medical bills, car repair",
+    "timestamp": "2026-05-30T04:08:29.162728"
+  },
+  {
+    "log_id": "2817a0d5",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:d4421209",
+    "value_summary": "To build an emergency fund, you need a separate savings account that's dedicated",
+    "timestamp": "2026-05-30T04:08:29.182617"
+  },
+  {
+    "log_id": "73040b6b",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:f8d27ab4",
+    "value_summary": "Consider setting up a direct deposit from your primary checking account to make ",
+    "timestamp": "2026-05-30T04:08:29.202954"
+  },
+  {
+    "log_id": "f00447f2",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:c9d1fde9",
+    "value_summary": "When choosing a savings account, think about the interest rate, fees, and access",
+    "timestamp": "2026-05-30T04:08:29.226420"
+  },
+  {
+    "log_id": "e066419d",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:3c29406f",
+    "value_summary": "You can set up automatic transfers from your primary checking account to your em",
+    "timestamp": "2026-05-30T04:08:29.247292"
+  },
+  {
+    "log_id": "00df40b3",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:f7a8f7dd",
+    "value_summary": "Building an emergency fund takes time and discipline, but the benefits are well ",
+    "timestamp": "2026-05-30T04:08:29.264282"
+  },
+  {
+    "log_id": "b4d27f51",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:db164d67",
+    "value_summary": "By having a safety net in place, you'll be able to cover unexpected expenses wit",
+    "timestamp": "2026-05-30T04:08:29.282914"
+  },
+  {
+    "log_id": "751916f0",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_06",
+    "value_summary": "5 chunks for query: Cultivating a Healthy Relationship with Money In this chapter, we'll discuss the",
+    "timestamp": "2026-05-30T04:08:31.573461"
+  },
+  {
+    "log_id": "e22c018b",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_06 q=Cultivating a Healthy Relationship with Money In this chapte \u2192 5 chunks",
+    "timestamp": "2026-05-30T04:08:31.574466"
+  },
+  {
+    "log_id": "454d8b14",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=Cultivating a Healthy Relationship with Money In this chapte | no hits",
+    "timestamp": "2026-05-30T04:08:31.574466"
+  },
+  {
+    "log_id": "72ef0ddb",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=Cultivating a Healthy Relationship with Money In this chapter, we'll discuss the | top_k=0 | no hits",
+    "timestamp": "2026-05-30T04:08:31.574466"
+  },
+  {
+    "log_id": "a626b8ca",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_06",
+    "value_summary": "q=Cultivating a Healthy Relationship with Money In this chapte | no hits",
+    "timestamp": "2026-05-30T04:08:31.574466"
+  },
+  {
+    "log_id": "507f0c4e",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/ch_06",
+    "value_summary": "query=Cultivating a Healthy Relationship with Money In this chapter, we'll discuss the | top_k=0 | no hits",
+    "timestamp": "2026-05-30T04:08:31.574466"
+  },
+  {
+    "log_id": "8997ad32",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_06 q=Cultivating a Healthy Relationship with Money In t \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T04:08:31.575464"
+  },
+  {
+    "log_id": "d8a3b721",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch6",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T04:08:31.575464"
+  },
+  {
+    "log_id": "457f96d0",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_06",
+    "value_summary": "5 chunks for query: Cultivating a Healthy Relationship with Money In this chapter, we'll discuss the",
+    "timestamp": "2026-05-30T04:09:54.018627"
+  },
+  {
+    "log_id": "4710f53c",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_06 q=Cultivating a Healthy Relationship with Money In this chapte \u2192 5 chunks",
+    "timestamp": "2026-05-30T04:09:54.019631"
+  },
+  {
+    "log_id": "d8a0af0c",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=Cultivating a Healthy Relationship with Money In this chapte | no hits",
+    "timestamp": "2026-05-30T04:09:54.019631"
+  },
+  {
+    "log_id": "2598251d",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=Cultivating a Healthy Relationship with Money In this chapter, we'll discuss the | top_k=0 | no hits",
+    "timestamp": "2026-05-30T04:09:54.019631"
+  },
+  {
+    "log_id": "432942e5",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_06",
+    "value_summary": "q=Cultivating a Healthy Relationship with Money In this chapte | no hits",
+    "timestamp": "2026-05-30T04:09:54.019631"
+  },
+  {
+    "log_id": "fc00965e",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/ch_06",
+    "value_summary": "query=Cultivating a Healthy Relationship with Money In this chapter, we'll discuss the | top_k=0 | no hits",
+    "timestamp": "2026-05-30T04:09:54.020628"
+  },
+  {
+    "log_id": "38935d1b",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_06 q=Cultivating a Healthy Relationship with Money In t \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T04:09:54.020628"
+  },
+  {
+    "log_id": "14674f82",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch6",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T04:09:54.021625"
+  },
+  {
+    "log_id": "3440ce35",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch6",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T04:11:39.288735"
+  },
+  {
+    "log_id": "a0cbff3b",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:f25506be",
+    "value_summary": "Millions of people struggle with financial anxiety every day.",
+    "timestamp": "2026-05-30T04:11:52.615629"
+  },
+  {
+    "log_id": "2f55ee68",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:ea350814",
+    "value_summary": "Financial shame and guilt can be incredibly debilitating.",
+    "timestamp": "2026-05-30T04:11:52.647293"
+  },
+  {
+    "log_id": "a5339eb8",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:004569d8",
+    "value_summary": "Financial situation is a result of financial habits and decisions.",
+    "timestamp": "2026-05-30T04:11:52.673176"
+  },
+  {
+    "log_id": "de97f078",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:f0d8b5fb",
+    "value_summary": "Shame and guilt can be damaging when it comes to money.",
+    "timestamp": "2026-05-30T04:11:52.699975"
+  },
+  {
+    "log_id": "649d4187",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:bcff77b2",
+    "value_summary": "Developing a growth mindset is essential for overcoming financial shame and guil",
+    "timestamp": "2026-05-30T04:11:52.718694"
+  },
+  {
+    "log_id": "8ebf9cc6",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_07",
+    "value_summary": "5 chunks for query: Investing for the Future In this chapter, we'll discuss the importance of invest",
+    "timestamp": "2026-05-30T04:11:56.047311"
+  },
+  {
+    "log_id": "7bbd4bac",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_07 q=Investing for the Future In this chapter, we'll discuss the  \u2192 5 chunks",
+    "timestamp": "2026-05-30T04:11:56.047866"
+  },
+  {
+    "log_id": "d23018eb",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=Investing for the Future In this chapter, we'll discuss the  | no hits",
+    "timestamp": "2026-05-30T04:11:56.047866"
+  },
+  {
+    "log_id": "758c170c",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=Investing for the Future In this chapter, we'll discuss the importance of invest | top_k=0 | no hits",
+    "timestamp": "2026-05-30T04:11:56.047866"
+  },
+  {
+    "log_id": "529160ba",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_07",
+    "value_summary": "q=Investing for the Future In this chapter, we'll discuss the  | no hits",
+    "timestamp": "2026-05-30T04:11:56.048912"
+  },
+  {
+    "log_id": "35a1eb3e",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/ch_07",
+    "value_summary": "query=Investing for the Future In this chapter, we'll discuss the importance of invest | top_k=0 | no hits",
+    "timestamp": "2026-05-30T04:11:56.048912"
+  },
+  {
+    "log_id": "2768cd9b",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_07 q=Investing for the Future In this chapter, we'll di \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T04:11:56.048912"
+  },
+  {
+    "log_id": "358135ef",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch7",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T04:11:56.048912"
+  },
+  {
+    "log_id": "14494e4b",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_07",
+    "value_summary": "5 chunks for query: Investing for the Future In this chapter, we'll discuss the importance of invest",
+    "timestamp": "2026-05-30T04:18:24.449916"
+  },
+  {
+    "log_id": "225b87b2",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_07 q=Investing for the Future In this chapter, we'll discuss the  \u2192 5 chunks",
+    "timestamp": "2026-05-30T04:18:24.450913"
+  },
+  {
+    "log_id": "85102289",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=Investing for the Future In this chapter, we'll discuss the  | no hits",
+    "timestamp": "2026-05-30T04:18:24.450913"
+  },
+  {
+    "log_id": "70f8408a",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=Investing for the Future In this chapter, we'll discuss the importance of invest | top_k=0 | no hits",
+    "timestamp": "2026-05-30T04:18:24.450913"
+  },
+  {
+    "log_id": "cb0da901",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_07",
+    "value_summary": "q=Investing for the Future In this chapter, we'll discuss the  | no hits",
+    "timestamp": "2026-05-30T04:18:24.450913"
+  },
+  {
+    "log_id": "d56e6b46",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/ch_07",
+    "value_summary": "query=Investing for the Future In this chapter, we'll discuss the importance of invest | top_k=0 | no hits",
+    "timestamp": "2026-05-30T04:18:24.450913"
+  },
+  {
+    "log_id": "0ab7db02",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_07 q=Investing for the Future In this chapter, we'll di \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T04:18:24.451419"
+  },
+  {
+    "log_id": "fc1ded64",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch7",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T04:18:24.451419"
+  },
+  {
+    "log_id": "5008be02",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch7",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T04:20:09.446775"
+  },
+  {
+    "log_id": "e9d3dc8b",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:a7de7a72",
+    "value_summary": "Starting early is key when it comes to investing.",
+    "timestamp": "2026-05-30T04:20:42.591845"
+  },
+  {
+    "log_id": "a778b304",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:20f1b6b5",
+    "value_summary": "Compound interest can help grow wealth over time.",
+    "timestamp": "2026-05-30T04:20:42.609299"
+  },
+  {
+    "log_id": "1be5b5cc",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:b1bdd8b2",
+    "value_summary": "Diversifying investments can minimize risk.",
+    "timestamp": "2026-05-30T04:20:42.627015"
+  },
+  {
+    "log_id": "6814bc1f",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:7b7cddfa",
+    "value_summary": "Automating investments can make investing a habit.",
+    "timestamp": "2026-05-30T04:20:42.645126"
+  },
+  {
+    "log_id": "3512ea88",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:a13b8e9b",
+    "value_summary": "Investing $100 per month starting at age 25 can accumulate approximately $500,00",
+    "timestamp": "2026-05-30T04:20:42.663906"
+  },
+  {
+    "log_id": "9325ffe8",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:17c9b998",
+    "value_summary": "Investing $500 per month in a diversified portfolio can help reduce market volat",
+    "timestamp": "2026-05-30T04:20:42.680675"
+  },
+  {
+    "log_id": "edfbfb89",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "character:Sarah",
+    "value_summary": "A 30-year-old marketing specialist who started investing in a diversified portfo",
+    "timestamp": "2026-05-30T04:20:42.737565"
+  },
+  {
+    "log_id": "0054a589",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "character:John",
+    "value_summary": "A 35-year-old entrepreneur who started investing in a real estate investment tru",
+    "timestamp": "2026-05-30T04:20:42.757919"
+  },
+  {
+    "log_id": "5a78b1f1",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "callback:09dd96e9",
+    "value_summary": "ch_07\u2192Chapter 7 - Investing for the Future",
+    "timestamp": "2026-05-30T04:20:42.774384"
+  },
+  {
+    "log_id": "b22d4bc1",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "callback:0239148c",
+    "value_summary": "ch_07\u2192Chapter 7 - Investing for the Future",
+    "timestamp": "2026-05-30T04:20:42.793638"
+  },
+  {
+    "log_id": "6f80ec10",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Compound Interest",
+    "value_summary": "The concept of earning interest on both the principal amount and any accrued int",
+    "timestamp": "2026-05-30T04:20:42.816264"
+  },
+  {
+    "log_id": "f15e1308",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Diversification",
+    "value_summary": "The practice of spreading investments across different asset classes to minimize",
+    "timestamp": "2026-05-30T04:20:42.835248"
+  },
+  {
+    "log_id": "3efb0fcf",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Dollar-Cost Averaging",
+    "value_summary": "A strategy of investing a fixed amount of money at regular intervals, regardless",
+    "timestamp": "2026-05-30T04:20:42.853833"
+  },
+  {
+    "log_id": "528ea01c",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Tax-Advantaged Accounts",
+    "value_summary": "Specialized accounts that offer tax benefits for saving for retirement and other",
+    "timestamp": "2026-05-30T04:20:42.869436"
+  },
+  {
+    "log_id": "91b1481a",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Financial Advisor",
+    "value_summary": "A professional who provides personalized investment advice and guidance.",
+    "timestamp": "2026-05-30T04:20:42.886929"
+  },
+  {
+    "log_id": "53c620d3",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Real Estate Investment Trust (REIT)",
+    "value_summary": "A company that owns or finances real estate properties and provides a way for in",
+    "timestamp": "2026-05-30T04:20:42.907224"
+  },
+  {
+    "log_id": "8f763e81",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "summary:ch_07",
+    "value_summary": "This chapter emphasizes the importance of investing for the future to build weal",
+    "timestamp": "2026-05-30T04:20:43.578429"
+  },
+  {
+    "log_id": "8bca3895",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_08",
+    "value_summary": "5 chunks for query: Tax Strategies for Wealth Creation In this chapter, we'll discuss tax strategies",
+    "timestamp": "2026-05-30T04:20:45.972863"
+  },
+  {
+    "log_id": "0813a8eb",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_08 q=Tax Strategies for Wealth Creation In this chapter, we'll di \u2192 5 chunks",
+    "timestamp": "2026-05-30T04:20:45.975046"
+  },
+  {
+    "log_id": "d804ed9f",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=Tax Strategies for Wealth Creation In this chapter, we'll di | no hits",
+    "timestamp": "2026-05-30T04:20:45.975046"
+  },
+  {
+    "log_id": "f30713b6",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=Tax Strategies for Wealth Creation In this chapter, we'll discuss tax strategies | top_k=0 | no hits",
+    "timestamp": "2026-05-30T04:20:45.975046"
+  },
+  {
+    "log_id": "1a2ddf29",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_08",
+    "value_summary": "q=Tax Strategies for Wealth Creation In this chapter, we'll di | no hits",
+    "timestamp": "2026-05-30T04:20:45.975046"
+  },
+  {
+    "log_id": "e8e2655d",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/ch_08",
+    "value_summary": "query=Tax Strategies for Wealth Creation In this chapter, we'll discuss tax strategies | top_k=0 | no hits",
+    "timestamp": "2026-05-30T04:20:45.975046"
+  },
+  {
+    "log_id": "eddc4fa0",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_08 q=Tax Strategies for Wealth Creation In this chapter \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T04:20:45.976049"
+  },
+  {
+    "log_id": "52961237",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch8",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T04:20:45.976049"
+  },
+  {
+    "log_id": "e3418a69",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_08",
+    "value_summary": "5 chunks for query: Tax Strategies for Wealth Creation In this chapter, we'll discuss tax strategies",
+    "timestamp": "2026-05-30T04:22:36.808163"
+  },
+  {
+    "log_id": "fc9f71e1",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_08 q=Tax Strategies for Wealth Creation In this chapter, we'll di \u2192 5 chunks",
+    "timestamp": "2026-05-30T04:22:36.808163"
+  },
+  {
+    "log_id": "3650b16f",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=Tax Strategies for Wealth Creation In this chapter, we'll di | no hits",
+    "timestamp": "2026-05-30T04:22:36.808163"
+  },
+  {
+    "log_id": "4d3154af",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=Tax Strategies for Wealth Creation In this chapter, we'll discuss tax strategies | top_k=0 | no hits",
+    "timestamp": "2026-05-30T04:22:36.808163"
+  },
+  {
+    "log_id": "10d8dcab",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_08",
+    "value_summary": "q=Tax Strategies for Wealth Creation In this chapter, we'll di | no hits",
+    "timestamp": "2026-05-30T04:22:36.808163"
+  },
+  {
+    "log_id": "5cf69692",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/ch_08",
+    "value_summary": "query=Tax Strategies for Wealth Creation In this chapter, we'll discuss tax strategies | top_k=0 | no hits",
+    "timestamp": "2026-05-30T04:22:36.808163"
+  },
+  {
+    "log_id": "c0f815ee",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_08 q=Tax Strategies for Wealth Creation In this chapter \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T04:22:36.809161"
+  },
+  {
+    "log_id": "ad6f8460",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch8",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T04:22:36.809161"
+  },
+  {
+    "log_id": "4c5e367a",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch8",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T04:24:34.636301"
+  },
+  {
+    "log_id": "62610615",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:95f41c8b",
+    "value_summary": "Tax-advantaged accounts can help reduce tax liability and maximize financial gai",
+    "timestamp": "2026-05-30T04:24:54.674419"
+  },
+  {
+    "log_id": "a80f5e24",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:bd556d67",
+    "value_summary": "401(k) or 403(b) plans allow pre-tax contributions, reducing taxable income and ",
+    "timestamp": "2026-05-30T04:24:54.704759"
+  },
+  {
+    "log_id": "937456c5",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:09691e86",
+    "value_summary": "Individual Retirement Accounts (IRAs) offer similar benefits to 401(k) plans but",
+    "timestamp": "2026-05-30T04:24:54.738618"
+  },
+  {
+    "log_id": "32d40717",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:1f62a52f",
+    "value_summary": "Health Savings Accounts (HSAs) allow pre-tax contributions and grow tax-free, us",
+    "timestamp": "2026-05-30T04:24:54.768139"
+  },
+  {
+    "log_id": "09b37da3",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:832e3daf",
+    "value_summary": "529 plans are designed for education expenses, with tax-deductible contributions",
+    "timestamp": "2026-05-30T04:24:54.795287"
+  },
+  {
+    "log_id": "82721948",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:7eb43acb",
+    "value_summary": "Charitable giving can provide tax benefits and support the community.",
+    "timestamp": "2026-05-30T04:24:54.819462"
+  },
+  {
+    "log_id": "45e09426",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:d2a54e28",
+    "value_summary": "Tax-loss harvesting involves selling investments at a loss to offset gains from ",
+    "timestamp": "2026-05-30T04:24:54.842715"
+  },
+  {
+    "log_id": "0d59f59c",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "character:Sarah",
+    "value_summary": "No description provided.",
+    "timestamp": "2026-05-30T04:24:55.005072"
+  },
+  {
+    "log_id": "63154101",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "character:John",
+    "value_summary": "No description provided.",
+    "timestamp": "2026-05-30T04:24:55.033776"
+  },
+  {
+    "log_id": "4cbc6856",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "callback:4ca4a46c",
+    "value_summary": "ch_08\u2192future chapter theme",
+    "timestamp": "2026-05-30T04:24:55.064084"
+  },
+  {
+    "log_id": "38bf4790",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Tax-advantaged accounts",
+    "value_summary": "Accounts that allow pre-tax contributions, reducing tax liability and maximizing",
+    "timestamp": "2026-05-30T04:24:55.085796"
+  },
+  {
+    "log_id": "53beae34",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:401(k) or 403(b) plans",
+    "value_summary": "Employer-sponsored retirement accounts with pre-tax contributions and tax-deferr",
+    "timestamp": "2026-05-30T04:24:55.116176"
+  },
+  {
+    "log_id": "e3d514d0",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Individual Retirement Accounts (IRAs)",
+    "value_summary": "Retirement accounts with pre-tax contributions and tax-deferred growth, not empl",
+    "timestamp": "2026-05-30T04:24:55.144941"
+  },
+  {
+    "log_id": "b24d8a64",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Health Savings Accounts (HSAs)",
+    "value_summary": "Accounts for medical expenses with pre-tax contributions and tax-free growth.",
+    "timestamp": "2026-05-30T04:24:55.174169"
+  },
+  {
+    "log_id": "da88f8e4",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:529 plans",
+    "value_summary": "Education expense accounts with tax-deductible contributions and tax-free growth",
+    "timestamp": "2026-05-30T04:24:55.201427"
+  },
+  {
+    "log_id": "1938a69e",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Charitable giving",
+    "value_summary": "Donating to qualified charities, providing tax benefits and supporting the commu",
+    "timestamp": "2026-05-30T04:24:55.228398"
+  },
+  {
+    "log_id": "23a3d804",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Tax-loss harvesting",
+    "value_summary": "Selling investments at a loss to offset gains from other investments, reducing t",
+    "timestamp": "2026-05-30T04:24:55.252508"
+  },
+  {
+    "log_id": "9fb93aad",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "summary:ch_08",
+    "value_summary": "This chapter focuses on tax strategies for wealth creation, emphasizing the impo",
+    "timestamp": "2026-05-30T04:25:04.170461"
+  },
+  {
+    "log_id": "4c67f7c6",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_09",
+    "value_summary": "5 chunks for query: Protecting Your Wealth In this chapter, we'll discuss strategies for minimizing ",
+    "timestamp": "2026-05-30T04:25:06.689167"
+  },
+  {
+    "log_id": "114fef62",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_09 q=Protecting Your Wealth In this chapter, we'll discuss strate \u2192 5 chunks",
+    "timestamp": "2026-05-30T04:25:06.690676"
+  },
+  {
+    "log_id": "3c794318",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=Protecting Your Wealth In this chapter, we'll discuss strate | no hits",
+    "timestamp": "2026-05-30T04:25:06.690676"
+  },
+  {
+    "log_id": "ca3b866c",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=Protecting Your Wealth In this chapter, we'll discuss strategies for minimizing  | top_k=0 | no hits",
+    "timestamp": "2026-05-30T04:25:06.690676"
+  },
+  {
+    "log_id": "f7a4cb83",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_09",
+    "value_summary": "q=Protecting Your Wealth In this chapter, we'll discuss strate | no hits",
+    "timestamp": "2026-05-30T04:25:06.690676"
+  },
+  {
+    "log_id": "f87ca806",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/ch_09",
+    "value_summary": "query=Protecting Your Wealth In this chapter, we'll discuss strategies for minimizing  | top_k=0 | no hits",
+    "timestamp": "2026-05-30T04:25:06.690676"
+  },
+  {
+    "log_id": "b36b628b",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_09 q=Protecting Your Wealth In this chapter, we'll disc \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T04:25:06.691723"
+  },
+  {
+    "log_id": "31e6e5d9",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch9",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T04:25:06.691723"
+  },
+  {
+    "log_id": "40a4a873",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_09",
+    "value_summary": "5 chunks for query: Protecting Your Wealth In this chapter, we'll discuss strategies for minimizing ",
+    "timestamp": "2026-05-30T04:26:41.113129"
+  },
+  {
+    "log_id": "6180dc63",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_09 q=Protecting Your Wealth In this chapter, we'll discuss strate \u2192 5 chunks",
+    "timestamp": "2026-05-30T04:26:41.114721"
+  },
+  {
+    "log_id": "54dad1b4",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=Protecting Your Wealth In this chapter, we'll discuss strate | no hits",
+    "timestamp": "2026-05-30T04:26:41.114721"
+  },
+  {
+    "log_id": "4faae1ac",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=Protecting Your Wealth In this chapter, we'll discuss strategies for minimizing  | top_k=0 | no hits",
+    "timestamp": "2026-05-30T04:26:41.114721"
+  },
+  {
+    "log_id": "221e8f67",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_09",
+    "value_summary": "q=Protecting Your Wealth In this chapter, we'll discuss strate | no hits",
+    "timestamp": "2026-05-30T04:26:41.114721"
+  },
+  {
+    "log_id": "2fb1da95",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/ch_09",
+    "value_summary": "query=Protecting Your Wealth In this chapter, we'll discuss strategies for minimizing  | top_k=0 | no hits",
+    "timestamp": "2026-05-30T04:26:41.114721"
+  },
+  {
+    "log_id": "e96f379f",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_09 q=Protecting Your Wealth In this chapter, we'll disc \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T04:26:41.115794"
+  },
+  {
+    "log_id": "2a8c0c22",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch9",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T04:26:41.115794"
+  },
+  {
+    "log_id": "1dcf6500",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch9",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T04:28:34.181386"
+  },
+  {
+    "log_id": "10d9f4fc",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:8fda5d46",
+    "value_summary": "Insurance safeguards your income and lifestyle from external risks.",
+    "timestamp": "2026-05-30T04:28:54.358419"
+  },
+  {
+    "log_id": "ef141b37",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:90a9a935",
+    "value_summary": "Life insurance provides a financial safety net for loved ones in the event of pa",
+    "timestamp": "2026-05-30T04:28:54.380950"
+  },
+  {
+    "log_id": "ae54fff1",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:6bf02636",
+    "value_summary": "Health insurance protects against unexpected medical bills and expenses.",
+    "timestamp": "2026-05-30T04:28:54.402192"
+  },
+  {
+    "log_id": "73935b16",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:c121f3a0",
+    "value_summary": "Disability insurance guarantees a steady income if unable to work due to illness",
+    "timestamp": "2026-05-30T04:28:54.419890"
+  },
+  {
+    "log_id": "89aae32d",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:36ed03f5",
+    "value_summary": "Liability insurance covers damages or injuries to others.",
+    "timestamp": "2026-05-30T04:28:54.437633"
+  },
+  {
+    "log_id": "3c704b43",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:b70cc26c",
+    "value_summary": "Asset protection is like a strong, protective shield around your financial castl",
+    "timestamp": "2026-05-30T04:28:54.454912"
+  },
+  {
+    "log_id": "f3aaa5cf",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:554f58d9",
+    "value_summary": "Entity formation involves creating separate entities to protect personal assets ",
+    "timestamp": "2026-05-30T04:28:54.470710"
+  },
+  {
+    "log_id": "31273293",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:a7ed53c5",
+    "value_summary": "Retirement accounts can help shield savings from creditors.",
+    "timestamp": "2026-05-30T04:28:54.490038"
+  },
+  {
+    "log_id": "65e80a60",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:553c6cd0",
+    "value_summary": "Trusts can protect assets from lawsuits, creditors, and other external threats.",
+    "timestamp": "2026-05-30T04:28:54.507014"
+  },
+  {
+    "log_id": "24ff1dd4",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:1f2b9cd6",
+    "value_summary": "Asset allocation involves diversifying investments to minimize exposure to marke",
+    "timestamp": "2026-05-30T04:28:54.522760"
+  },
+  {
+    "log_id": "c82a1e9a",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:323c427f",
+    "value_summary": "Diversifying investments helps minimize risk and maximize returns.",
+    "timestamp": "2026-05-30T04:28:54.539082"
+  },
+  {
+    "log_id": "15eced34",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:e49128d2",
+    "value_summary": "Protecting wealth requires a combination of insurance, asset protection, and div",
+    "timestamp": "2026-05-30T04:28:54.558124"
+  },
+  {
+    "log_id": "dd81f9bc",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "concept:Risk Tolerance",
+    "value_summary": "The ability to withstand financial losses or gains.",
+    "timestamp": "2026-05-30T04:28:54.728069"
+  },
+  {
+    "log_id": "dc503d55",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "concept:Asset Classes",
+    "value_summary": "Stocks, bonds, and real estate, which can help minimize risk and maximize return",
+    "timestamp": "2026-05-30T04:28:54.745202"
+  },
+  {
+    "log_id": "f28bd5f5",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "concept:Diversification Ratios",
+    "value_summary": "A balance between different asset classes to minimize risk.",
+    "timestamp": "2026-05-30T04:28:54.765936"
+  },
+  {
+    "log_id": "fd30ddb2",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "character:Sarah",
+    "value_summary": "A 3-year-old girl, likely the daughter of John.",
+    "timestamp": "2026-05-30T04:28:54.787548"
+  },
+  {
+    "log_id": "16971229",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "character:John",
+    "value_summary": "Sarah's father, likely a character in the story.",
+    "timestamp": "2026-05-30T04:28:54.809682"
+  },
+  {
+    "log_id": "2198ec30",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "callback:b08c1541",
+    "value_summary": "ch_09\u2192future chapter theme",
+    "timestamp": "2026-05-30T04:28:54.828139"
+  },
+  {
+    "log_id": "27350eec",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Entity Formation",
+    "value_summary": "Creating separate entities to protect personal assets from business debts and li",
+    "timestamp": "2026-05-30T04:28:54.859045"
+  },
+  {
+    "log_id": "ea0489f5",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Risk Assessment",
+    "value_summary": "Evaluating risk tolerance and adjusting investment portfolio accordingly.",
+    "timestamp": "2026-05-30T04:28:54.882980"
+  },
+  {
+    "log_id": "b02e7a5e",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Risk Tolerance",
+    "value_summary": "The ability to withstand financial losses or gains.",
+    "timestamp": "2026-05-30T04:28:54.902072"
+  },
+  {
+    "log_id": "48e386ea",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Asset Classes",
+    "value_summary": "Stocks, bonds, and real estate, which can help minimize risk and maximize return",
+    "timestamp": "2026-05-30T04:28:54.925368"
+  },
+  {
+    "log_id": "83fc4de3",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "glossary:Diversification Ratios",
+    "value_summary": "A balance between different asset classes to minimize risk.",
+    "timestamp": "2026-05-30T04:28:54.951557"
+  },
+  {
+    "log_id": "05f4c742",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "summary:ch_09",
+    "value_summary": "This chapter focuses on protecting wealth from life's unexpected twists and turn",
+    "timestamp": "2026-05-30T04:29:05.623724"
+  },
+  {
+    "log_id": "b8e5bba3",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_10",
+    "value_summary": "5 chunks for query: Maintaining Financial Momentum In this final chapter, we'll discuss strategies f",
+    "timestamp": "2026-05-30T04:29:07.761379"
+  },
+  {
+    "log_id": "260ac9b1",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_10 q=Maintaining Financial Momentum In this final chapter, we'll  \u2192 5 chunks",
+    "timestamp": "2026-05-30T04:29:07.762375"
+  },
+  {
+    "log_id": "b228e3f9",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=Maintaining Financial Momentum In this final chapter, we'll  | no hits",
+    "timestamp": "2026-05-30T04:29:07.762375"
+  },
+  {
+    "log_id": "a331bd67",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=Maintaining Financial Momentum In this final chapter, we'll discuss strategies f | top_k=0 | no hits",
+    "timestamp": "2026-05-30T04:29:07.762375"
+  },
+  {
+    "log_id": "03387ea7",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_10",
+    "value_summary": "q=Maintaining Financial Momentum In this final chapter, we'll  | no hits",
+    "timestamp": "2026-05-30T04:29:07.762375"
+  },
+  {
+    "log_id": "6b567d8a",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/ch_10",
+    "value_summary": "query=Maintaining Financial Momentum In this final chapter, we'll discuss strategies f | top_k=0 | no hits",
+    "timestamp": "2026-05-30T04:29:07.762375"
+  },
+  {
+    "log_id": "ced5508d",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_10 q=Maintaining Financial Momentum In this final chapt \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T04:29:07.762375"
+  },
+  {
+    "log_id": "83fbab67",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch10",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T04:29:07.762375"
+  },
+  {
+    "log_id": "930291b0",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_10",
+    "value_summary": "5 chunks for query: Maintaining Financial Momentum In this final chapter, we'll discuss strategies f",
+    "timestamp": "2026-05-30T04:30:41.264260"
+  },
+  {
+    "log_id": "c73852ac",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_10 q=Maintaining Financial Momentum In this final chapter, we'll  \u2192 5 chunks",
+    "timestamp": "2026-05-30T04:30:41.265703"
+  },
+  {
+    "log_id": "2936114d",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=Maintaining Financial Momentum In this final chapter, we'll  | no hits",
+    "timestamp": "2026-05-30T04:30:41.265703"
+  },
+  {
+    "log_id": "50c34b5d",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=Maintaining Financial Momentum In this final chapter, we'll discuss strategies f | top_k=0 | no hits",
+    "timestamp": "2026-05-30T04:30:41.265703"
+  },
+  {
+    "log_id": "2e196e5b",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_10",
+    "value_summary": "q=Maintaining Financial Momentum In this final chapter, we'll  | no hits",
+    "timestamp": "2026-05-30T04:30:41.265703"
+  },
+  {
+    "log_id": "d4371430",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/ch_10",
+    "value_summary": "query=Maintaining Financial Momentum In this final chapter, we'll discuss strategies f | top_k=0 | no hits",
+    "timestamp": "2026-05-30T04:30:41.265703"
+  },
+  {
+    "log_id": "c57793bd",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_10 q=Maintaining Financial Momentum In this final chapt \u2192 0 chunks after rerank",
+    "timestamp": "2026-05-30T04:30:41.266700"
+  },
+  {
+    "log_id": "57307683",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch10",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T04:30:41.267277"
+  },
+  {
+    "log_id": "eb6dec1f",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch10",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-30T04:32:31.330943"
+  },
+  {
+    "log_id": "e8e50960",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:7cc1e8ab",
+    "value_summary": "Regular financial reviews helped Sarah identify areas where she could cut back o",
+    "timestamp": "2026-05-30T04:32:50.811117"
+  },
+  {
+    "log_id": "5e0b1a93",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:ad5e1012",
+    "value_summary": "Sarah increased her income by taking on a side hustle.",
+    "timestamp": "2026-05-30T04:32:50.836045"
+  },
+  {
+    "log_id": "0d1824c3",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:879bd095",
+    "value_summary": "Sarah optimized her investments by diversifying her portfolio.",
+    "timestamp": "2026-05-30T04:32:50.862862"
+  },
+  {
+    "log_id": "7b9a299a",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:f938eaba",
+    "value_summary": "A successful entrepreneur who regularly reviews his financial situation, celebra",
+    "timestamp": "2026-05-30T04:32:50.887182"
+  },
+  {
+    "log_id": "c646469c",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:b9751b63",
+    "value_summary": "Adjusting your financial plan is another key aspect of maintaining momentum.",
+    "timestamp": "2026-05-30T04:32:50.909427"
+  },
+  {
+    "log_id": "f7bd5c19",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:f8e975b4",
+    "value_summary": "When facing a new financial challenge, it's essential to reassess your financial",
+    "timestamp": "2026-05-30T04:32:50.931647"
+  },
+  {
+    "log_id": "e56a9d75",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:c7826c53",
+    "value_summary": "Set aside time each month to review your income, expenses, debts, and investment",
+    "timestamp": "2026-05-30T04:32:50.961441"
+  },
+  {
+    "log_id": "4e580db8",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:016b4531",
+    "value_summary": "Acknowledge and celebrate your financial achievements, no matter how small they ",
+    "timestamp": "2026-05-30T04:32:50.988104"
+  },
+  {
+    "log_id": "9b24ba7d",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:83024054",
+    "value_summary": "Share your financial goals and progress with a trusted friend or family member a",
+    "timestamp": "2026-05-30T04:32:51.031747"
+  },
+  {
+    "log_id": "95f9b8d3",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:5162b98c",
+    "value_summary": "Be willing to adapt to changing circumstances and make adjustments to your finan",
+    "timestamp": "2026-05-30T04:32:51.062640"
+  },
+  {
+    "log_id": "e4813cf1",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "fact:b43665d4",
+    "value_summary": "Remind yourself why you're working towards your financial goals and celebrate yo",
+    "timestamp": "2026-05-30T04:32:51.085435"
+  },
+  {
+    "log_id": "bf29f383",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "write",
+    "key": "tonality_fingerprint",
+    "value_summary": "conversational",
+    "timestamp": "2026-05-30T04:34:09.854170"
+  },
+  {
+    "log_id": "a0f95b9a",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "full_memory_export",
+    "value_summary": "all tables",
+    "timestamp": "2026-05-30T04:34:09.868279"
+  },
+  {
+    "log_id": "b0ecd88a",
+    "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "full_memory_export",
+    "value_summary": "all tables",
+    "timestamp": "2026-05-30T04:34:27.784126"
+  }
+]

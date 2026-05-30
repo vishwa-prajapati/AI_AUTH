@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "C:\Users\SHREE\Downloads\Gateway (2)\Gateway\catch_error.py", line 6, in <module>
+    Orchestrator().generate_book(brief)
+  File "C:\Users\SHREE\Downloads\Gateway (2)\Gateway\orchestrator\orchestrator.py", line 167, in generate_book
+    outline, _ = self.planner.run(brief)
+  File "C:\Users\SHREE\Downloads\Gateway (2)\Gateway\agents\agents.py", line 87, in run
+    data, usage = llm.chat_json(
+  File "C:\Users\SHREE\Downloads\Gateway (2)\Gateway\llm_client.py", line 288, in chat_json
+    text, usage = self.chat(
+  File "C:\Users\SHREE\Downloads\Gateway (2)\Gateway\llm_client.py", line 274, in chat
+    raise RuntimeError(f"[{agent_name}] Exhausted {max_attempts} attempts")
+RuntimeError: [planner] Exhausted 5 attempts

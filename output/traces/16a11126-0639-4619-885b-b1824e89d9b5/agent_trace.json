@@ -1,0 +1,22 @@
+[
+  {
+    "trace_id": "65f48987",
+    "run_id": "16a11126-0639-4619-885b-b1824e89d9b5",
+    "agent_name": "planner",
+    "status": "failed",
+    "input_summary": "Topic: Personal Finance: Building Wealth from Zero",
+    "output_summary": "",
+    "started_at": "2026-05-30T02:22:34.834283",
+    "completed_at": "2026-05-30T02:23:35.593430",
+    "duration_seconds": 60.75914716720581,
+    "token_usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "model": "",
+      "cost_usd": 0.0
+    },
+    "error": "Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}",
+    "retries": 0
+  }
+]

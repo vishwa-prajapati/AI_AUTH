@@ -1,0 +1,88 @@
+{
+  "run_id": "f815a729-e592-4edb-873a-163b5dbb1d11",
+  "brief": {
+    "run_id": "f815a729-e592-4edb-873a-163b5dbb1d11",
+    "topic": "Health",
+    "reader_profile": "Doctor",
+    "genre": "non_fiction",
+    "tonality": "conversational",
+    "num_chapters": 1,
+    "words_per_chapter": 2200,
+    "author_name": "AIuthor",
+    "book_title": null,
+    "subtitle": null,
+    "special_instructions": "",
+    "characters": [],
+    "created_at": "2026-05-30T08:24:46.684350"
+  },
+  "outline": {
+    "run_id": "f815a729-e592-4edb-873a-163b5dbb1d11",
+    "title": "The Doctor's Guide to Healthcare Evolution",
+    "subtitle": "Navigating the Complexities of Modern Medicine",
+    "tagline": "Stay ahead of the curve with the latest insights and innovations in healthcare",
+    "chapters": [
+      {
+        "chapter_id": "ch_01",
+        "number": 1,
+        "title": "The Future of Healthcare: Trends and Innovations",
+        "subtitle": "Understanding the Shift from Volume to Value",
+        "summary": "This chapter sets the stage for the book, exploring the latest trends and innovations in healthcare, including the rise of value-based care, the impact of technology on patient outcomes, and the growing importance of population health management.",
+        "key_points": [
+          "The shift from volume to value in healthcare",
+          "The role of technology in improving patient outcomes",
+          "The importance of population health management"
+        ],
+        "research_queries": [
+          "What are the key drivers of healthcare cost growth?",
+          "How is technology being used to improve patient engagement?",
+          "What are the most effective strategies for population health management?"
+        ],
+        "callback_opportunities": [
+          "The impact of value-based care on hospital readmissions",
+          "The role of data analytics in improving patient outcomes"
+        ],
+        "estimated_words": 2200
+      }
+    ],
+    "themes": [
+      "Healthcare Reform",
+      "Medical Technology",
+      "Patient-Centered Care"
+    ],
+    "narrative_arc": "This book takes readers on a journey through the ever-changing landscape of healthcare, exploring the latest trends, technologies, and best practices that are shaping the future of medicine.",
+    "front_matter_notes": "Dedication to the unsung heroes of healthcare, epigraph from a leading healthcare expert, foreword by a prominent physician advocating for healthcare reform",
+    "back_matter_notes": "Appendix A: Glossary of Key Healthcare Terms, Appendix B: Resources for Healthcare Professionals, Glossary candidates: HIPAA, ICD-10, EHR"
+  },
+  "all_research": {
+    "ch_01": [
+      {
+        "query": "What are the key drivers of healthcare cost growth?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, it is difficult to determine the key drivers of healthcare cost growth. Further research is needed to explore this topic.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      },
+      {
+        "query": "How is technology being used to improve patient engagement?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, it is not possible to provide specific information on how technology is being used to improve patient engagement. The chapter will focus on exploring the latest trends and innovations in healthcare, but without verifiable sources, it is not possible to make any claims about the current state of technology in patient engagement.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      },
+      {
+        "query": "What are the most effective strategies for population health management?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, it is not possible to provide specific effective strategies for population health management. However, the chapter will explore the latest trends and innovations in healthcare, including the rise of value-based care, the impact of technology on patient outcomes, and the growing importance of population health management.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      }
+    ]
+  },
+  "chapters": [],
+  "next_chapter_index": 0,
+  "research_complete": true,
+  "saved_at": "2026-05-30T08:31:14.626294"
+}

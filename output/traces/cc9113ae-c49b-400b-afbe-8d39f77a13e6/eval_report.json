@@ -1,0 +1,69 @@
+{
+  "run_id": "cc9113ae-c49b-400b-afbe-8d39f77a13e6",
+  "results": [
+    {
+      "eval_id": "3a50d67c",
+      "run_id": "cc9113ae-c49b-400b-afbe-8d39f77a13e6",
+      "dimension": "structural_completeness",
+      "score": 4.4,
+      "max_score": 5.0,
+      "details": "",
+      "passed": true,
+      "failures": [
+        "Missing or thin: half_title",
+        "Missing or thin: epigraph"
+      ]
+    },
+    {
+      "eval_id": "41621f89",
+      "run_id": "cc9113ae-c49b-400b-afbe-8d39f77a13e6",
+      "dimension": "ai_tell_detection",
+      "score": 3.5,
+      "max_score": 5.0,
+      "details": "",
+      "passed": true,
+      "failures": [
+        "landscape of",
+        "the fact that",
+        "holistic approach"
+      ]
+    },
+    {
+      "eval_id": "d3c1a8ea",
+      "run_id": "cc9113ae-c49b-400b-afbe-8d39f77a13e6",
+      "dimension": "tonality_fidelity",
+      "score": 4.2,
+      "max_score": 5.0,
+      "details": "",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "eval_id": "9a59fa46",
+      "run_id": "cc9113ae-c49b-400b-afbe-8d39f77a13e6",
+      "dimension": "fact_coverage",
+      "score": 2.5,
+      "max_score": 5.0,
+      "details": "",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "eval_id": "a42242da",
+      "run_id": "cc9113ae-c49b-400b-afbe-8d39f77a13e6",
+      "dimension": "callback_recall",
+      "score": 5.0,
+      "max_score": 5.0,
+      "details": "",
+      "passed": true,
+      "failures": []
+    }
+  ],
+  "overall_score": 3.9200000000000004,
+  "structural_completeness": 4.4,
+  "tonality_fidelity": 4.2,
+  "ai_tell_score": 3.5,
+  "fact_coverage": 2.5,
+  "callback_recall": 5.0,
+  "generated_at": "2026-05-30T02:01:50.434851"
+}

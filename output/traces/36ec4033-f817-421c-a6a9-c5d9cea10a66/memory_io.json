@@ -1,0 +1,2036 @@
+[
+  {
+    "log_id": "6bc40add",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_01",
+    "value_summary": "5 chunks for query: What are the most common causes of financial anxiety among young adults?",
+    "timestamp": "2026-05-29T08:26:44.355748"
+  },
+  {
+    "log_id": "65843bb8",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_01 q=What are the most common causes of financial anxiety among y \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:26:44.356746"
+  },
+  {
+    "log_id": "1acfee96",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the most common causes of financial anxiety among y | no hits",
+    "timestamp": "2026-05-29T08:26:44.504350"
+  },
+  {
+    "log_id": "8cf28847",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the most common causes of financial anxiety among young adults? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:26:44.504350"
+  },
+  {
+    "log_id": "d3fc29d9",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_01",
+    "value_summary": "q=What are the most common causes of financial anxiety among y | 4570d5:1.00; 5164bb:0.86; 982dfc:0.71; eb8797:0.61",
+    "timestamp": "2026-05-29T08:26:44.509338"
+  },
+  {
+    "log_id": "535a3f1e",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_01",
+    "value_summary": "query=What are the most common causes of financial anxiety among young adults? | top_k=4 | 4570d5:1.00; 5164bb:0.86; 982dfc:0.71; eb8797:0.61",
+    "timestamp": "2026-05-29T08:26:44.509338"
+  },
+  {
+    "log_id": "8348a92d",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_01 q=What are the most common causes of financial anxie \u2192 4 chunks after rerank",
+    "timestamp": "2026-05-29T08:26:44.509338"
+  },
+  {
+    "log_id": "f0ff0892",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_01",
+    "value_summary": "5 chunks for query: How does financial stress impact mental health?",
+    "timestamp": "2026-05-29T08:26:47.943151"
+  },
+  {
+    "log_id": "e9c19e35",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_01 q=How does financial stress impact mental health? \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:26:47.944153"
+  },
+  {
+    "log_id": "131a4d8a",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How does financial stress impact mental health? | no hits",
+    "timestamp": "2026-05-29T08:26:47.944153"
+  },
+  {
+    "log_id": "8b88e489",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How does financial stress impact mental health? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:26:47.944153"
+  },
+  {
+    "log_id": "854ad090",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_01",
+    "value_summary": "q=How does financial stress impact mental health? | 4d857c:1.00; 8211c0:0.93; 5164bb:0.82; bc215a:0.79; 4570d5:0.61",
+    "timestamp": "2026-05-29T08:26:47.949163"
+  },
+  {
+    "log_id": "4fa54745",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_01",
+    "value_summary": "query=How does financial stress impact mental health? | top_k=8 | 4d857c:1.00; 8211c0:0.93; 5164bb:0.82; bc215a:0.79; 4570d5:0.61",
+    "timestamp": "2026-05-29T08:26:47.949163"
+  },
+  {
+    "log_id": "6b87d04e",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_01 q=How does financial stress impact mental health? \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T08:26:47.951156"
+  },
+  {
+    "log_id": "ca2b062c",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_01",
+    "value_summary": "5 chunks for query: What are the key benefits of financial literacy?",
+    "timestamp": "2026-05-29T08:26:59.878226"
+  },
+  {
+    "log_id": "402bbef5",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_01 q=What are the key benefits of financial literacy? \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:26:59.879227"
+  },
+  {
+    "log_id": "28a9c00b",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the key benefits of financial literacy? | no hits",
+    "timestamp": "2026-05-29T08:26:59.879227"
+  },
+  {
+    "log_id": "bb2f6b1a",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the key benefits of financial literacy? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:26:59.879227"
+  },
+  {
+    "log_id": "115a3dcc",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_01",
+    "value_summary": "q=What are the key benefits of financial literacy? | 7a5985:1.00; 4570d5:0.88; 80dd05:0.80; 4d857c:0.76; 8211c0:0.74",
+    "timestamp": "2026-05-29T08:26:59.886205"
+  },
+  {
+    "log_id": "5e6cd753",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_01",
+    "value_summary": "query=What are the key benefits of financial literacy? | top_k=13 | 7a5985:1.00; 4570d5:0.88; 80dd05:0.80; 4d857c:0.76; 8211c0:0.74",
+    "timestamp": "2026-05-29T08:26:59.886205"
+  },
+  {
+    "log_id": "58c7b728",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_01 q=What are the key benefits of financial literacy? \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T08:26:59.888199"
+  },
+  {
+    "log_id": "eb7ae9c6",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_02",
+    "value_summary": "5 chunks for query: What is the most effective way to track expenses?",
+    "timestamp": "2026-05-29T08:27:21.663800"
+  },
+  {
+    "log_id": "4e5c2966",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_02 q=What is the most effective way to track expenses? \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:27:21.664796"
+  },
+  {
+    "log_id": "af30a7d6",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What is the most effective way to track expenses? | no hits",
+    "timestamp": "2026-05-29T08:27:21.664796"
+  },
+  {
+    "log_id": "23c88bcb",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What is the most effective way to track expenses? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:27:21.664796"
+  },
+  {
+    "log_id": "ffdb739e",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_02",
+    "value_summary": "q=What is the most effective way to track expenses? | 7316e0:1.00; 4a5992:0.80; 4e4774:0.46; 44b228:0.38",
+    "timestamp": "2026-05-29T08:27:21.668787"
+  },
+  {
+    "log_id": "0fb264b2",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_02",
+    "value_summary": "query=What is the most effective way to track expenses? | top_k=4 | 7316e0:1.00; 4a5992:0.80; 4e4774:0.46; 44b228:0.38",
+    "timestamp": "2026-05-29T08:27:21.668787"
+  },
+  {
+    "log_id": "1eb2b78a",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_02 q=What is the most effective way to track expenses? \u2192 4 chunks after rerank",
+    "timestamp": "2026-05-29T08:27:21.669782"
+  },
+  {
+    "log_id": "b64d4f64",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_02",
+    "value_summary": "5 chunks for query: How can a budget help you achieve financial goals?",
+    "timestamp": "2026-05-29T08:27:38.034802"
+  },
+  {
+    "log_id": "4ab42246",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_02 q=How can a budget help you achieve financial goals? \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:27:38.035800"
+  },
+  {
+    "log_id": "b2c13921",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How can a budget help you achieve financial goals? | no hits",
+    "timestamp": "2026-05-29T08:27:38.035800"
+  },
+  {
+    "log_id": "80c349c6",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How can a budget help you achieve financial goals? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:27:38.035800"
+  },
+  {
+    "log_id": "fcfb8e06",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_02",
+    "value_summary": "q=How can a budget help you achieve financial goals? | 6bf220:1.00; fac043:0.86; 4a5992:0.78; dcdffa:0.62; 7316e0:0.53",
+    "timestamp": "2026-05-29T08:27:38.060733"
+  },
+  {
+    "log_id": "98a8cd37",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_02",
+    "value_summary": "query=How can a budget help you achieve financial goals? | top_k=9 | 6bf220:1.00; fac043:0.86; 4a5992:0.78; dcdffa:0.62; 7316e0:0.53",
+    "timestamp": "2026-05-29T08:27:38.060733"
+  },
+  {
+    "log_id": "2d4d5263",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_02 q=How can a budget help you achieve financial goals? \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T08:27:38.062727"
+  },
+  {
+    "log_id": "e792d581",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_02",
+    "value_summary": "5 chunks for query: What are common areas where people overspend?",
+    "timestamp": "2026-05-29T08:27:53.414567"
+  },
+  {
+    "log_id": "d4be25e6",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_02 q=What are common areas where people overspend? \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:27:53.415563"
+  },
+  {
+    "log_id": "684044ea",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are common areas where people overspend? | no hits",
+    "timestamp": "2026-05-29T08:27:53.415563"
+  },
+  {
+    "log_id": "845b3e66",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are common areas where people overspend? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:27:53.415563"
+  },
+  {
+    "log_id": "608cf4b5",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_02",
+    "value_summary": "q=What are common areas where people overspend? | dcdffa:1.00; 4a5992:0.62; ae046a:0.47; 7316e0:0.47; 6bf220:0.36",
+    "timestamp": "2026-05-29T08:27:53.421546"
+  },
+  {
+    "log_id": "1996fcf7",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_02",
+    "value_summary": "query=What are common areas where people overspend? | top_k=12 | dcdffa:1.00; 4a5992:0.62; ae046a:0.47; 7316e0:0.47; 6bf220:0.36",
+    "timestamp": "2026-05-29T08:27:53.421546"
+  },
+  {
+    "log_id": "4caf884c",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_02 q=What are common areas where people overspend? \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T08:27:53.423541"
+  },
+  {
+    "log_id": "953a61d3",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_03",
+    "value_summary": "5 chunks for query: How much should I save for an emergency fund?",
+    "timestamp": "2026-05-29T08:28:12.757314"
+  },
+  {
+    "log_id": "019f2c2d",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_03 q=How much should I save for an emergency fund? \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:28:12.758313"
+  },
+  {
+    "log_id": "b13d6d01",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How much should I save for an emergency fund? | no hits",
+    "timestamp": "2026-05-29T08:28:12.758313"
+  },
+  {
+    "log_id": "982890b4",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How much should I save for an emergency fund? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:28:12.758313"
+  },
+  {
+    "log_id": "91e8ad4c",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_03",
+    "value_summary": "q=How much should I save for an emergency fund? | d90f6a:1.00; 07455d:0.43; f5705e:0.38; 9ebf4e:0.38",
+    "timestamp": "2026-05-29T08:28:12.763298"
+  },
+  {
+    "log_id": "0a261337",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_03",
+    "value_summary": "query=How much should I save for an emergency fund? | top_k=4 | d90f6a:1.00; 07455d:0.43; f5705e:0.38; 9ebf4e:0.38",
+    "timestamp": "2026-05-29T08:28:12.763298"
+  },
+  {
+    "log_id": "60fd8364",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_03 q=How much should I save for an emergency fund? \u2192 4 chunks after rerank",
+    "timestamp": "2026-05-29T08:28:12.763298"
+  },
+  {
+    "log_id": "b51c7342",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_03",
+    "value_summary": "5 chunks for query: What are common reasons for emergency fund withdrawals?",
+    "timestamp": "2026-05-29T08:29:04.966957"
+  },
+  {
+    "log_id": "34c61d62",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_03 q=What are common reasons for emergency fund withdrawals? \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:29:04.968952"
+  },
+  {
+    "log_id": "529302e1",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are common reasons for emergency fund withdrawals? | no hits",
+    "timestamp": "2026-05-29T08:29:04.968952"
+  },
+  {
+    "log_id": "ed6cec46",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are common reasons for emergency fund withdrawals? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:29:04.968952"
+  },
+  {
+    "log_id": "2297c7fb",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_03",
+    "value_summary": "q=What are common reasons for emergency fund withdrawals? | b775f2:0.91; 23bdae:0.78; b2964f:0.71; 07455d:0.71; 2d9f96:0.70",
+    "timestamp": "2026-05-29T08:29:04.977928"
+  },
+  {
+    "log_id": "915f9389",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_03",
+    "value_summary": "query=What are common reasons for emergency fund withdrawals? | top_k=8 | b775f2:0.91; 23bdae:0.78; b2964f:0.71; 07455d:0.71; 2d9f96:0.70",
+    "timestamp": "2026-05-29T08:29:04.977928"
+  },
+  {
+    "log_id": "3e838f76",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_03 q=What are common reasons for emergency fund withdra \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T08:29:04.978925"
+  },
+  {
+    "log_id": "f935d4d2",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_03",
+    "value_summary": "5 chunks for query: How can I make saving for an emergency fund a habit?",
+    "timestamp": "2026-05-29T08:29:20.134169"
+  },
+  {
+    "log_id": "3568a3d3",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_03 q=How can I make saving for an emergency fund a habit? \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:29:20.135167"
+  },
+  {
+    "log_id": "0eb98894",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How can I make saving for an emergency fund a habit? | no hits",
+    "timestamp": "2026-05-29T08:29:20.135167"
+  },
+  {
+    "log_id": "d2a898da",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How can I make saving for an emergency fund a habit? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:29:20.136168"
+  },
+  {
+    "log_id": "5607ec1f",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_03",
+    "value_summary": "q=How can I make saving for an emergency fund a habit? | f42806:0.99; caae6d:0.87; 2d9f96:0.86; 2aa7d5:0.79; 07455d:0.79",
+    "timestamp": "2026-05-29T08:29:20.143145"
+  },
+  {
+    "log_id": "32691f9f",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_03",
+    "value_summary": "query=How can I make saving for an emergency fund a habit? | top_k=15 | f42806:0.99; caae6d:0.87; 2d9f96:0.86; 2aa7d5:0.79; 07455d:0.79",
+    "timestamp": "2026-05-29T08:29:20.143145"
+  },
+  {
+    "log_id": "0a7a85bb",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_03 q=How can I make saving for an emergency fund a habi \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T08:29:20.144143"
+  },
+  {
+    "log_id": "07285eb3",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_04",
+    "value_summary": "5 chunks for query: What is the average credit score for young adults?",
+    "timestamp": "2026-05-29T08:29:32.873573"
+  },
+  {
+    "log_id": "4d376e10",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_04 q=What is the average credit score for young adults? \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:29:32.874570"
+  },
+  {
+    "log_id": "bb7bbc22",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What is the average credit score for young adults? | no hits",
+    "timestamp": "2026-05-29T08:29:32.874570"
+  },
+  {
+    "log_id": "06814054",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What is the average credit score for young adults? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:29:32.874570"
+  },
+  {
+    "log_id": "6569832c",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_04",
+    "value_summary": "q=What is the average credit score for young adults? | 027e7e:1.00; 09edfc:0.72; 7ba90f:0.54; 85364f:0.51",
+    "timestamp": "2026-05-29T08:29:32.879556"
+  },
+  {
+    "log_id": "b02bc780",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_04",
+    "value_summary": "query=What is the average credit score for young adults? | top_k=4 | 027e7e:1.00; 09edfc:0.72; 7ba90f:0.54; 85364f:0.51",
+    "timestamp": "2026-05-29T08:29:32.879556"
+  },
+  {
+    "log_id": "1a296ae2",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_04 q=What is the average credit score for young adults? \u2192 4 chunks after rerank",
+    "timestamp": "2026-05-29T08:29:32.880553"
+  },
+  {
+    "log_id": "cacae0c1",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_04",
+    "value_summary": "5 chunks for query: How do credit scores impact loan interest rates?",
+    "timestamp": "2026-05-29T08:29:45.770720"
+  },
+  {
+    "log_id": "a97a8e75",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_04 q=How do credit scores impact loan interest rates? \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:29:45.770720"
+  },
+  {
+    "log_id": "6bbad3f5",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How do credit scores impact loan interest rates? | no hits",
+    "timestamp": "2026-05-29T08:29:45.771719"
+  },
+  {
+    "log_id": "8f7c015d",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How do credit scores impact loan interest rates? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:29:45.771719"
+  },
+  {
+    "log_id": "c530e08f",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_04",
+    "value_summary": "q=How do credit scores impact loan interest rates? | 7cee00:0.90; 7ba90f:0.86; e2a56c:0.66; 027e7e:0.62; 5c5c46:0.57",
+    "timestamp": "2026-05-29T08:29:45.776685"
+  },
+  {
+    "log_id": "0033b636",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_04",
+    "value_summary": "query=How do credit scores impact loan interest rates? | top_k=9 | 7cee00:0.90; 7ba90f:0.86; e2a56c:0.66; 027e7e:0.62; 5c5c46:0.57",
+    "timestamp": "2026-05-29T08:29:45.776685"
+  },
+  {
+    "log_id": "2a8cb6c1",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_04 q=How do credit scores impact loan interest rates? \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T08:29:45.776685"
+  },
+  {
+    "log_id": "85d2fcff",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_04",
+    "value_summary": "5 chunks for query: What are common mistakes that harm credit scores?",
+    "timestamp": "2026-05-29T08:30:14.562136"
+  },
+  {
+    "log_id": "59ab73bb",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_04 q=What are common mistakes that harm credit scores? \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:30:14.565129"
+  },
+  {
+    "log_id": "0c5d1aa3",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are common mistakes that harm credit scores? | no hits",
+    "timestamp": "2026-05-29T08:30:14.565129"
+  },
+  {
+    "log_id": "0d29ebad",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are common mistakes that harm credit scores? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:30:14.565129"
+  },
+  {
+    "log_id": "f6cf4526",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_04",
+    "value_summary": "q=What are common mistakes that harm credit scores? | 5f1959:1.00; 9bbad5:0.86; 027e7e:0.62; 7cee00:0.55; 7ba90f:0.51",
+    "timestamp": "2026-05-29T08:30:14.575102"
+  },
+  {
+    "log_id": "d7ac7a13",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_04",
+    "value_summary": "query=What are common mistakes that harm credit scores? | top_k=14 | 5f1959:1.00; 9bbad5:0.86; 027e7e:0.62; 7cee00:0.55; 7ba90f:0.51",
+    "timestamp": "2026-05-29T08:30:14.575102"
+  },
+  {
+    "log_id": "f1a2d960",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_04 q=What are common mistakes that harm credit scores? \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T08:30:14.593054"
+  },
+  {
+    "log_id": "77572a33",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_05",
+    "value_summary": "5 chunks for query: What are the benefits of long-term investing?",
+    "timestamp": "2026-05-29T08:30:33.997148"
+  },
+  {
+    "log_id": "d105acf9",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_05 q=What are the benefits of long-term investing? \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:30:33.998145"
+  },
+  {
+    "log_id": "c5411fc1",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the benefits of long-term investing? | no hits",
+    "timestamp": "2026-05-29T08:30:33.998145"
+  },
+  {
+    "log_id": "dc5eb4af",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the benefits of long-term investing? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:30:33.998145"
+  },
+  {
+    "log_id": "42c2da0f",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_05",
+    "value_summary": "q=What are the benefits of long-term investing? | e60368:1.00; f67c59:0.41",
+    "timestamp": "2026-05-29T08:30:34.007123"
+  },
+  {
+    "log_id": "207356bd",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_05",
+    "value_summary": "query=What are the benefits of long-term investing? | top_k=2 | e60368:1.00; f67c59:0.41",
+    "timestamp": "2026-05-29T08:30:34.007123"
+  },
+  {
+    "log_id": "d2842465",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_05 q=What are the benefits of long-term investing? \u2192 2 chunks after rerank",
+    "timestamp": "2026-05-29T08:30:34.008119"
+  },
+  {
+    "log_id": "a8ff9f1b",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_05",
+    "value_summary": "5 chunks for query: How can I get started with investing with little money?",
+    "timestamp": "2026-05-29T08:30:44.166950"
+  },
+  {
+    "log_id": "dd3ca2ec",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_05 q=How can I get started with investing with little money? \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:30:44.168938"
+  },
+  {
+    "log_id": "7977406a",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How can I get started with investing with little money? | no hits",
+    "timestamp": "2026-05-29T08:30:44.168938"
+  },
+  {
+    "log_id": "3889f9ff",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How can I get started with investing with little money? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:30:44.168938"
+  },
+  {
+    "log_id": "d6b10c8f",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_05",
+    "value_summary": "q=How can I get started with investing with little money? | c6c191:0.91; 037a79:0.83; 1cc827:0.79; 8483fa:0.66; e60368:0.63",
+    "timestamp": "2026-05-29T08:30:44.178918"
+  },
+  {
+    "log_id": "6eb25cdb",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_05",
+    "value_summary": "query=How can I get started with investing with little money? | top_k=10 | c6c191:0.91; 037a79:0.83; 1cc827:0.79; 8483fa:0.66; e60368:0.63",
+    "timestamp": "2026-05-29T08:30:44.178918"
+  },
+  {
+    "log_id": "aa6589af",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_05 q=How can I get started with investing with little m \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T08:30:44.181905"
+  },
+  {
+    "log_id": "62eaa96c",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_05",
+    "value_summary": "5 chunks for query: What are common mistakes to avoid in investing?",
+    "timestamp": "2026-05-29T08:31:00.841341"
+  },
+  {
+    "log_id": "1329910c",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_05 q=What are common mistakes to avoid in investing? \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:31:00.843342"
+  },
+  {
+    "log_id": "2440d147",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are common mistakes to avoid in investing? | no hits",
+    "timestamp": "2026-05-29T08:31:00.843342"
+  },
+  {
+    "log_id": "e608697f",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are common mistakes to avoid in investing? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:31:00.843342"
+  },
+  {
+    "log_id": "abcf3ef7",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_05",
+    "value_summary": "q=What are common mistakes to avoid in investing? | 9bd160:1.00; 037a79:0.73; cd1cde:0.70; 729dcc:0.70; e60368:0.65",
+    "timestamp": "2026-05-29T08:31:00.852312"
+  },
+  {
+    "log_id": "614f92a2",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_05",
+    "value_summary": "query=What are common mistakes to avoid in investing? | top_k=11 | 9bd160:1.00; 037a79:0.73; cd1cde:0.70; 729dcc:0.70; e60368:0.65",
+    "timestamp": "2026-05-29T08:31:00.852312"
+  },
+  {
+    "log_id": "9154c31c",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_05 q=What are common mistakes to avoid in investing? \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T08:31:00.854307"
+  },
+  {
+    "log_id": "db569967",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_06",
+    "value_summary": "5 chunks for query: How do taxes impact investment returns?",
+    "timestamp": "2026-05-29T08:31:19.010739"
+  },
+  {
+    "log_id": "de9a3c70",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_06 q=How do taxes impact investment returns? \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:31:19.012736"
+  },
+  {
+    "log_id": "09d822e0",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How do taxes impact investment returns? | no hits",
+    "timestamp": "2026-05-29T08:31:19.012736"
+  },
+  {
+    "log_id": "d9f77184",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How do taxes impact investment returns? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:31:19.012736"
+  },
+  {
+    "log_id": "29d69868",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_06",
+    "value_summary": "q=How do taxes impact investment returns? | 214e39:0.91; 8ba900:0.64; 613249:0.50; 312108:0.48; 0973cd:0.22",
+    "timestamp": "2026-05-29T08:31:19.020713"
+  },
+  {
+    "log_id": "b4725baf",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_06",
+    "value_summary": "query=How do taxes impact investment returns? | top_k=5 | 214e39:0.91; 8ba900:0.64; 613249:0.50; 312108:0.48; 0973cd:0.22",
+    "timestamp": "2026-05-29T08:31:19.020713"
+  },
+  {
+    "log_id": "2d70c288",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_06 q=How do taxes impact investment returns? \u2192 5 chunks after rerank",
+    "timestamp": "2026-05-29T08:31:19.021711"
+  },
+  {
+    "log_id": "13ea873d",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_06",
+    "value_summary": "5 chunks for query: What are common tax deductions for young adults?",
+    "timestamp": "2026-05-29T08:31:30.873009"
+  },
+  {
+    "log_id": "17f3eaee",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_06 q=What are common tax deductions for young adults? \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:31:30.875003"
+  },
+  {
+    "log_id": "81e90e9d",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are common tax deductions for young adults? | no hits",
+    "timestamp": "2026-05-29T08:31:30.875003"
+  },
+  {
+    "log_id": "9f073e65",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are common tax deductions for young adults? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:31:30.875003"
+  },
+  {
+    "log_id": "6cb8c6d2",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_06",
+    "value_summary": "q=What are common tax deductions for young adults? | 810ab0:0.93; 613249:0.91; e64baa:0.88; 2656b6:0.87; 8ba900:0.77",
+    "timestamp": "2026-05-29T08:31:30.883979"
+  },
+  {
+    "log_id": "fca1fbe9",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_06",
+    "value_summary": "query=What are common tax deductions for young adults? | top_k=9 | 810ab0:0.93; 613249:0.91; e64baa:0.88; 2656b6:0.87; 8ba900:0.77",
+    "timestamp": "2026-05-29T08:31:30.883979"
+  },
+  {
+    "log_id": "967b1930",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_06 q=What are common tax deductions for young adults? \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T08:31:30.885974"
+  },
+  {
+    "log_id": "d0aa46e3",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_06",
+    "value_summary": "5 chunks for query: How can I use tax-advantaged accounts to save for retirement?",
+    "timestamp": "2026-05-29T08:31:49.390476"
+  },
+  {
+    "log_id": "5e22e97c",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_06 q=How can I use tax-advantaged accounts to save for retirement \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:31:49.391473"
+  },
+  {
+    "log_id": "39c4c4f5",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How can I use tax-advantaged accounts to save for retirement | no hits",
+    "timestamp": "2026-05-29T08:31:49.391473"
+  },
+  {
+    "log_id": "8603d32e",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How can I use tax-advantaged accounts to save for retirement? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:31:49.391473"
+  },
+  {
+    "log_id": "c4b6e5b8",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_06",
+    "value_summary": "q=How can I use tax-advantaged accounts to save for retirement | 7fd609:1.00; cd9ade:0.74; 68a983:0.74; bd4428:0.72; 810ab0:0.71",
+    "timestamp": "2026-05-29T08:31:49.399451"
+  },
+  {
+    "log_id": "fd8bb805",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_06",
+    "value_summary": "query=How can I use tax-advantaged accounts to save for retirement? | top_k=15 | 7fd609:1.00; cd9ade:0.74; 68a983:0.74; bd4428:0.72; 810ab0:0.71",
+    "timestamp": "2026-05-29T08:31:49.399451"
+  },
+  {
+    "log_id": "84d617f0",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_06 q=How can I use tax-advantaged accounts to save for  \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T08:31:49.428375"
+  },
+  {
+    "log_id": "9a501312",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_07",
+    "value_summary": "5 chunks for query: What are common types of debt among young adults?",
+    "timestamp": "2026-05-29T08:32:10.276607"
+  },
+  {
+    "log_id": "f38bd6a7",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_07 q=What are common types of debt among young adults? \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:32:10.277603"
+  },
+  {
+    "log_id": "6b5d4b40",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are common types of debt among young adults? | no hits",
+    "timestamp": "2026-05-29T08:32:10.277603"
+  },
+  {
+    "log_id": "24ea95ac",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are common types of debt among young adults? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:32:10.277603"
+  },
+  {
+    "log_id": "34dac233",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_07",
+    "value_summary": "q=What are common types of debt among young adults? | 896048:1.00; aecc9c:0.84; d61da8:0.77; c50184:0.73; 68c15f:0.71",
+    "timestamp": "2026-05-29T08:32:10.284585"
+  },
+  {
+    "log_id": "b901c2ea",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_07",
+    "value_summary": "query=What are common types of debt among young adults? | top_k=5 | 896048:1.00; aecc9c:0.84; d61da8:0.77; c50184:0.73; 68c15f:0.71",
+    "timestamp": "2026-05-29T08:32:10.284585"
+  },
+  {
+    "log_id": "5cb9bafb",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_07 q=What are common types of debt among young adults? \u2192 5 chunks after rerank",
+    "timestamp": "2026-05-29T08:32:10.284585"
+  },
+  {
+    "log_id": "d7ceb865",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_07",
+    "value_summary": "5 chunks for query: How can I create a debt repayment plan?",
+    "timestamp": "2026-05-29T08:32:20.695735"
+  },
+  {
+    "log_id": "f0289bbb",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_07 q=How can I create a debt repayment plan? \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:32:20.697731"
+  },
+  {
+    "log_id": "dcc31347",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How can I create a debt repayment plan? | no hits",
+    "timestamp": "2026-05-29T08:32:20.697731"
+  },
+  {
+    "log_id": "da6b05c6",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How can I create a debt repayment plan? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:32:20.697731"
+  },
+  {
+    "log_id": "5588e932",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_07",
+    "value_summary": "q=How can I create a debt repayment plan? | c13625:1.00; 5a5baf:0.75; 68c15f:0.69; 6bdb67:0.60; aecc9c:0.42",
+    "timestamp": "2026-05-29T08:32:20.706711"
+  },
+  {
+    "log_id": "c39f57de",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_07",
+    "value_summary": "query=How can I create a debt repayment plan? | top_k=10 | c13625:1.00; 5a5baf:0.75; 68c15f:0.69; 6bdb67:0.60; aecc9c:0.42",
+    "timestamp": "2026-05-29T08:32:20.706711"
+  },
+  {
+    "log_id": "2826c214",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_07 q=How can I create a debt repayment plan? \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T08:32:20.708701"
+  },
+  {
+    "log_id": "a1ec0050",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_07",
+    "value_summary": "5 chunks for query: What are common credit mistakes to avoid?",
+    "timestamp": "2026-05-29T08:32:36.986159"
+  },
+  {
+    "log_id": "a3921fcc",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_07 q=What are common credit mistakes to avoid? \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:32:36.990150"
+  },
+  {
+    "log_id": "6dcda574",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are common credit mistakes to avoid? | no hits",
+    "timestamp": "2026-05-29T08:32:36.990150"
+  },
+  {
+    "log_id": "b89d6115",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are common credit mistakes to avoid? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:32:36.990150"
+  },
+  {
+    "log_id": "d2d20c86",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_07",
+    "value_summary": "q=What are common credit mistakes to avoid? | b3ec51:1.00; 581841:0.70; 5a5baf:0.69; 9a53b4:0.67; aecc9c:0.62",
+    "timestamp": "2026-05-29T08:32:37.002118"
+  },
+  {
+    "log_id": "f8f59f58",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_07",
+    "value_summary": "query=What are common credit mistakes to avoid? | top_k=14 | b3ec51:1.00; 581841:0.70; 5a5baf:0.69; 9a53b4:0.67; aecc9c:0.62",
+    "timestamp": "2026-05-29T08:32:37.002118"
+  },
+  {
+    "log_id": "cf103c8f",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_07 q=What are common credit mistakes to avoid? \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T08:32:37.078913"
+  },
+  {
+    "log_id": "c4d0800d",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_08",
+    "value_summary": "5 chunks for query: What are the benefits of starting retirement savings early?",
+    "timestamp": "2026-05-29T08:33:24.353455"
+  },
+  {
+    "log_id": "9734a6d4",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_08 q=What are the benefits of starting retirement savings early? \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:33:24.355452"
+  },
+  {
+    "log_id": "7a7eeed6",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are the benefits of starting retirement savings early? | no hits",
+    "timestamp": "2026-05-29T08:33:24.355452"
+  },
+  {
+    "log_id": "8ce9d86e",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are the benefits of starting retirement savings early? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:33:24.355452"
+  },
+  {
+    "log_id": "11dafbc2",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_08",
+    "value_summary": "q=What are the benefits of starting retirement savings early? | 9d34f5:1.00; fe7efc:0.64; a0dda1:0.54; 4d05d9:0.18; 795ee4:0.18",
+    "timestamp": "2026-05-29T08:33:24.363428"
+  },
+  {
+    "log_id": "09c622d6",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_08",
+    "value_summary": "query=What are the benefits of starting retirement savings early? | top_k=5 | 9d34f5:1.00; fe7efc:0.64; a0dda1:0.54; 4d05d9:0.18; 795ee4:0.18",
+    "timestamp": "2026-05-29T08:33:24.363428"
+  },
+  {
+    "log_id": "6d29b45e",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_08 q=What are the benefits of starting retirement savin \u2192 5 chunks after rerank",
+    "timestamp": "2026-05-29T08:33:24.363428"
+  },
+  {
+    "log_id": "afbe9133",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_08",
+    "value_summary": "5 chunks for query: How can I contribute to a 401(k) or IRA?",
+    "timestamp": "2026-05-29T08:33:36.254619"
+  },
+  {
+    "log_id": "61e0e705",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_08 q=How can I contribute to a 401(k) or IRA? \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:33:36.255619"
+  },
+  {
+    "log_id": "7c0f3cfa",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How can I contribute to a 401(k) or IRA? | no hits",
+    "timestamp": "2026-05-29T08:33:36.255619"
+  },
+  {
+    "log_id": "f8f5f0dc",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How can I contribute to a 401(k) or IRA? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:33:36.255619"
+  },
+  {
+    "log_id": "46f0aca3",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_08",
+    "value_summary": "q=How can I contribute to a 401(k) or IRA? | 46fe64:1.00; fe7efc:0.86; 4d05d9:0.85; a264e8:0.77; 9d34f5:0.68",
+    "timestamp": "2026-05-29T08:33:36.264592"
+  },
+  {
+    "log_id": "3eeb8c03",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_08",
+    "value_summary": "query=How can I contribute to a 401(k) or IRA? | top_k=10 | 46fe64:1.00; fe7efc:0.86; 4d05d9:0.85; a264e8:0.77; 9d34f5:0.68",
+    "timestamp": "2026-05-29T08:33:36.264592"
+  },
+  {
+    "log_id": "f169cc6d",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_08 q=How can I contribute to a 401(k) or IRA? \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T08:33:36.266587"
+  },
+  {
+    "log_id": "7ba8a429",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_08",
+    "value_summary": "5 chunks for query: What are common mistakes to avoid in retirement planning?",
+    "timestamp": "2026-05-29T08:33:52.716585"
+  },
+  {
+    "log_id": "90a2f2ae",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_08 q=What are common mistakes to avoid in retirement planning? \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:33:52.717582"
+  },
+  {
+    "log_id": "cb5ed7be",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are common mistakes to avoid in retirement planning? | no hits",
+    "timestamp": "2026-05-29T08:33:52.717582"
+  },
+  {
+    "log_id": "7ac96a75",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are common mistakes to avoid in retirement planning? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:33:52.717582"
+  },
+  {
+    "log_id": "7475feed",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_08",
+    "value_summary": "q=What are common mistakes to avoid in retirement planning? | ba5863:0.97; 36f11b:0.94; 14e4f1:0.87; fe7efc:0.71; 9d34f5:0.67",
+    "timestamp": "2026-05-29T08:33:52.732543"
+  },
+  {
+    "log_id": "4268fa48",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_08",
+    "value_summary": "query=What are common mistakes to avoid in retirement planning? | top_k=13 | ba5863:0.97; 36f11b:0.94; 14e4f1:0.87; fe7efc:0.71; 9d34f5:0.67",
+    "timestamp": "2026-05-29T08:33:52.733541"
+  },
+  {
+    "log_id": "dea33abc",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_08 q=What are common mistakes to avoid in retirement pl \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T08:33:52.736531"
+  },
+  {
+    "log_id": "1e98a114",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_09",
+    "value_summary": "5 chunks for query: What are common types of multiple income streams?",
+    "timestamp": "2026-05-29T08:35:29.634335"
+  },
+  {
+    "log_id": "be8c9b90",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_09 q=What are common types of multiple income streams? \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:35:29.636331"
+  },
+  {
+    "log_id": "d8fda871",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are common types of multiple income streams? | no hits",
+    "timestamp": "2026-05-29T08:35:29.636331"
+  },
+  {
+    "log_id": "92708182",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are common types of multiple income streams? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:35:29.636331"
+  },
+  {
+    "log_id": "8e028986",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_09",
+    "value_summary": "q=What are common types of multiple income streams? | bab874:1.00; 88e8e3:0.69; f2a405:0.55; c9d5bb:0.32; 59285e:0.16",
+    "timestamp": "2026-05-29T08:35:29.642315"
+  },
+  {
+    "log_id": "2bfcf0cc",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_09",
+    "value_summary": "query=What are common types of multiple income streams? | top_k=5 | bab874:1.00; 88e8e3:0.69; f2a405:0.55; c9d5bb:0.32; 59285e:0.16",
+    "timestamp": "2026-05-29T08:35:29.642315"
+  },
+  {
+    "log_id": "6310164c",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_09 q=What are common types of multiple income streams? \u2192 5 chunks after rerank",
+    "timestamp": "2026-05-29T08:35:29.642315"
+  },
+  {
+    "log_id": "bd5a971d",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_09",
+    "value_summary": "5 chunks for query: How can I create a side hustle?",
+    "timestamp": "2026-05-29T08:35:42.954704"
+  },
+  {
+    "log_id": "49ed9b3f",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_09 q=How can I create a side hustle? \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:35:42.956699"
+  },
+  {
+    "log_id": "d1bc577e",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How can I create a side hustle? | no hits",
+    "timestamp": "2026-05-29T08:35:42.956699"
+  },
+  {
+    "log_id": "c42e6bc0",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How can I create a side hustle? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:35:42.956699"
+  },
+  {
+    "log_id": "5dcac9d6",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_09",
+    "value_summary": "q=How can I create a side hustle? | 014160:0.91; dd27d3:0.87; 88e8e3:0.85; 5e2607:0.77; 795f68:0.71",
+    "timestamp": "2026-05-29T08:35:42.965674"
+  },
+  {
+    "log_id": "f0b8382e",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_09",
+    "value_summary": "query=How can I create a side hustle? | top_k=10 | 014160:0.91; dd27d3:0.87; 88e8e3:0.85; 5e2607:0.77; 795f68:0.71",
+    "timestamp": "2026-05-29T08:35:42.966672"
+  },
+  {
+    "log_id": "e0f212fd",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_09 q=How can I create a side hustle? \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T08:35:42.968667"
+  },
+  {
+    "log_id": "363741a2",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_09",
+    "value_summary": "5 chunks for query: What are common mistakes to avoid in building multiple income streams?",
+    "timestamp": "2026-05-29T08:35:56.588235"
+  },
+  {
+    "log_id": "88855ea6",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_09 q=What are common mistakes to avoid in building multiple incom \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:35:56.590230"
+  },
+  {
+    "log_id": "5e2a3187",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are common mistakes to avoid in building multiple incom | no hits",
+    "timestamp": "2026-05-29T08:35:56.591230"
+  },
+  {
+    "log_id": "3935f224",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are common mistakes to avoid in building multiple income streams? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:35:56.591230"
+  },
+  {
+    "log_id": "67b9cfa4",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_09",
+    "value_summary": "q=What are common mistakes to avoid in building multiple incom | bab874:0.93; c9d5bb:0.89; 88e8e3:0.86; f2a405:0.86; 5e2607:0.85",
+    "timestamp": "2026-05-29T08:35:56.600203"
+  },
+  {
+    "log_id": "21614a35",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_09",
+    "value_summary": "query=What are common mistakes to avoid in building multiple income streams? | top_k=15 | bab874:0.93; c9d5bb:0.89; 88e8e3:0.86; f2a405:0.86; 5e2607:0.85",
+    "timestamp": "2026-05-29T08:35:56.600203"
+  },
+  {
+    "log_id": "6987230f",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_09 q=What are common mistakes to avoid in building mult \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T08:35:56.602198"
+  },
+  {
+    "log_id": "0c503819",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_10",
+    "value_summary": "5 chunks for query: What are common characteristics of financially independent individuals?",
+    "timestamp": "2026-05-29T08:36:21.711034"
+  },
+  {
+    "log_id": "ef7d288e",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_10 q=What are common characteristics of financially independent i \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:36:21.712031"
+  },
+  {
+    "log_id": "779b3dbd",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are common characteristics of financially independent i | no hits",
+    "timestamp": "2026-05-29T08:36:21.712031"
+  },
+  {
+    "log_id": "60a0b3bc",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are common characteristics of financially independent individuals? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:36:21.712031"
+  },
+  {
+    "log_id": "845e59af",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_10",
+    "value_summary": "q=What are common characteristics of financially independent i | 59ec90:1.00; 31491c:0.72; bd56d5:0.62; c906f8:0.53",
+    "timestamp": "2026-05-29T08:36:21.721012"
+  },
+  {
+    "log_id": "a5e11b4f",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_10",
+    "value_summary": "query=What are common characteristics of financially independent individuals? | top_k=4 | 59ec90:1.00; 31491c:0.72; bd56d5:0.62; c906f8:0.53",
+    "timestamp": "2026-05-29T08:36:21.721012"
+  },
+  {
+    "log_id": "4fc3a714",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_10 q=What are common characteristics of financially ind \u2192 4 chunks after rerank",
+    "timestamp": "2026-05-29T08:36:21.721012"
+  },
+  {
+    "log_id": "1a449918",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_10",
+    "value_summary": "5 chunks for query: How can I create a financial plan for achieving independence?",
+    "timestamp": "2026-05-29T08:36:30.573328"
+  },
+  {
+    "log_id": "307874c6",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_10 q=How can I create a financial plan for achieving independence \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:36:30.574327"
+  },
+  {
+    "log_id": "50ccfd8c",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=How can I create a financial plan for achieving independence | no hits",
+    "timestamp": "2026-05-29T08:36:30.574327"
+  },
+  {
+    "log_id": "3c364676",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=How can I create a financial plan for achieving independence? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:36:30.574327"
+  },
+  {
+    "log_id": "562877d8",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_10",
+    "value_summary": "q=How can I create a financial plan for achieving independence | c906f8:0.93; bd56d5:0.82; ad7c61:0.77; 433bb9:0.77; 31491c:0.74",
+    "timestamp": "2026-05-29T08:36:30.583302"
+  },
+  {
+    "log_id": "7a34fd3e",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_10",
+    "value_summary": "query=How can I create a financial plan for achieving independence? | top_k=9 | c906f8:0.93; bd56d5:0.82; ad7c61:0.77; 433bb9:0.77; 31491c:0.74",
+    "timestamp": "2026-05-29T08:36:30.583302"
+  },
+  {
+    "log_id": "52c55977",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_10 q=How can I create a financial plan for achieving in \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T08:36:30.584298"
+  },
+  {
+    "log_id": "71aa06ac",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_10",
+    "value_summary": "5 chunks for query: What are common obstacles to achieving financial independence?",
+    "timestamp": "2026-05-29T08:36:49.990389"
+  },
+  {
+    "log_id": "03e482a7",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_10 q=What are common obstacles to achieving financial independenc \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:36:49.993384"
+  },
+  {
+    "log_id": "190486e4",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=What are common obstacles to achieving financial independenc | no hits",
+    "timestamp": "2026-05-29T08:36:49.993384"
+  },
+  {
+    "log_id": "ecf5b500",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=What are common obstacles to achieving financial independence? | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:36:49.993384"
+  },
+  {
+    "log_id": "69acd609",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_10",
+    "value_summary": "q=What are common obstacles to achieving financial independenc | 4b87d4:0.94; 89a0f2:0.78; c906f8:0.68; 31491c:0.68; ad7c61:0.44",
+    "timestamp": "2026-05-29T08:36:50.003354"
+  },
+  {
+    "log_id": "d008641e",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "researcher",
+    "operation": "read",
+    "key": "rag/ch_10",
+    "value_summary": "query=What are common obstacles to achieving financial independence? | top_k=15 | 4b87d4:0.94; 89a0f2:0.78; c906f8:0.68; 31491c:0.68; ad7c61:0.44",
+    "timestamp": "2026-05-29T08:36:50.003354"
+  },
+  {
+    "log_id": "72eb4414",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_10 q=What are common obstacles to achieving financial i \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T08:36:50.030281"
+  },
+  {
+    "log_id": "cb1bd56d",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_01",
+    "value_summary": "5 chunks for query: Breaking Free from Financial Anxiety In this chapter, we'll explore the common c",
+    "timestamp": "2026-05-29T08:37:03.992931"
+  },
+  {
+    "log_id": "fb341f51",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_01 q=Breaking Free from Financial Anxiety In this chapter, we'll  \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:37:03.994926"
+  },
+  {
+    "log_id": "bde73e28",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=Breaking Free from Financial Anxiety In this chapter, we'll  | no hits",
+    "timestamp": "2026-05-29T08:37:03.994926"
+  },
+  {
+    "log_id": "61ca785a",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=Breaking Free from Financial Anxiety In this chapter, we'll explore the common c | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:37:03.994926"
+  },
+  {
+    "log_id": "0fd2df7d",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_01",
+    "value_summary": "q=Breaking Free from Financial Anxiety In this chapter, we'll  | 7a5985:1.00; 4570d5:0.93; 8211c0:0.92; 4d857c:0.89; 982dfc:0.82",
+    "timestamp": "2026-05-29T08:37:04.018863"
+  },
+  {
+    "log_id": "5be29db3",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/ch_01",
+    "value_summary": "query=Breaking Free from Financial Anxiety In this chapter, we'll explore the common c | top_k=18 | 7a5985:1.00; 4570d5:0.93; 8211c0:0.92; 4d857c:0.89; 982dfc:0.82",
+    "timestamp": "2026-05-29T08:37:04.018863"
+  },
+  {
+    "log_id": "badd4ff1",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_01 q=Breaking Free from Financial Anxiety In this chapt \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T08:37:04.022851"
+  },
+  {
+    "log_id": "17188ed5",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch1",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-29T08:37:04.022851"
+  },
+  {
+    "log_id": "cd1f1088",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "write",
+    "key": "rag_ingest/ch_01",
+    "value_summary": "5 chunks for query: Breaking Free from Financial Anxiety In this chapter, we'll explore the common c",
+    "timestamp": "2026-05-29T08:39:31.958430"
+  },
+  {
+    "log_id": "7d85f303",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "web_search_and_ingest",
+    "value_summary": "ns=ch_01 q=Breaking Free from Financial Anxiety In this chapter, we'll  \u2192 5 chunks",
+    "timestamp": "2026-05-29T08:39:31.959428"
+  },
+  {
+    "log_id": "8b4179ec",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/corpus",
+    "value_summary": "q=Breaking Free from Financial Anxiety In this chapter, we'll  | no hits",
+    "timestamp": "2026-05-29T08:39:31.959428"
+  },
+  {
+    "log_id": "624a1e6b",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/corpus",
+    "value_summary": "query=Breaking Free from Financial Anxiety In this chapter, we'll explore the common c | top_k=0 | no hits",
+    "timestamp": "2026-05-29T08:39:31.959428"
+  },
+  {
+    "log_id": "3850deb0",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_pipeline",
+    "operation": "read",
+    "key": "rag_retrieve/ch_01",
+    "value_summary": "q=Breaking Free from Financial Anxiety In this chapter, we'll  | 7a5985:1.00; 4570d5:0.93; 8211c0:0.92; 4d857c:0.89; 982dfc:0.82",
+    "timestamp": "2026-05-29T08:39:31.967406"
+  },
+  {
+    "log_id": "cb791935",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "writer",
+    "operation": "read",
+    "key": "rag/ch_01",
+    "value_summary": "query=Breaking Free from Financial Anxiety In this chapter, we'll explore the common c | top_k=18 | 7a5985:1.00; 4570d5:0.93; 8211c0:0.92; 4d857c:0.89; 982dfc:0.82",
+    "timestamp": "2026-05-29T08:39:31.967406"
+  },
+  {
+    "log_id": "edbfe6c7",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "rag_tools",
+    "operation": "tool_call",
+    "key": "retrieve",
+    "value_summary": "ns=ch_01 q=Breaking Free from Financial Anxiety In this chapt \u2192 6 chunks after rerank",
+    "timestamp": "2026-05-29T08:39:31.969401"
+  },
+  {
+    "log_id": "1f6ecc15",
+    "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+    "agent_name": "memory_manager",
+    "operation": "read",
+    "key": "context_ch1",
+    "value_summary": "multi-table read",
+    "timestamp": "2026-05-29T08:39:31.969401"
+  }
+]

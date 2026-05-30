@@ -1,0 +1,31 @@
+{
+  "run_id": "4eeb070d-f64e-4131-9e10-9972fc32ee18",
+  "total_tokens": 53246,
+  "total_cost_usd": 0.005024,
+  "total_duration_seconds": 0.0,
+  "per_agent": {
+    "planner": {
+      "tokens": 2918,
+      "cost": 0.0021926199999999997,
+      "calls": 1
+    },
+    "researcher": {
+      "tokens": 50328,
+      "cost": 0.002831760000000001,
+      "calls": 30
+    }
+  },
+  "per_model": {
+    "llama-3.3-70b-versatile": {
+      "tokens": 2918,
+      "cost": 0.0021926199999999997,
+      "calls": 1
+    },
+    "llama-3.1-8b-instant": {
+      "tokens": 50328,
+      "cost": 0.002831760000000001,
+      "calls": 30
+    }
+  },
+  "generated_at": "2026-05-29T09:43:31.222187"
+}

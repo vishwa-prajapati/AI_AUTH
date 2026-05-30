@@ -1,0 +1,21 @@
+{
+  "run_id": "8567ce41-95eb-4fa1-be61-ab1bc0007206",
+  "total_tokens": 2933,
+  "total_cost_usd": 0.000218,
+  "total_duration_seconds": 0.0,
+  "per_agent": {
+    "planner": {
+      "tokens": 2933,
+      "cost": 0.00021775,
+      "calls": 1
+    }
+  },
+  "per_model": {
+    "llama-3.1-8b-instant": {
+      "tokens": 2933,
+      "cost": 0.00021775,
+      "calls": 1
+    }
+  },
+  "generated_at": "2026-05-29T08:37:48.292008"
+}

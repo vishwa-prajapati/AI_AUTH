@@ -1,0 +1,166 @@
+agents:
+  planner:
+    purpose: Transform a user brief into a complete book outline with chapter structure,
+      themes, narrative arc, and research queries.
+    inputs:
+    - topic
+    - reader_profile
+    - genre
+    - tonality
+    - num_chapters
+    - words_per_chapter
+    outputs:
+    - BookOutline JSON with chapters, themes, narrative_arc, front/back matter notes
+    failure_modes:
+    - Chapters overlap in content — mitigated by explicit scope per chapter
+    - Missing research queries — mitigated by requiring 3+ per chapter
+    - Generic titles — mitigated by specificity instruction
+    - Ignoring genre conventions — mitigated by genre-specific sub-instructions
+    rationale: Uses LLM-as-architect pattern. JSON mode enforced to get structured
+      output. Temperature 0.5 for creative but consistent planning.
+  researcher:
+    purpose: Gather grounded facts, statistics, examples, and expert perspectives
+      for each chapter.
+    inputs:
+    - chapter outline
+    - research_queries
+    - topic
+    - genre
+    outputs:
+    - ResearchResult with facts, sources, statistics, expert_quotes
+    failure_modes:
+    - Fabricating statistics — mitigated by abstention rule and citation-or-soften
+    - Irrelevant results — mitigated by query specificity
+    - Over-reliance on single source — mitigated by 3+ source requirement
+    rationale: 'Separate researcher prevents writer from free-styling on factual claims.
+      Citation-or-soften rule: if unsure, soften the claim rather than fabricate a
+      source.'
+  writer:
+    purpose: Write the full prose draft of a chapter using research, memory context,
+      and tonality spec.
+    inputs:
+    - chapter_outline
+    - research_results
+    - memory_context
+    - tonality_spec
+    - prior_chapter_summaries
+    - callback_index
+    outputs:
+    - Full prose chapter draft, ~2500 words
+    failure_modes:
+    - Ignoring word target — mitigated by explicit word count instruction
+    - Dropping callbacks — mitigated by explicit callback list in prompt
+    - Tonality drift — mitigated by tonality spec in every prompt call
+    - Info-dumping research — mitigated by show-don't-tell instruction
+    rationale: Writer gets full memory context so it can make callbacks and maintain
+      consistency. Temperature 0.75 for creative prose.
+  humanizer:
+    purpose: Transform AI-sounding prose into human-sounding writing that matches
+      the tonality fingerprint.
+    inputs:
+    - chapter_draft
+    - tonality_spec
+    - ai_tell_blacklist
+    - tonality_fingerprint
+    outputs:
+    - Humanized chapter prose with same content, better voice
+    failure_modes:
+    - Over-correcting into a different tonality — mitigated by tonality fingerprint
+      check
+    - Losing factual content in rewrite — mitigated by content-preservation instruction
+    - Still contains AI tells — mitigated by blacklist scan after rewrite
+    - Monotone rhythm after edits — mitigated by sentence-length variation rule
+    rationale: Humanizer is a dedicated transform pass. Separating it from Writer
+      means Writer can focus on content, Humanizer on voice. The blacklist is explicit
+      and exhaustive.
+  editor:
+    purpose: Line-edit for clarity, consistency, flow, and structural completeness.
+    inputs:
+    - humanized_draft
+    - chapter_outline
+    - tonality
+    outputs:
+    - Final edited chapter
+    - edit_notes list
+    failure_modes:
+    - Rewriting the entire chapter — mitigated by edit-not-rewrite instruction
+    - Removing valid stylistic choices — mitigated by tonality-awareness rule
+    - Missing structural issues — mitigated by checklist
+    rationale: Editor sees the humanized draft. Its job is surgical — fix issues,
+      not rewrite. This preserves the writer's voice while ensuring quality.
+  fact_checker:
+    purpose: Verify factual claims in a chapter against the research results and known
+      facts.
+    inputs:
+    - chapter_draft
+    - research_results
+    - fact_registry
+    outputs:
+    - fact_check_report with verified/flagged/abstained claims
+    failure_modes:
+    - False positives on hedged claims — mitigated by confidence scoring
+    - Missing a fabricated stat — mitigated by numeric-claim scan
+    - Hallucinating alternative facts — mitigated by abstention rule
+    rationale: Uses small model (cost-efficient). Numeric claims and named-entity
+      claims get highest scrutiny. Abstention is a valid and preferred response over
+      guessing.
+  memory_keeper:
+    purpose: Extract structured memory entities from a completed chapter and update
+      all memory stores.
+    inputs:
+    - edited_chapter
+    - chapter_id
+    - existing_memory_context
+    outputs:
+    - Extracted facts, concepts, characters, callbacks, glossary terms
+    failure_modes:
+    - Missing important concepts — mitigated by explicit extraction targets
+    - Duplicate entries — mitigated by deduplication check against existing memory
+    - Wrong chapter attribution — mitigated by chapter_id injection
+    rationale: Small model task — extraction is cheaper than generation. Structured
+      JSON output enforced. Memory keeper runs AFTER editor, ensuring only final content
+      enters memory.
+  assembler:
+    purpose: Generate all front matter and back matter sections based on the completed
+      book content.
+    inputs:
+    - book_outline
+    - all_chapters_summary
+    - memory
+    - tonality
+    - author_name
+    outputs:
+    - FrontMatter and BackMatter objects with all sections
+    failure_modes:
+    - Generic front/back matter — mitigated by book-specific content injection
+    - TOC page numbers wrong — mitigated by structural assembly order
+    - Glossary missing terms — mitigated by memory glossary export
+    rationale: Assembler runs last (after all chapters). It has full book context
+      and can make front/back matter specific to this book's content.
+  evaluator:
+    purpose: Automated evaluation of book quality across all rubric dimensions.
+    inputs:
+    - full_book
+    - tonality
+    - ai_tell_blacklist
+    - rubric
+    outputs:
+    - EvalReport with scores per dimension
+    failure_modes:
+    - Lenient scoring — mitigated by rubric anchors
+    - Missing structural checks — mitigated by explicit checklist
+    rationale: LLM-as-judge pattern. Small model for efficiency. Uses rubric prompts
+      rather than vague quality assessment.
+  tonality_calibrator:
+    purpose: Generate tonality fingerprint and preference pairs for reward-model-lite
+      scoring.
+    inputs:
+    - tonality
+    - sample_prose
+    outputs:
+    - TonalityFingerprint
+    - preference_pairs for DPO-style scoring
+    failure_modes:
+    - Fingerprint too generic — mitigated by extracting from actual chapter samples
+    rationale: Implements preference-based refinement awareness. Generates chosen/rejected
+      pairs that could feed into DPO training. LLM-as-judge loop with rubric.

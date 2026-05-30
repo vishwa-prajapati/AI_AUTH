@@ -1,0 +1,41 @@
+{
+  "run_id": "36ec4033-f817-421c-a6a9-c5d9cea10a66",
+  "total_tokens": 63166,
+  "total_cost_usd": 0.003671,
+  "total_duration_seconds": 0.0,
+  "per_agent": {
+    "planner": {
+      "tokens": 2809,
+      "cost": 0.00020783000000000002,
+      "calls": 1
+    },
+    "researcher": {
+      "tokens": 47577,
+      "cost": 0.0026835300000000004,
+      "calls": 30
+    },
+    "writer": {
+      "tokens": 6925,
+      "cost": 0.00042287,
+      "calls": 2
+    },
+    "humanizer": {
+      "tokens": 3252,
+      "cost": 0.00019995,
+      "calls": 1
+    },
+    "editor": {
+      "tokens": 2603,
+      "cost": 0.00015667,
+      "calls": 1
+    }
+  },
+  "per_model": {
+    "llama-3.1-8b-instant": {
+      "tokens": 63166,
+      "cost": 0.0036708500000000002,
+      "calls": 35
+    }
+  },
+  "generated_at": "2026-05-29T08:43:58.061427"
+}

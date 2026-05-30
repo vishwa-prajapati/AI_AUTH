@@ -1,0 +1,553 @@
+{
+  "run_id": "f974c6b7-71bf-4fc9-a701-0a5c694ef7eb",
+  "brief": {
+    "run_id": "f974c6b7-71bf-4fc9-a701-0a5c694ef7eb",
+    "topic": "Personal Finance: Building Wealth from Zero",
+    "reader_profile": "Young adults (22-35) with little to no financial knowledge, anxious about money, want practical steps",
+    "genre": "non_fiction",
+    "tonality": "conversational",
+    "num_chapters": 10,
+    "words_per_chapter": 2500,
+    "author_name": "Alex Morgan",
+    "book_title": "Money Isn't Complicated: A Beginner's Guide to Personal Finance",
+    "subtitle": "Practical Steps to Take Control of Your Financial Life",
+    "special_instructions": "Focus on practical, actionable advice. Use real-world examples. Avoid jargon.",
+    "characters": [],
+    "created_at": "2026-05-29T18:09:10.423811"
+  },
+  "outline": {
+    "run_id": "f974c6b7-71bf-4fc9-a701-0a5c694ef7eb",
+    "title": "From Zero to Wealth",
+    "subtitle": "A Young Adult's Guide to Mastering Personal Finance",
+    "tagline": "Transform your financial future with practical, actionable advice",
+    "chapters": [
+      {
+        "chapter_id": "ch_01",
+        "number": 1,
+        "title": "Taking Control of Your Finances",
+        "subtitle": "Understanding Your Current Situation",
+        "summary": "This chapter introduces the importance of financial literacy and helps readers assess their current financial situation. It provides practical advice on tracking expenses, creating a budget, and setting financial goals.",
+        "key_points": [
+          "Understanding your financial personality",
+          "Tracking expenses and creating a budget",
+          "Setting short-term and long-term financial goals"
+        ],
+        "research_queries": [
+          "What are the most common financial mistakes made by young adults?",
+          "How can tracking expenses help with budgeting?",
+          "What are the benefits of setting SMART financial goals?"
+        ],
+        "callback_opportunities": [
+          "Referencing the importance of budgeting in later chapters"
+        ],
+        "estimated_words": 2500
+      },
+      {
+        "chapter_id": "ch_02",
+        "number": 2,
+        "title": "Building an Emergency Fund",
+        "subtitle": "Creating a Safety Net",
+        "summary": "This chapter focuses on the importance of having an emergency fund and provides practical advice on how to build one. It covers topics such as determining the right amount to save, choosing a savings account, and avoiding common pitfalls.",
+        "key_points": [
+          "Understanding the importance of an emergency fund",
+          "Determining the right amount to save",
+          "Choosing a savings account and avoiding fees"
+        ],
+        "research_queries": [
+          "What is the recommended amount for an emergency fund?",
+          "How can high-yield savings accounts help with emergency funding?",
+          "What are common pitfalls to avoid when building an emergency fund?"
+        ],
+        "callback_opportunities": [
+          "Referencing the emergency fund in later chapters on investing and debt management"
+        ],
+        "estimated_words": 2500
+      },
+      {
+        "chapter_id": "ch_03",
+        "number": 3,
+        "title": "Managing Debt and Credit",
+        "subtitle": "Taking Control of Your Borrowing",
+        "summary": "This chapter provides practical advice on managing debt and credit, including understanding credit scores, creating a debt repayment plan, and avoiding common credit mistakes.",
+        "key_points": [
+          "Understanding credit scores and reports",
+          "Creating a debt repayment plan",
+          "Avoiding common credit mistakes"
+        ],
+        "research_queries": [
+          "How are credit scores calculated?",
+          "What are the most effective debt repayment strategies?",
+          "What are common credit mistakes to avoid?"
+        ],
+        "callback_opportunities": [
+          "Referencing debt management in later chapters on investing and long-term planning"
+        ],
+        "estimated_words": 2500
+      },
+      {
+        "chapter_id": "ch_04",
+        "number": 4,
+        "title": "Investing for the Future",
+        "subtitle": "Introduction to Investing and Wealth Building",
+        "summary": "This chapter introduces the basics of investing, including understanding risk tolerance, choosing investment accounts, and starting a portfolio.",
+        "key_points": [
+          "Understanding risk tolerance and investment goals",
+          "Choosing investment accounts and brokers",
+          "Starting a portfolio and avoiding common mistakes"
+        ],
+        "research_queries": [
+          "What are the most common investment mistakes made by beginners?",
+          "How can dollar-cost averaging help with investing?",
+          "What are the benefits of diversification in a portfolio?"
+        ],
+        "callback_opportunities": [
+          "Referencing investing in later chapters on long-term planning and wealth building"
+        ],
+        "estimated_words": 2500
+      },
+      {
+        "chapter_id": "ch_05",
+        "number": 5,
+        "title": "Retirement Planning and Long-Term Investing",
+        "subtitle": "Building Wealth for the Future",
+        "summary": "This chapter focuses on retirement planning and long-term investing, including understanding employer-matched accounts, choosing retirement accounts, and creating a long-term investment strategy.",
+        "key_points": [
+          "Understanding employer-matched accounts and retirement options",
+          "Choosing retirement accounts and creating a long-term strategy",
+          "Avoiding common mistakes in retirement planning"
+        ],
+        "research_queries": [
+          "What are the benefits of employer-matched retirement accounts?",
+          "How can tax-advantaged accounts help with retirement savings?",
+          "What are common mistakes to avoid in retirement planning?"
+        ],
+        "callback_opportunities": [
+          "Referencing retirement planning in later chapters on wealth building and legacy planning"
+        ],
+        "estimated_words": 2500
+      },
+      {
+        "chapter_id": "ch_06",
+        "number": 6,
+        "title": "Building Multiple Income Streams",
+        "subtitle": "Diversifying Your Income",
+        "summary": "This chapter provides practical advice on building multiple income streams, including understanding side hustles, investing in dividend-paying stocks, and creating a business.",
+        "key_points": [
+          "Understanding side hustles and freelance work",
+          "Investing in dividend-paying stocks and real estate",
+          "Creating a business and building a brand"
+        ],
+        "research_queries": [
+          "What are the most popular side hustles for young adults?",
+          "How can dividend-paying stocks provide passive income?",
+          "What are the benefits of creating a business and building a brand?"
+        ],
+        "callback_opportunities": [
+          "Referencing multiple income streams in later chapters on wealth building and financial independence"
+        ],
+        "estimated_words": 2500
+      },
+      {
+        "chapter_id": "ch_07",
+        "number": 7,
+        "title": "Achieving Financial Independence",
+        "subtitle": "Creating a Plan for Long-Term Wealth",
+        "summary": "This chapter focuses on achieving financial independence, including understanding the importance of financial planning, creating a long-term strategy, and avoiding common obstacles.",
+        "key_points": [
+          "Understanding the importance of financial planning",
+          "Creating a long-term strategy for financial independence",
+          "Avoiding common obstacles and staying motivated"
+        ],
+        "research_queries": [
+          "What are the most common obstacles to financial independence?",
+          "How can a long-term strategy help with achieving financial goals?",
+          "What are the benefits of working with a financial advisor?"
+        ],
+        "callback_opportunities": [
+          "Referencing financial independence in later chapters on legacy planning and giving back"
+        ],
+        "estimated_words": 2500
+      },
+      {
+        "chapter_id": "ch_08",
+        "number": 8,
+        "title": "Advanced Investing Strategies",
+        "subtitle": "Taking Your Portfolio to the Next Level",
+        "summary": "This chapter provides advanced investing strategies, including understanding tax-loss harvesting, using options and futures, and investing in alternative assets.",
+        "key_points": [
+          "Understanding tax-loss harvesting and tax-efficient investing",
+          "Using options and futures in a portfolio",
+          "Investing in alternative assets and real estate"
+        ],
+        "research_queries": [
+          "What are the benefits of tax-loss harvesting?",
+          "How can options and futures help with portfolio diversification?",
+          "What are the risks and rewards of investing in alternative assets?"
+        ],
+        "callback_opportunities": [
+          "Referencing advanced investing strategies in later chapters on legacy planning and giving back"
+        ],
+        "estimated_words": 2500
+      },
+      {
+        "chapter_id": "ch_09",
+        "number": 9,
+        "title": "Legacy Planning and Giving Back",
+        "subtitle": "Creating a Lasting Impact",
+        "summary": "This chapter focuses on legacy planning and giving back, including understanding estate planning, creating a will, and donating to charity.",
+        "key_points": [
+          "Understanding estate planning and creating a will",
+          "Donating to charity and creating a charitable foundation",
+          "Leaving a lasting legacy and creating a positive impact"
+        ],
+        "research_queries": [
+          "What are the benefits of estate planning and creating a will?",
+          "How can charitable donations help with tax planning?",
+          "What are the benefits of creating a charitable foundation?"
+        ],
+        "callback_opportunities": [
+          "Referencing legacy planning in the final chapter on next steps"
+        ],
+        "estimated_words": 2500
+      },
+      {
+        "chapter_id": "ch_10",
+        "number": 10,
+        "title": "Next Steps and Maintaining Momentum",
+        "subtitle": "Continuing Your Financial Journey",
+        "summary": "This final chapter provides next steps and advice on maintaining momentum, including avoiding common mistakes, staying motivated, and continuing to learn and grow.",
+        "key_points": [
+          "Avoiding common mistakes and staying on track",
+          "Staying motivated and accountable",
+          "Continuing to learn and grow in personal finance"
+        ],
+        "research_queries": [
+          "What are the most common mistakes to avoid in personal finance?",
+          "How can accountability partners help with staying motivated?",
+          "What are the best resources for continuing to learn and grow in personal finance?"
+        ],
+        "callback_opportunities": [
+          "Referencing earlier chapters and encouraging readers to review and apply the concepts"
+        ],
+        "estimated_words": 2500
+      }
+    ],
+    "themes": [
+      "Financial Literacy",
+      "Wealth Building",
+      "Money Management"
+    ],
+    "narrative_arc": "This book takes young adults on a journey from feeling anxious about money to becoming confident and in control of their financial future. Through a series of practical steps and real-world examples, readers will learn how to build wealth from zero, overcome financial obstacles, and achieve long-term financial stability.",
+    "front_matter_notes": "Dedication concept: To young adults taking control of their financial future; Epigraph concept: A quote about the power of financial knowledge; Foreword angle: Introduction to the importance of financial literacy for young adults",
+    "back_matter_notes": "Appendix topics: Budgeting templates, investment guides, credit score explanations; Glossary candidates: Emergency fund, compound interest, credit utilization ratio, debt-to-income ratio, financial advisor, investment portfolio, net worth, retirement account, savings rate"
+  },
+  "all_research": {
+    "ch_01": [
+      {
+        "query": "What are the most common financial mistakes made by young adults?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, this chapter will focus on general principles and advice for young adults to take control of their finances. It is essential to be aware of potential pitfalls and make informed decisions. However, without specific data, we cannot pinpoint the most common financial mistakes made by young adults.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      },
+      {
+        "query": "How can tracking expenses help with budgeting?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, it is not possible to provide specific advice on tracking expenses and budgeting. However, it is generally recommended to start by assessing one's current financial situation and identifying areas for improvement.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      },
+      {
+        "query": "What are the benefits of setting SMART financial goals?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, it is not possible to provide specific benefits of setting SMART financial goals. However, research emphasizes the importance of financial literacy and goal-setting in achieving financial stability. This chapter will focus on practical advice on tracking expenses, creating a budget, and setting financial goals, but without verifiable evidence, specific benefits cannot be stated.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      }
+    ],
+    "ch_02": [
+      {
+        "query": "What is the recommended amount for an emergency fund?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, it's not possible to provide specific guidance on the recommended amount for an emergency fund. Building an emergency fund is crucial for financial stability, but the ideal amount varies depending on individual circumstances. It's essential to consult reputable sources or financial advisors for personalized advice.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      },
+      {
+        "query": "How can high-yield savings accounts help with emergency funding?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, this chapter will focus on general principles and advice on building an emergency fund without specific guidance on high-yield savings accounts.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      },
+      {
+        "query": "What are common pitfalls to avoid when building an emergency fund?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, it is not possible to provide specific advice on common pitfalls to avoid when building an emergency fund. It is recommended to consult reputable sources for guidance on this topic.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      }
+    ],
+    "ch_03": [
+      {
+        "query": "How are credit scores calculated?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, it is not possible to provide a detailed explanation of how credit scores are calculated. This chapter will focus on providing practical advice on managing debt and credit, and readers are encouraged to consult reputable sources for information on credit scores.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      },
+      {
+        "query": "What are the most effective debt repayment strategies?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, this chapter will focus on general advice and principles for managing debt and credit. It is essential to create a debt repayment plan, understand credit scores, and avoid common credit mistakes. However, specific debt repayment strategies cannot be verified without reliable sources.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      },
+      {
+        "query": "What are common credit mistakes to avoid?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, it is not possible to provide specific advice on common credit mistakes to avoid. It is recommended to consult reputable financial resources or a financial advisor for personalized guidance.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      }
+    ],
+    "ch_04": [
+      {
+        "query": "What are the most common investment mistakes made by beginners?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, it is not possible to provide specific information on the most common investment mistakes made by beginners. This chapter will focus on introducing the basics of investing and providing general guidance on how to start a portfolio.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      },
+      {
+        "query": "How can dollar-cost averaging help with investing?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, we cannot provide specific information on how dollar-cost averaging can help with investing. This topic will be explored in more detail when grounded sources are available.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      },
+      {
+        "query": "What are the benefits of diversification in a portfolio?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, this chapter will focus on general principles and concepts without specific factual claims. Diversification is a fundamental concept in investing, but without verifiable sources, we cannot provide specific benefits or statistics.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      }
+    ],
+    "ch_05": [
+      {
+        "query": "What are the benefits of employer-matched retirement accounts?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, it's not possible to provide specific information on the benefits of employer-matched retirement accounts. It's recommended to consult reputable sources such as the Securities and Exchange Commission (SEC) or the Internal Revenue Service (IRS) for accurate information on retirement planning and long-term investing.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      },
+      {
+        "query": "How can tax-advantaged accounts help with retirement savings?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, it is not possible to provide specific information on how tax-advantaged accounts can help with retirement savings. It is generally recommended to consult a financial advisor or conduct further research to understand the benefits and options available.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      },
+      {
+        "query": "What are common mistakes to avoid in retirement planning?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, this chapter will focus on general principles and strategies for retirement planning. It is essential to consult with a financial advisor or conduct thorough research to make informed decisions.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      }
+    ],
+    "ch_06": [
+      {
+        "query": "What are the most popular side hustles for young adults?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, it's not possible to provide specific information on the most popular side hustles for young adults. It's essential to consult reliable sources for accurate advice on building multiple income streams.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      },
+      {
+        "query": "How can dividend-paying stocks provide passive income?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Unfortunately, no grounded sources were retrieved to provide specific information on how dividend-paying stocks can provide passive income. This chapter will focus on general principles of building multiple income streams, including exploring other options such as side hustles and business creation.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      },
+      {
+        "query": "What are the benefits of creating a business and building a brand?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, it is not possible to provide specific benefits of creating a business and building a brand. This chapter will focus on general advice and strategies for building multiple income streams, such as understanding side hustles and investing in dividend-paying stocks.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      }
+    ],
+    "ch_07": [
+      {
+        "query": "What are the most common obstacles to financial independence?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, it's challenging to provide specific information on the most common obstacles to financial independence. However, it's essential to approach this topic with caution and consider various factors that may impact one's ability to achieve financial independence.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      },
+      {
+        "query": "How can a long-term strategy help with achieving financial goals?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, a comprehensive discussion on achieving financial independence through a long-term strategy cannot be provided. It is essential to consult reliable sources for accurate information on this topic.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      },
+      {
+        "query": "What are the benefits of working with a financial advisor?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, it is not possible to provide specific benefits of working with a financial advisor. However, it is generally recommended to seek professional advice when navigating personal finance and achieving financial independence.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      }
+    ],
+    "ch_08": [
+      {
+        "query": "What are the benefits of tax-loss harvesting?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, we cannot provide specific information on the benefits of tax-loss harvesting. This topic will be explored in more detail in future research.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      },
+      {
+        "query": "How can options and futures help with portfolio diversification?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, we cannot provide specific information on how options and futures can help with portfolio diversification. Advanced investing strategies, including the use of options and futures, are typically discussed in the context of risk management and diversification. However, without verifiable sources, we cannot provide a detailed explanation or recommendations.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      },
+      {
+        "query": "What are the risks and rewards of investing in alternative assets?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, we cannot provide specific information on the risks and rewards of investing in alternative assets. Advanced investing strategies, including alternative assets, require thorough research and consideration of individual financial goals and risk tolerance. It is essential to consult with a financial advisor or conduct further research to understand the potential benefits and drawbacks of alternative investments.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      }
+    ],
+    "ch_09": [
+      {
+        "query": "What are the benefits of estate planning and creating a will?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, this chapter will focus on general principles and best practices for legacy planning and giving back. Estate planning and creating a will are essential steps in securing one's legacy, but without verifiable information, specific benefits cannot be stated.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      },
+      {
+        "query": "How can charitable donations help with tax planning?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, it is not possible to provide specific information on how charitable donations can help with tax planning. This topic is typically addressed in the context of estate planning and tax optimization strategies, but without verifiable sources, any claims would be speculative.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      },
+      {
+        "query": "What are the benefits of creating a charitable foundation?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Due to the lack of grounded sources, specific benefits of creating a charitable foundation cannot be determined. This chapter will focus on general principles of legacy planning and giving back, emphasizing the importance of careful consideration and research in making informed decisions.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      }
+    ],
+    "ch_10": [
+      {
+        "query": "What are the most common mistakes to avoid in personal finance?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Given the lack of grounded sources, it's essential to approach personal finance with caution and a willingness to learn. Without specific guidance, it's challenging to provide actionable advice. It's recommended to consult reputable sources and financial experts for tailored guidance.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      },
+      {
+        "query": "How can accountability partners help with staying motivated?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Given the lack of grounded sources, it's essential to approach this topic with caution. While accountability partners can be beneficial in various aspects of personal finance, their role in staying motivated is uncertain without verifiable evidence.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      },
+      {
+        "query": "What are the best resources for continuing to learn and grow in personal finance?",
+        "facts": [],
+        "sources": [],
+        "key_statistics": [],
+        "expert_quotes": [],
+        "raw_context": "Given the lack of grounded sources, it's essential to approach personal finance education with a critical and open-minded perspective. Without specific recommendations, it's best to rely on reputable sources and experts in the field. This chapter aims to provide general guidance on maintaining momentum and avoiding common mistakes, but for specific learning resources, readers are encouraged to explore established websites, books, and courses that align with their goals and interests.\n\n[RAG context used]\nNO GROUNDED SOURCES RETRIEVED. You MUST NOT invent facts. Return ABSTAIN for all factual claims."
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "chapter_id": "ch_01",
+      "run_id": "f974c6b7-71bf-4fc9-a701-0a5c694ef7eb",
+      "number": 1,
+      "title": "Taking Control of Your Finances",
+      "content": "**Subtitle: Taking the First Steps Towards Financial Freedom**\n\nHave you ever found yourself staring at a stack of unpaid bills, wondering how you'll make ends meet? Or maybe you're one of the lucky ones, with a fat bank account and a carefree attitude towards money. Whatever your situation, it's time to take control of your finances. Let's start by exploring the importance of financial literacy and how it can help you make informed decisions about your money.\n\n**Understanding Your Financial DNA**\n\nBefore we dive into the nitty-gritty of personal finance, it's essential to understand your financial personality. Are you a saver or a spender? Do you live for the moment or plan for the future? Your financial personality is shaped by your values, habits, and experiences. Take a moment to reflect on your financial history:\n\n* Have you always been good with money, or do you tend to overspend?\n* Do you prioritize saving for the future or indulging in short-term pleasures?\n* How do you feel about talking about money? Is it a taboo topic or something you discuss openly?\n\nYour financial personality will influence your approach to managing your finances. If you're a natural saver, you might prioritize investing and building wealth. On the other hand, if you're a spender, you might need to focus on creating a budget and cutting back on unnecessary expenses.\n\n**Getting a Handle on Your Expenses**\n\nTracking your expenses is the first step towards understanding your financial situation. It's not as daunting as it sounds, I promise. You can start by gathering relevant financial documents, including bank statements, credit card statements, pay stubs, utility bills, and loan documents. Think of it like cleaning out your closet – it might take some time, but it's worth it to see what you've got.\n\nOnce you've got all your documents in one place, categorize your expenses into the following groups: housing, transportation, food, insurance, debt repayment, entertainment, and savings. You can use a budgeting app or a spreadsheet to make the process easier. Some popular options include Mint, Personal Capital, and Google Sheets. Just remember, the goal is to get a clear picture of your spending habits, not to stress yourself out.\n\n**Setting Financial Goals**\n\nSetting financial goals is a crucial step in taking control of your finances. Short-term goals, like saving for a vacation or paying off debt, are achievable in a relatively short period. Long-term goals, like retirement or buying a house, require more time and planning. When setting financial goals, make sure they're specific, measurable, achievable, relevant, and time-bound.\n\nFor example, a specific goal might be \"I want to save $10,000 for a down payment on a house.\" A measurable goal might be \"I want to pay off my credit card debt in 6 months.\" An achievable goal might be \"I want to save 10% of my income each month.\" A relevant goal might be \"I want to build an emergency fund to cover 3-6 months of expenses.\" A time-bound goal might be \"I want to save $5,000 for a wedding in 12 months.\"\n\nBy setting SMART financial goals, you'll be more likely to achieve them and make progress towards financial stability. Remember, it's a journey, not a destination – and it's okay to make mistakes along the way.\n\n**Taking Control of Your Finances**\n\nTaking control of your finances requires understanding your financial personality, tracking your expenses, creating a budget, and setting financial goals. It's not always easy, but with the right tools and mindset, you can achieve financial stability and build wealth from zero.\n\nSo, what's the first step? Take a closer look at your financial history and identify areas for improvement. Gather all your financial documents and categorize your expenses. Create a budget and assign percentages to each category based on your priorities. And finally, set short-term and long-term financial goals and make a plan to achieve them.\n\nBy following these steps, you'll be well on your way to taking control of your finances and building a brighter financial future.",
+      "word_count": 670,
+      "tonality": "conversational",
+      "version": 1,
+      "research_used": [],
+      "callbacks_made": [],
+      "concepts_introduced": [],
+      "facts_used": []
+    },
+    {
+      "chapter_id": "ch_02",
+      "run_id": "f974c6b7-71bf-4fc9-a701-0a5c694ef7eb",
+      "number": 2,
+      "title": "Building an Emergency Fund",
+      "content": "Imagine you're cruising down the highway, and suddenly your car sputters to a halt. You're not sure what's wrong, but you know you need to get it fixed ASAP. That's when the unexpected expenses kick in – the car repair, the tow truck, and the rental car while yours is in the shop. How do you handle it? Do you whip out your credit card and go into debt, or do you scrape together some cash from your savings?\n\nYou've probably been there, done that, and got the t-shirt. But here's the thing: unexpected expenses are a part of life. And that's where an emergency fund comes in – a cushion of savings that helps you cover those surprise expenses without breaking the bank.\n\nThink of an emergency fund like packing for a road trip. You plan your route, pack your bags, and fill up your gas tank before hitting the open road. Same deal with an emergency fund: you plan for the unexpected by setting aside a portion of your income each month. This way, you'll be ready for life's twists and turns without going off the road.\n\nSo, how much should you save in your emergency fund? The answer isn't one-size-fits-all. It depends on your individual circumstances – your income, expenses, debt, and financial goals. A common rule of thumb is to aim to save 3-6 monthh of living expenses. But let's be real, that might not be realistic for everyone.\n\nTake Emily, for example. She's a freelance writer with a variable income, and her expenses can fluctuate wildly from month to month. In that case, she might aim for a smaller emergency fund – say, 1-2 months' worth of living expenses. On the other hand, her friend, a salaried employee, might be able to save the full 3-6 months.\n\nThe key is to find a balance that works for you. Don't stress too much about the exact amount; focus on creating a safety net that'll help you weather financial storms.\n\nNow that you've got a handle on how much to save, it's time to choose a savings account. You'll want one that earns a competitive interest rate, has minimal fees, and is super easy to access. Here are a few options to consider:\n\n* High-yield savings accounts: These accounts offer higher interest rates than regular savings accounts, but might come with some restrictions or requirements. Research and compare rates from various banks and credit unions to find the best deal for you.\n* Certificates of Deposit (CDs): CDs are time deposits offered by banks with fixed interest rates and maturity dates. They tend to be low-risk, but you'll face penalties for early withdrawal. Consider CDs if you're willing to lock up your funds for a set period.\n* Money market accounts: These accounts offer a mix of savings and investment features, but might come with minimum balance requirements or fees. Research and compare rates from various banks and credit unions to find the best option for you.\n\nWhen choosing a savings account, be on the lookout for common pitfalls like overdraft fees, maintenance fees, and interest rate changes. These fees can quickly erode your savings, leaving you with a smaller emergency fund than you need.\n\nTake David, for example. He's a modest earner with a small emergency fund, and he's been charged a $35 overdraft fee for accidentally dipping into his savings account. That fee alone has reduced his emergency fund by a quarter. The lesson is clear: avoid fees like the plague.\n\nAvoiding fees requires vigilance and discipline. Set up automatic transfers to your savings account, monitor your account regularly, and avoid dipping into your emergency fund for non-essential expenses.\n\nWhen building an emergency fund, it's essential to avoid common pitfalls that can derail your progress. Some of these pitfalls include:\n\n* Not having a clear understanding of your income and expenses\n* Not tracking your expenses regularly\n* Not setting realistic financial goals\n* Not having a plan for unexpected expenses\n* Not reviewing and adjusting your budget regularly\n\nBy avoiding these pitfalls, you'll be better equipped to create a robust emergency fund that'll help you weather financial storms.\n\nHere are some practical tips to help you build an emergency fund:\n\n* Set up automatic transfers to your savings account to make saving easier and less prone to being neglected.\n* Allocate a fixed percentage of your income towards your emergency fund each month.\n* Review and adjust your budget regularly to ensure you're on track to meet your emergency fund goals.\n* Consider using the 50/30/20 rule: allocate 50% of your income towards necessary expenses, 30% towards discretionary spending, and 20% towards saving and debt repayment.\n* Avoid dipping into your emergency fund for non-essential expenses, like dining out or entertainment.\n\nBy following these practical tips and avoiding common pitfalls, you'll be well on your way to creating a robust emergency fund that'll help you navigate life's twists and turns.\n\nBuilding an emergency fund might seem daunting, but it's a crucial step towards securing your financial future. Take small steps towards your goals, and remember that every little bit counts.",
+      "word_count": 855,
+      "tonality": "conversational",
+      "version": 1,
+      "research_used": [],
+      "callbacks_made": [],
+      "concepts_introduced": [],
+      "facts_used": []
+    },
+    {
+      "chapter_id": "ch_03",
+      "run_id": "f974c6b7-71bf-4fc9-a701-0a5c694ef7eb",
+      "number": 3,
+      "title": "Managing Debt and Credit",
+      "content": "Managing Debt and Credit: Taking Control of Your Borrowing\n\nYou're well on your way to financial stability, but there's still one crucial piece of the puzzle to tackle: debt and credit. In Chapter 1, we helped you identify your financial personality and start tracking your expenses. In Chapter 2, we showed you the importance of building an emergency fund to cover unexpected expenses. Now, let's dive into the world of debt and credit, where you'll learn how to manage your borrowing effectively and set yourself up for long-term financial success.\n\nUnderstanding Credit Scores and Reports\n\nYour credit score is a three-digit number that reflects your creditworthiness, calculated based on your credit history. A good credit score can improve your chances of geards with favorable interest rates, while a poor credit score can lead to higher interest rates and even loan denials. The exact formula for calculating credit scores is a closely guarded secret, so we'll focus on the practical aspects of credit scores and reports.\n\nA credit report, on the other hand, is a detailed document that lists your credit history, including accounts you've opened, payments you've made, and any negative marks, such as late payments or collections. You can request a free credit report from each of the three major credit bureaus (Experian, TransUnion, and Equifax) once a year. This will give you a clear picture of your credit history and help you identify areas for improvement.\n\nTo maintain a healthy credit score, it's essential to monitor your credit report regularly and dispute any errors you find. You can also take steps to improve your credit score by making on-time payments, keeping credit utilization low, and avoiding new credit inquiries.\n\nCreating a Debt Repayment Plan\n\nManaging debt requires a clear plan of action. Start by gathering all your financial documents, including credit card statements, loan documents, and bank statements. Then, categorize your expenses into essential expenses (housing, utilities, food, transportation, and minimum payments on debts) and non-essential expenses (entertainment, hobbies, and lifestyle upgrades).\n\nNext, prioritize your debts by focusing on high-interest debts, such as credit card balances, and work your way down to lower-interest debts, like personal loans or mortgages. You can consider the snowball method, where you pay off smaller debts first to build momentum and confidence, or the avalanche method, where you tackle high-interest debts first to save money on interest.\n\nWhen creating your debt repayment plan, be sure to include a realistic timeline, a payment schedule, a budget, and a contingency plan. This will help you stay on track and adapt to changing circumstances.\n\nAvoiding Common Credit Mistakes\n\nCredit mistakes can have long-lasting consequences, impacting your credit score and your financial stability. Here are some common credit mistakes to avoid:\n\nMissing payments can lead to higher interest rates, penalties, and even loan denials. To avoid this, set up payment reminders or automate your payments. Applying for too much credit can negatively impact your credit score, so be cautious when applying for credit cards or loans. Keeping credit utilization high can also harm your credit score, so maintain a credit utilization ratio below 30%. Closing old accounts can also negatively impact your credit age and utilization ratio.\n\nPractical Tips for Managing Debt and Credit\n\nManaging debt and credit requires a long-term approach. Here are some practical tips to help you stay on track:\n\nAutomate your payments to ensure you never miss a payment. If you're struggling to make payments, reach out to your creditors to discuss temporary hardship programs or settlement options. Regularly check your credit report to ensure it's accurate and dispute any errors. Be mindful of your spending habits and avoid making impulse purchases, especially on high-interest items like credit cards.\n\n[EXPAND: provide more examples of temporary hardship programs or settlement options]\n\nConclusion\n\nManaging debt and credit is a critical aspect of financial stability. By understanding credit scores and reports, creating a debt repayment plan, and avoiding common credit mistakes, you'll be well on your way to financial success. Remember, credit scores are not set in stone; they can be improved over time with responsible financial behavior.\n\nAs you continue on your journey to financial stability, keep in mind that managing debt and credit is an ongoing process. Stay vigilant, monitor your credit report, and make adjustments as needed. With time and discipline, you'll build a strong credit profile and a secure financial future.\n\nEpigraph:\n\"The key to financial freedom is not to be found in the absence of debt, but in the ability to manage it with courage and prudence.\" - Unknown",
+      "word_count": 759,
+      "tonality": "conversational",
+      "version": 1,
+      "research_used": [],
+      "callbacks_made": [],
+      "concepts_introduced": [],
+      "facts_used": []
+    }
+  ],
+  "next_chapter_index": 3,
+  "research_complete": true,
+  "saved_at": "2026-05-29T18:22:50.560412"
+}

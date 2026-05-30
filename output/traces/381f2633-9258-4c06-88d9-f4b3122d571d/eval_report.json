@@ -1,0 +1,64 @@
+{
+  "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+  "results": [
+    {
+      "eval_id": "d9bc3c8a",
+      "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+      "dimension": "structural_completeness",
+      "score": 4.7,
+      "max_score": 5.0,
+      "details": "",
+      "passed": true,
+      "failures": [
+        "Missing or thin: half_title"
+      ]
+    },
+    {
+      "eval_id": "0051d385",
+      "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+      "dimension": "ai_tell_detection",
+      "score": 5.0,
+      "max_score": 5.0,
+      "details": "",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "eval_id": "1d5af5f1",
+      "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+      "dimension": "tonality_fidelity",
+      "score": 4.2,
+      "max_score": 5.0,
+      "details": "",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "eval_id": "a51229e1",
+      "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+      "dimension": "fact_coverage",
+      "score": 2.5,
+      "max_score": 5.0,
+      "details": "",
+      "passed": true,
+      "failures": []
+    },
+    {
+      "eval_id": "b27af20b",
+      "run_id": "381f2633-9258-4c06-88d9-f4b3122d571d",
+      "dimension": "callback_recall",
+      "score": 5.0,
+      "max_score": 5.0,
+      "details": "",
+      "passed": true,
+      "failures": []
+    }
+  ],
+  "overall_score": 4.279999999999999,
+  "structural_completeness": 4.7,
+  "tonality_fidelity": 4.2,
+  "ai_tell_score": 5.0,
+  "fact_coverage": 2.5,
+  "callback_recall": 5.0,
+  "generated_at": "2026-05-30T04:34:19.675978"
+}

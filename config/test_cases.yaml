@@ -1,0 +1,60 @@
+# =============================================================================
+# ASSESSMENT TEST CASES (PDF / submission rubric — samples only)
+# =============================================================================
+# Live demos: edit config/book_generation.yaml and use UI tab "Live generation"
+# or API POST /books/generate. These cases match the written assessment spec.
+# =============================================================================
+
+test_a:
+  id: A
+  label: "Personal Finance Guide — Conversational — 10 Chapters"
+  topic: "Personal Finance: Building Wealth from Zero"
+  reader_profile: "Young adults (22-35) with little to no financial knowledge, anxious about money, want practical steps"
+  genre: non_fiction
+  tonality: conversational
+  num_chapters: 10
+  words_per_chapter: 2500
+  author_name: Alex Morgan
+  book_title: "Money Isn't Complicated: A Beginner's Guide to Personal Finance"
+  subtitle: "Practical Steps to Take Control of Your Financial Life"
+  special_instructions: "Focus on practical, actionable advice. Use real-world examples. Avoid jargon."
+
+test_b:
+  id: B
+  label: "Novella — Storyteller — 5 Chapters"
+  topic: "Two strangers meet at a midnight train station and discover they share an unusual secret"
+  reader_profile: "Adult fiction readers who enjoy character-driven stories with mystery and emotional depth"
+  genre: novella
+  tonality: storyteller
+  num_chapters: 5
+  words_per_chapter: 3000
+  author_name: S.K. Raines
+  book_title: "The Midnight Platform"
+  subtitle: "A Novella"
+  characters:
+    - Elena Vasquez
+    - Marcus Chen
+  special_instructions: "Elena and Marcus must be fully developed. Both characters carry a secret revealed gradually."
+
+test_d_base:
+  id: D_BASE
+  topic: "Personal Finance: Building Wealth from Zero"
+  reader_profile: "Young adults (22-35) with little to no financial knowledge"
+  genre: non_fiction
+  tonality: conversational
+  num_chapters: 10
+  words_per_chapter: 2500
+  author_name: Alex Morgan
+  book_title: "Money Isn't Complicated (Expanded Edition)"
+
+test_c_tonalities:
+  - academic
+  - motivational
+  - witty
+
+test_d_insert:
+  insert_after_chapter: 4
+  new_chapter_brief: >
+    Emergency Fund Strategy: Why Most Advice Is Wrong and What Actually Works
+    — deep dive on the optimal emergency fund size, where to keep it, and how
+    to build it without feeling like you're falling behind on investing

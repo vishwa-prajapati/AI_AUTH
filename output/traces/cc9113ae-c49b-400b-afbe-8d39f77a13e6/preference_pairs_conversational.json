@@ -1,0 +1,12 @@
+[
+  {
+    "prompt": "Continue this passage: Chronic diseases are a global epidemic, affecting people from all walks of life, and it's time we confront the problem head-on.",
+    "chosen": "Chronic diseases require a multifaceted approach that involves governments, healthcare systems, and individuals working together to prevent, manage, and treat these conditions effectively.",
+    "rejected": "Chronic diseases are a personal problem that people should just deal with on their own, and we shouldn't worry about it as a society."
+  },
+  {
+    "prompt": "Imagine being a parent who has to choose between paying for your child's medication or putting food on the table.",
+    "chosen": "This is a heart-wrenching reality that many families face every day, and it's a stark reminder of the human cost of chronic diseases.",
+    "rejected": "You should just be grateful that you have health insurance and don't have to worry about these kinds of choices."
+  }
+]

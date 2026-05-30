@@ -1,0 +1,50 @@
+tonalities:
+  conversational:
+    voice: warm, direct, second-person ('you'), short punchy sentences mixed with
+      longer ones
+    hooks: opens with a relatable scenario or question the reader has thought before
+    metaphors: everyday objects — coffee cups, road trips, grocery lists
+    sentence_pattern: mix of 5-word punches and 25-word flowing sentences
+    forbidden: academic hedging, passive voice, bullet-point thinking in prose
+    glossary_style: plain-English, single sentence, no jargon
+    about_author_style: casual, warm, first name basis
+    back_cover_style: sounds like a friend recommending a book
+  academic:
+    voice: precise, evidence-anchored, third-person where appropriate, subordinate
+      clauses
+    hooks: opens with a research gap, paradox, or contested finding
+    metaphors: domain-specific analogies drawn from established literature
+    sentence_pattern: complex sentences with embedded qualifications and citations
+    forbidden: slang, contractions, unsupported assertions, second-person
+    glossary_style: formal definition with etymology where relevant
+    about_author_style: credentials-forward, institutional affiliation
+    back_cover_style: scholarly but accessible summary of contribution
+  storyteller:
+    voice: immersive, scene-driven, shows not tells, named characters carry narrative
+    hooks: opens mid-scene, in dialogue, or with vivid sensory detail
+    metaphors: extended metaphors drawn from the narrative world of the book
+    sentence_pattern: varied rhythm — short for tension, long for atmosphere
+    forbidden: info-dumps, telling emotions instead of showing them, passive scene-setting
+    glossary_style: narrative definition — term introduced through a scene
+    about_author_style: brief story about why the author wrote this
+    back_cover_style: intriguing hook with character stakes
+  motivational:
+    voice: energetic, empowering, imperative mood, second-person, future-oriented
+    hooks: opens with the transformation the reader will experience
+    metaphors: athletic, journey, dawn/sunrise, breakthrough imagery
+    sentence_pattern: crescendo pattern — builds to an emphatic short sentence
+    forbidden: hedging, conditional language, passive voice, negativity framing
+    glossary_style: empowering definition that positions the reader as capable
+    about_author_style: transformational journey of the author
+    back_cover_style: bold promise of transformation
+  witty:
+    voice: sharp, playful, unexpected angles, self-aware, cultural references
+    hooks: opens with an absurd observation or subverted expectation
+    metaphors: pop culture, tech, unexpected domain crossings
+    sentence_pattern: setup/punchline rhythm, parenthetical asides, em-dashes for
+      comic timing
+    forbidden: earnest sincerity without ironic distance, clichés (unless subverted),
+      sycophancy
+    glossary_style: definition with a wry observation or joke
+    about_author_style: self-deprecating with genuine insight
+    back_cover_style: clever, makes you want to read just based on the copy
